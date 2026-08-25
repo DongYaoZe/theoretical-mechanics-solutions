@@ -80,6 +80,21 @@
 
 \begin{exercise}\label{ex:5.9}
 两根轻弹簧下端悬挂一细棒，棒长为 $l$、质量为 $m$，两弹簧自然长度和劲度系数均为 $l_0,k$。求棒在竖直平面内的小振动。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (-1.8,2.6)--(1.8,2.6);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-1.0,2.6)--(-1.0,1.0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (1.0,2.6)--(1.0,1.0);
+  \draw[thick,fill=gray!20] (-1.45,0.8) rectangle (1.45,1.0);
+  \fill (0,0.9) circle (0.07);
+  \node at (0,0.5) {$m$};
+  \draw[<->] (-1.45,0.3)--(1.45,0.3) node[midway,below] {$l$};
+  \node[left] at (-1.1,1.8) {$k,l_0$};
+  \node[right] at (1.1,1.8) {$k,l_0$};
+\end{tikzpicture}
+\caption{习题 5.9 的双弹簧悬棒示意图}
+\end{figure}
 \end{exercise}
 \begin{solution}\end{solution}
 
