@@ -6,19 +6,47 @@
 
 \textbf{答案 5.3：} 简正坐标为 $x_1-x_2$、$x_1+x_2$，简正角频率为 $\sqrt{(k+2K)/m}$、$\sqrt{k/m}$。
 
-\textbf{答案 5.4：} 按初始条件 $x_0=0,\dot x_0=1,\theta_0=0,\dot\theta_0=0$，原书答案给出 $x(t)$ 和 $\theta(t)$ 的简谐表达式。
+\textbf{答案 5.4：} 线性化后 $\omega=\sqrt{3g/(2l)}$，一般解
+\[
+\theta=A\cos\omega t+B\sin\omega t,\qquad x=C_0+C_1t-\frac l3\theta.
+\]
+对原题示例 $x(0)=0,\dot x(0)=1,\theta(0)=0.1,\dot\theta(0)=0$，
+\[
+\theta=0.1\cos\omega t,\qquad x=t+\frac l{30}(1-\cos\omega t).
+\]
 
 \textbf{答案 5.5：} 由两个广义坐标的线性化拉格朗日方程得到两组简正频率和振型。
 
-\textbf{答案 5.6：} 取环内过固定点的直径与竖直方向夹角为 $\varphi$、环心到质点连线与竖直方向夹角为 $\theta$，原书答案页 466 给出联立小振动方程。
+\textbf{答案 5.6：} 可取简正坐标
+\[
+Q_1=(M+m)\varphi+m\theta,\qquad Q_2=\varphi-\theta,
+\]
+对应
+\[
+\omega_1=\sqrt{\frac g{2R}},\qquad
+\omega_2=\sqrt{\frac{(M+m)g}{MR}}.
+\]
 
-\textbf{答案 5.7：} 质心上下振动圆频率为 $\sqrt{g/l}$；薄板绕两根中线转动的角频率均为 $2\sqrt{g/l}$。
+\textbf{答案 5.7：} 四角由相同弹簧悬挂时，质心竖直模态和两个转动模态的角频率分别为
+\[
+\boxed{\omega_z=2\sqrt{\frac{k}{m}}},\qquad
+\boxed{\omega_x=\omega_y=2\sqrt{\frac{3k}{m}}}.
+\]
 
 \textbf{答案 5.8：} 由动能和势能的二次型写出线性化运动方程，并由特征方程求频率。
 
-\textbf{答案 5.9：} $\omega_1=\sqrt{k/m}$，$\omega_2=\sqrt{3k/m}$。
+\textbf{答案 5.9：}
+\[
+\boxed{\omega_1=\sqrt{\frac{2k}{m}},\qquad
+\omega_2=\sqrt{\frac{6k}{m}}}.
+\]
 
-\textbf{答案 5.10：} 以平衡位置偏移量 $x,y$ 为坐标，原书答案给出二次拉格朗日函数和两组简正频率，运动为两个简谐振动的叠加。
+\textbf{答案 5.10：} 取 $Q_1=x-y$、$Q_2=x+y$，则
+\[
+\boxed{\omega_1=\sqrt{\frac{k}{m}},\qquad
+\omega_2=\sqrt{\frac{2k}{m}}}.
+\]
+
 \end{oddanswers}
 
 \begin{exercise}\label{ex:5.1}
@@ -231,9 +259,7 @@ x=t+\frac l{30}\left[1-\cos\!\left(\sqrt{\frac{3g}{2l}}\,t\right)\right]}.
 \]
 \end{solution}
 
-\begin{exercise}\label{ex:5.5}
-平面双摆的悬挂点并非固定，而是在质量为 $M$ 的环上；环套在光滑水平钢丝上。写出拉格朗日方程并求小振动解。
-\end{exercise}
+\begin{exercise}\label{ex:5.5}平面双摆的悬点安装在质量为 $M$、可沿光滑水平钢丝移动的小环上。两摆质量为 $m_1,m_2$、长度为 $l_1,l_2$。写出线性化运动方程并求小振动；特别讨论 $M=2m_1=2m_2$、$l_1=l_2=l$。\end{exercise}
 \begin{solution}
 设环在钢丝上的水平坐标为 $x$；上、下两摆杆相对竖直向下方向的小角分别为 $\theta_1,\theta_2$。两摆球质量为 $m_1,m_2$，杆长为 $l_1,l_2$。在小角近似下，二次动能为
 \begin{align*}
@@ -340,9 +366,7 @@ Q_2=\varphi-\theta,
 第一模态 $\varphi=\theta$ 时，整个构形近似一起摆动，频率正好为圆环绕边缘轴作物理摆的 $\sqrt{g/(2R)}$，可作为结果的物理检查。
 \end{solution}
 
-\begin{exercise}\label{ex:5.7}
-均质矩形薄板边长为 $a,b$，质量为 $m$，四角各用一根长度相等的悬线悬挂。求小振动频率。
-\end{exercise}
+\begin{exercise}\label{ex:5.7}质量为 $m$、边长为 $a,b$ 的均质矩形薄板，四个角分别由四根相同的竖直弹簧（劲度系数均为 $k$）悬挂。求质心竖直振动和绕两条中线小转动的固有频率。\end{exercise}
 \begin{solution}
 扫描页原题为“四角各用一根相同弹簧悬挂”，并非不可伸长的悬线。以下按原题，设每根弹簧的劲度系数为 $k$，以水平平衡位置为零位形；自然长度只决定静伸长，不进入二次小振动方程。
 
@@ -381,9 +405,7 @@ m\ddot z+4kz=0,
 原书附录 5.7 的质心频率印刷式看起来为 $\sqrt{k/m}/2$，与上述由四根并联弹簧直接得到的 $2\sqrt{k/m}$ 相差因子 $4$；同时附录给出的两个转动频率 $2\sqrt{3k/m}$ 与本推导一致。故质心频率应视为附录排印错误，整合阶段宜专门复核。
 \end{solution}
 
-\begin{exercise}\label{ex:5.8}
-某一力学系统作小振动，试将系统的动能和势能用广义坐标表示，并计算由初始条件决定的时间平均动能。
-\end{exercise}
+\begin{exercise}\label{ex:5.8}对一般小振动系统，把二次型动能与势能变换到简正坐标，写出各独立简正振动，并证明一个周期（或长时间）平均下 $\overline T=\overline V=E/2$。\end{exercise}
 \begin{solution}
 设系统在稳定平衡位置附近有 $n$ 个自由度，取小位移坐标 $q_i$。小振动只需保留二次项，故
 \[
@@ -477,25 +499,26 @@ m\ddot y+2ky=0,
 第一模态是棒保持水平的上下平动，第二模态是质心不动的微小转动。自然长度 $l_0$ 只影响静平衡伸长，不影响这两个线性化频率。
 \end{solution}
 
-\begin{exercise}\label{ex:5.10}
-质点 $m$ 由三根弹簧连接在平面内，求平衡位置附近的小振动频率和运动。
+\begin{exercise}\label{ex:5.10}两个质量均为 $m$ 的质点分别被限制在互相垂直的 $x$ 轴和 $y$ 轴上运动。每个质点各由一根劲度系数为 $k$ 的弹簧连接到原点，两质点之间再由第三根同样的弹簧连接；平衡时两轴向弹簧长均为 $l$，斜弹簧长为 $\sqrt2\,l$。求平衡位置附近的小振动频率和一般运动。
 \begin{figure}[ht]
 \centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
+\begin{tikzpicture}[scale=0.82,>=Stealth]
   \coordinate (O) at (0,0);
-  \coordinate (A) at (-1.8,1.35);
-  \coordinate (B) at (1.8,1.35);
-  \coordinate (C) at (0,-1.55);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (A)--(O);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (B)--(O);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (C)--(O);
-  \fill (O) circle (0.18);
-  \node[right] at (0.18,0) {$m$};
-  \fill (A) circle (0.05) (B) circle (0.05) (C) circle (0.05);
-  \draw[->] (O)--(0.9,0.3) node[above] {$x$};
-  \draw[->] (O)--(-0.25,0.9) node[left] {$y$};
+  \coordinate (X) at (2.4,0);
+  \coordinate (Y) at (0,2.4);
+  \draw[->] (-0.35,0)--(3.2,0) node[right] {$x$};
+  \draw[->] (0,-0.35)--(0,3.2) node[above] {$y$};
+  \fill (O) circle (0.055) node[below left] {$O$};
+  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (O)--(X);
+  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (O)--(Y);
+  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (X)--(Y);
+  \fill (X) circle (0.16) node[below right=2pt] {$m$};
+  \fill (Y) circle (0.16) node[above left=2pt] {$m$};
+  \node[below] at (1.2,-0.08) {$k,\ l$};
+  \node[left] at (-0.08,1.2) {$k,\ l$};
+  \node[above right] at (1.25,1.35) {$k,\ \sqrt2\,l$};
 \end{tikzpicture}
-\caption{习题 5.10 的平面三弹簧质点示意图}
+\caption{习题 5.10 的两质点三弹簧示意图}
 \end{figure}
 \end{exercise}
 \begin{solution}

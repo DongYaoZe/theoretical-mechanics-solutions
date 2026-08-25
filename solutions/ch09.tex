@@ -12,7 +12,21 @@
 
 \textbf{答案 9.6：} $U_4=-\sum_{\alpha=1}^s(P_\alpha-p_\alpha)\ln(P_\alpha-p_\alpha)$。
 
-\textbf{答案 9.7--9.8：} 按原书答案页 468 的 $Q_i,P_i$ 表达式。
+\textbf{答案 9.7：}
+\[
+\begin{aligned}
+Q_1&=\ln\frac{p_1+4q_2}{4}-2q_1,&P_1&=-\frac12(p_1+4q_2),\\
+Q_2&=\frac12\ln\frac{p_2+4q_1}{4}-\frac12q_2,&P_2&=-2(p_2+4q_1).
+\end{aligned}
+\]
+
+\textbf{答案 9.8：}
+\[
+\begin{aligned}
+Q_1&=\frac1{2p_1p_2^2-q_1}-p_1,&P_1&=q_1-2p_1p_2^2,\\
+Q_2&=\frac1{2p_1^2p_2-q_2}-p_2,&P_2&=q_2-2p_1^2p_2.
+\end{aligned}
+\]
 
 \textbf{答案 9.9：} $Q_1=q_1\cos\omega t+q_2\sin\omega t$，$Q_2=-q_1\sin\omega t+q_2\cos\omega t$，$Q_3=q_3$，动量作同样旋转。
 
@@ -32,7 +46,16 @@
 \]
 并有 $x=v_xt+x_0,y=v_yt+y_0,z=v_zt+z_0$。
 
-\textbf{答案 9.18：} $S=-Et+W$，其中 $W$ 为原书答案页 468 所列径向和角向积分。
+\textbf{答案 9.18：} 对
+$V=a/r^2-bz/r^3=(a-b\cos\theta)/r^2$，
+\[
+S=-Et+W,
+\]
+\[
+W=C_3\varphi+\int\sqrt{2mE-\frac{C_2}{r^2}}\,dr
++\int\sqrt{C_2+2mb\cos\theta-\frac{C_3^2}{\sin^2\theta}-2ma}\,d\theta.
+\]
+
 \end{oddanswers}
 
 \begin{exercise}\label{ex:9.1}验证给定正则变换并求母函数 $U_1(q,Q)$。\end{exercise}\begin{solution}
@@ -122,7 +145,11 @@
 \]
 故该母函数确实生成题给变换。
 \end{solution}
-\begin{exercise}\label{ex:9.3}验证线性变换为正则变换并求其参数。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.3}给定变换
+\[
+Q=q^\alpha\cos(\beta p),\qquad P=q^\alpha\sin(\beta p),
+\]
+确定使其成为正则变换的 $\alpha,\beta$。\end{exercise}\begin{solution}
 原题给出
 \[
  Q=q^\alpha\cos(\beta p),\qquad
@@ -156,7 +183,7 @@
 \]
 与原书附录相符。
 \end{solution}
-\begin{exercise}\label{ex:9.4}求同一正则变换的四类母函数。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.4}对一般正则变换 $(q,p)\leftrightarrow(Q,P)$，证明由辛条件得到的四组正、逆变换偏导关系。\end{exercise}\begin{solution}
 原书本题实际要求由正则变换公式证明四组逆变换偏导关系。设
 \[
  z=\binom q p,\qquad Z=\binom Q P,
@@ -277,7 +304,11 @@
  (P_\alpha-p_\alpha)\ln(P_\alpha-p_\alpha)}.
 \]
 \end{solution}
-\begin{exercise}\label{ex:9.7}验证正则变换的泊松括号关系。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.7}给定第一类母函数
+\[
+U_1(q,Q)=-4q_1q_2+2e^{Q_1+2q_1}+4e^{2Q_2+q_2},
+\]
+求相应的正则变换。\end{exercise}\begin{solution}
 原题给第一类母函数
 \[
  U_1(q,Q)=-4q_1q_2+2e^{Q_1+2q_1}+4e^{2Q_2+q_2}.
@@ -326,7 +357,11 @@
 \]
 在实变量范围还应取对数自变量为正。结果逐项与原书附录 9.7 相符。
 \end{solution}
-\begin{exercise}\label{ex:9.8}验证另一组正则变换和泊松括号关系。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.8}给定第二类（以 $p,Q$ 为自变量）母函数
+\[
+U_2(p,Q)=-p_1^2p_2^2+\ln(Q_1+p_1)+\ln(Q_2+p_2),
+\]
+求相应的正则变换。\end{exercise}\begin{solution}
 原题给出以 $(p,Q)$ 为自变量的母函数
 \[
  U_2(p,Q)=-p_1^2p_2^2+\ln(Q_1+p_1)+\ln(Q_2+p_2).
@@ -371,7 +406,11 @@
 \]
 这些式子由母函数直接产生，因而自动满足正则泊松括号关系；分母不得为零。与原书附录 9.8 一致。
 \end{solution}
-\begin{exercise}\label{ex:9.9}对谐振子作随时间旋转的正则变换，求变换后的哈密顿函数。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.9}对球对称系统
+\[
+H=\frac{p_1^2+p_2^2+p_3^2}{2m}+V(r),
+\]
+作以角速度 $\omega$ 绕 $z$ 轴旋转的时变正则变换，求变换后的坐标、动量及新哈密顿函数。\end{exercise}\begin{solution}
 原题给第三类母函数
 \[
  U_3(q,P,t)=(q_1\cos\omega t+q_2\sin\omega t)P_1
@@ -424,7 +463,11 @@
 \]
 最后一项就是随旋转坐标系出现的 $-\boldsymbol\omega\!\cdot\!\mathbf L$ 项，因为 $L_z=Q_1P_2-Q_2P_1$。这与原书附录 9.9 完全一致。
 \end{solution}
-\begin{exercise}\label{ex:9.10}求给定正则变换的母函数。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.10}给定二次型哈密顿函数
+\[
+H=\frac12(Xq^2+2Yqp+Zp^2),\qquad XZ>Y^2.
+\]
+求振动频率与作用量；再用 $q=\sqrt Z\,Q$ 化为标准简谐振子形式，并求相应母函数。\end{exercise}\begin{solution}
 按原书题设，
 \[
 H=\frac12\left(Xq^2+2Yqp+Zp^2\right),\qquad XZ>Y^2.
@@ -527,7 +570,7 @@ y=y_0+\frac{p_{y0}}m t.
 \]
 因此哈密顿--雅可比法直接给出熟悉的抛物运动；消去 $t$ 后，任一竖直平面内的轨迹都是抛物线。
 \end{solution}
-\begin{exercise}\label{ex:9.12}运用哈密顿--雅可比方程研究对称刚体的定点运动。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.12}用哈密顿--雅可比方程研究对称重刚体的定点运动。\end{exercise}\begin{solution}
 原书题面为“对称重刚体的定点运动”。设固定点到质心的距离为 $l$，质量为 $M$，主惯量
 $I_1=I_2=A$、$I_3=C$。取欧拉角 $(\varphi,\theta,\psi)$，并取势能
 $V=Mgl\cos\theta$；若把 $\theta$ 从相反的竖直方向量起，只需把该势能项反号，以下分离结构不变。
@@ -576,7 +619,7 @@ t-t_0=\int_{\theta_0}^{\theta}\frac{A\,du}{\sqrt{F(u)}},
 允许的章动区间由 $F(\theta)\ge0$ 决定，转向点满足 $F(\theta)=0$；给定
 $(E,\alpha,\beta)$ 后，上述三个求积便完全确定章动、进动和自转。这就是哈密顿--雅可比法对对称重刚体定点运动的积分。
 \end{solution}
-\begin{exercise}\label{ex:9.13}三维谐振子三个方向的动量系数各不相同，求其频率。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.13}三维简谐振子的三个方向劲度系数分别为 $k_1,k_2,k_3$。试用作用量--角变量方法求三个固有频率。\end{exercise}\begin{solution}
 按原书题面，“各不相同”的是三个方向的劲度系数。设
 \[
 H=\sum_{i=1}^3\left(\frac{p_i^2}{2m}+\frac12k_iq_i^2\right),
@@ -751,7 +794,7 @@ E=-\frac{2\pi^2m^3k^4}{(J_r+J_\theta+J_\varphi)^2},
 \]
 也验证了教材随后给出的能量--作用量关系。
 \end{solution}
-\begin{exercise}\label{ex:9.17}质量为 $m$ 的质点在势场 $V(x,y,z)$ 中运动，写出哈密顿--雅可比方程并求作用量。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.17}质量为 $m$ 的质点在势场 $V(x,y,z)$ 中运动。(i) 写出哈密顿--雅可比方程；(ii) 用该方程求 $V=0$ 时的运动规律。\end{exercise}\begin{solution}
 系统的哈密顿量为
 \[
 H=\frac{p_x^2+p_y^2+p_z^2}{2m}+V(x,y,z),
@@ -793,7 +836,11 @@ x-\frac{\alpha}{m}t=C_x,\qquad
 \]
 其中 $v_x=\alpha/m$、$v_y=\beta/m$、$v_z=\gamma/m$。即自由质点作匀速直线运动，与原书附录答案一致。
 \end{solution}
-\begin{exercise}\label{ex:9.18}质点在 $V=a/r-bz/r^3$ 中运动，求哈密顿主函数和特征函数。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:9.18}质点在势场
+\[
+V=\frac{a}{r^2}-\frac{bz}{r^3}
+\]
+中运动，求哈密顿主函数 $S$ 和特征函数 $W$。\end{exercise}\begin{solution}
 原书扫描题面实际为
 \[
 V=\frac{a}{r^2}-\frac{bz}{r^3},

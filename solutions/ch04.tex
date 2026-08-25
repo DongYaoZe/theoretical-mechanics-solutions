@@ -1,19 +1,25 @@
 \chapter{有心力、散射问题}
 \begin{oddanswers}
-\textbf{答案 4.1：} 令 $u=1/\rho$，由轨道微分方程得
+\textbf{答案 4.1：} 令 $u=1/\rho$，则
 \[
-\frac12m'h^2\left[\left(\frac{\mathrm du}{\mathrm d\varphi}\right)^2+u^2\right]+V(1/u)=E',
-\quad m'h^2\left(\frac{\mathrm d^2u}{\mathrm d\varphi^2}+u\right)=-F(1/u).
+\frac12m'h^2\left[\left(\frac{du}{d\varphi}\right)^2+u^2\right]+V(1/u)=E',
 \]
+\[
+m'h^2\left(\frac{d^2u}{d\varphi^2}+u\right)=-\frac{F(1/u)}{u^2}.
+\]
+
 \textbf{答案 4.2：} $-mh^2(6k/\rho^4+1/\rho^3)$。
 
-\textbf{答案 4.3：} $-mh^2(1/\rho^2+\alpha/\rho^3)$。
+\textbf{答案 4.3：} 对 $\rho=k e^{\alpha\varphi}$，
+\[
+\boxed{F(\rho)=-\frac{mh^2(1+\alpha^2)}{\rho^3}}.
+\]
 
 \textbf{答案 4.4：} 由轨道为圆，得吸引力 $F(\rho)\propto\rho^{-5}$。
 
 \textbf{答案 4.5：}
 \[
-\omega=A_1\cos\left(\sqrt{k/m}\,t+\varphi_1\right),\qquad
+x=A_1\cos\left(\sqrt{k/m}\,t+\varphi_1\right),\qquad
 y=A_2\cos\left(\sqrt{k/m}\,t+\varphi_2\right).
 \]
 
@@ -23,16 +29,50 @@ x=A_1e^{\sqrt{k/m}\,t}+B_1e^{-\sqrt{k/m}\,t},\qquad
 y=A_2e^{\sqrt{k/m}\,t}+B_2e^{-\sqrt{k/m}\,t}.
 \]
 
-\textbf{答案 4.7：} 由 $V(\rho)=-k e^{-\alpha\rho}/\rho$ 求导得力 $F(\rho)$；稳定圆周运动和小振动周期见原书答案页 465。
-
-\textbf{答案 4.8--4.12：} 按原书答案页逐题代入轨道方程，分别得到半径突变、椭圆轨道、相遇时间、行星运行时间和近心点速度比结果。
-
-\textbf{答案 4.13：} 轨道方程为
+\textbf{答案 4.7：}
 \[
-\rho=\frac{a(1-\varepsilon^2)}{1+\alpha\cos\alpha\varphi}.
+F(\rho)=-\frac{k e^{-\alpha\rho}(1+\alpha\rho)}{\rho^2}.
+\]
+圆轨道满足 $\ell^2/m=k\rho_0e^{-\alpha\rho_0}(1+\alpha\rho_0)$，稳定条件为
+$\alpha\rho_0<(1+\sqrt5)/2$；径向小振动周期
+\[
+T_r=2\pi\sqrt{\frac{m\rho_0^3}{k e^{-\alpha\rho_0}(1+\alpha\rho_0-\alpha^2\rho_0^2)}}.
 \]
 
-\textbf{答案 4.14：} $\tau=R\,\mathrm d\varphi/[1+(\sqrt2-1)\cos(\varphi-\pi/2)]$。
+\textbf{答案 4.8：} 原圆轨道中引力常数突然减半后新总能量为零，故新轨道为抛物线。
+
+\textbf{答案 4.9：} 在远日点给切向小速度增量时，近心距由角动量与能量守恒确定；一阶变化为正文所列 $\delta r_p$ 式。
+
+\textbf{答案 4.10：} 两体在平方反比引力下由静止径向相落的时间为
+\[
+t_c=\frac{\tau}{4\sqrt2},
+\]
+其中 $\tau$ 为同半长轴椭圆的周期。
+
+\textbf{答案 4.11：} 若 $n=R/q>1$，位于地球轨道以内的时间为
+\[
+\boxed{\frac{1}{3\pi}\frac{n+2}{n}\sqrt{\frac{2(n-1)}{n}}\ \text{年}}.
+\]
+
+\textbf{答案 4.12：} 偏心率
+\[
+\boxed{\varepsilon=\frac{\sqrt n-1}{\sqrt n+1}}.
+\]
+
+\textbf{答案 4.13：} 对 $F(\rho)=-k^2/\rho^2+C/\rho^3$，令
+\[
+\alpha^2=1+\frac{C}{mh^2},
+\]
+则轨道可写为
+\[
+\rho=\frac{a(1-\varepsilon^2)}{1+\varepsilon\cos(\alpha\varphi)}.
+\]
+近圆轨道的近心点进动率符号随 $C$ 的符号而定。
+
+\textbf{答案 4.14：} 日心轨道为
+\[
+\boxed{r=\frac{R}{1+(\sqrt2-1)\cos(\varphi-\pi/2)}}.
+\]
 
 \textbf{答案 4.15：} $r_0<1.62a$。
 
@@ -45,7 +85,14 @@ y=A_2e^{\sqrt{k/m}\,t}+B_2e^{-\sqrt{k/m}\,t}.
 \sigma(\theta)=\frac{k\pi^2}{2E}\frac{\pi-\theta}{\theta^2(2\pi-\theta)^2\sin\theta}.
 \]
 
-\textbf{答案 4.19：} $n=\sqrt{(E+V_0)/E}$，散射截面为原书答案页 466 所列表达式。
+\textbf{答案 4.19：} 对球形有限深势阱，折射率
+\[
+n=\sqrt{\frac{E+V_0}{E}},
+\]
+且在允许角域内
+\[
+\sigma(\theta)=\frac{n^2a^2\left(n\cos\frac\theta2-1\right)\left(n-\cos\frac\theta2\right)}{4\cos\frac\theta2\left(1+n^2-2n\cos\frac\theta2\right)^2}.
+\]
 
 \textbf{答案 4.20：} 临界瞄准距离 $l_{\mathrm{临界}}$ 满足原书答案 $\sqrt{R^2+2GMR/v_0^2}$。
 \end{oddanswers}
@@ -244,9 +291,7 @@ U_{\rm eff}''(\rho_0)=
 当角动量给定时，圆轨道条件的右端随 $\rho_0$ 先增后减，因此在允许范围内内支为稳定圆轨道、外支为不稳定圆轨道；其余运动则按能量 $E$ 与 $U_{\rm eff}$ 的相对位置分为束缚运动或散射运动。
 \end{solution}
 
-\begin{exercise}\label{ex:4.8}
-质点在平方反比引力场中作运动，若 $k$ 突然变为原来数值的一半，试证轨道成为抛物线。
-\end{exercise}
+\begin{exercise}\label{ex:4.8}质点原先在平方反比吸引力 $F=-k/\rho^2$ 下作圆周运动；若 $k$ 突然变为原来的一半，证明此后的轨道为抛物线。\end{exercise}
 \begin{solution}
 这里用到的必要条件是：$k$ 改变以前质点在平方反比引力
 \[
@@ -351,9 +396,7 @@ t_c=\frac{2r_0^{3/2}}{\sqrt{2\mu_g}}
 \]
 \end{solution}
 
-\begin{exercise}\label{ex:4.11}
-某个彗星在地球轨道平面内沿抛物线运动，证明其在地球轨道以内的时间为原书答案所列表达式。
-\end{exercise}
+\begin{exercise}\label{ex:4.11}彗星绕太阳作抛物线运动。设地球轨道半径为 $R$，彗星近日点距离为 $q$，并记 $n=R/q>1$。证明彗星位于地球轨道以内的时间为题中所给表达式。\end{exercise}
 \begin{solution}
 设地球轨道半径为 $R$，彗星近日点到太阳的距离为 $q$。题设
 \[
@@ -449,9 +492,11 @@ n=\frac{\dot\varphi_{\max}}{\dot\varphi_{\min}}
 当 $n=1$ 时得到 $\varepsilon=0$，正好退化为圆轨道，亦与结果相符。
 \end{solution}
 
-\begin{exercise}\label{ex:4.13}
-质点在有心力场中运动，有心力为平方反比力并附加 $\rho^{-3}$ 扰动。证明轨道方程并导出近日点进动率。
-\end{exercise}
+\begin{exercise}\label{ex:4.13}质点在有心力
+\[
+F(\rho)=-\frac{k^2}{\rho^2}+\frac{C}{\rho^3}
+\]
+下运动。求轨道并研究相对于纯平方反比力的近心点进动。\end{exercise}
 \begin{solution}
 设质点质量为 $m$，单位质量角动量
 \[
@@ -801,23 +846,28 @@ b^2=\frac{k}{2E}
 量纲上 $k/E$ 为面积，和散射截面的量纲一致。
 \end{solution}
 
-\begin{exercise}\label{ex:4.19}
-在核子物理中常用硬球势阱。证明经典散射有如光线在球上的折射，并求散射截面。
+\begin{exercise}\label{ex:4.19}质点从无穷远射向半径为 $a$ 的球形有限深势阱
+\[
+V(r)=\begin{cases}0,&r>a,\\-V_0,&r\le a.\end{cases}
+\]
+证明入射和折射角满足类似折射定律的关系，并求散射截面。
 \begin{figure}[ht]
 \centering
-\begin{tikzpicture}[scale=0.7,>=Stealth]
-  \draw[thick,fill=gray!15] (0,0) circle (0.82);
-  \draw[blue!65!black,thick] (-2.8,1.0)--(-0.82,1.0);
-  \draw[blue!65!black,thick] (-0.82,1.0)--(0.25,0.78);
-  \draw[blue!65!black,thick] (0.25,0.78)--(2.6,1.75);
-  \draw[dashed] (-0.82,1.0)--(0,0);
-  \draw[dashed] (0.25,0.78)--(0,0);
-  \draw[->] (-2.5,1.0)--(-1.9,1.0) node[above] {$v$};
-  \draw (0.1,0.22) arc (70:30:0.32);
-  \node at (0.36,0.37) {$\chi$};
-  \node at (0,-1.05) {硬球势阱};
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (0,0) circle (0.95);
+  \fill[blue!5] (0,0) circle (0.95);
+  \draw[dashed] (0,0)--(-0.68,0.67);
+  \draw[blue!65!black,thick,->] (-3.0,1.15)--(-0.68,0.67);
+  \draw[blue!65!black,thick] (-0.68,0.67)--(0.68,0.15);
+  \draw[blue!65!black,thick,->] (0.68,0.15)--(2.8,1.25);
+  \draw[dashed] (0,0)--(0.68,0.15);
+  \node at (0,-1.22) {$V=-V_0$};
+  \node at (1.8,-0.35) {$V=0$};
+  \draw[<->] (0,0)--(0.93,0) node[midway,below] {$a$};
+  \node[above left] at (-1.85,1.02) {$v$};
+  \node[above right] at (1.75,0.78) {$\theta$};
 \end{tikzpicture}
-\caption{习题 4.19 的硬球散射示意图}
+\caption{习题 4.19 的球形有限深势阱散射示意图}
 \end{figure}
 \end{exercise}
 \begin{solution}

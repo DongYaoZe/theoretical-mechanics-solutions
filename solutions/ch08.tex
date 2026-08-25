@@ -32,8 +32,49 @@ x=C_1(\theta-\sin\theta)+C_2,\qquad y=C_1(1-\cos\theta)-\frac{v_0^2}{2g}.
 \end{tikzpicture}
 \caption{习题 8.1 的捷线示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:8.2}试求平面上给定两点之间的最短路径。\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+取竖直向下为 $y$ 正方向。质点从起点出发时已有速率 $v_0$，由机械能守恒，运动到高度坐标 $y$ 处的速率满足
+\[
+v^2=v_0^2+2gy.
+\]
+从给定起点到终点的时间泛函为
+\[
+T[y]=\int \frac{\sqrt{1+y'^2}}{\sqrt{v_0^2+2gy}}\,\mathrm dx,
+\qquad y'=\frac{\mathrm dy}{\mathrm dx}.
+\]
+被积函数不显含 $x$，故由 Beltrami 恒等式
+\[
+L-y'\frac{\partial L}{\partial y'}=
+\frac{1}{\sqrt{v_0^2+2gy}\sqrt{1+y'^2}}=\text{常数}.
+\]
+令
+\[
+Y=y+\frac{v_0^2}{2g},
+\]
+则问题与初速为零的捷线完全相同，只是把纵坐标整体平移。取参数 $\theta$，积分得
+\[
+\boxed{x=C_1(\theta-\sin\theta)+C_2},
+\qquad
+\boxed{y=C_1(1-\cos\theta)-\frac{v_0^2}{2g}}.
+\]
+因此初速不为零时的最速降线仍是摆线，只是其生成圆在竖直方向发生平移。令 $v_0\to0$ 立即退化为通常的捷线结果。
+\end{solution}
+\begin{exercise}\label{ex:8.2}试求平面上给定两点之间的最短路径。\end{exercise}\begin{solution}
+设曲线写成 $y=y(x)$。两点之间的弧长为
+\[
+S[y]=\int_{x_1}^{x_2}\sqrt{1+y'^2}\,\mathrm dx.
+\]
+Euler--Lagrange 方程因被积函数不显含 $y$ 而给出
+\[
+\frac{\partial L}{\partial y'}=
+\frac{y'}{\sqrt{1+y'^2}}=C,
+\]
+故 $y'=C_1$ 为常数，从而
+\[
+\boxed{y=C_1x+C_2}.
+\]
+常数由两个端点唯一确定，所以平面上两点间的最短路径是连接两点的直线段。二次变分为正，因而该驻值确为局部最小值。
+\end{solution}
 \begin{exercise}\label{ex:8.3}试求球面上给定两点之间的最短路径。
 \begin{figure}[ht]
 \centering
@@ -47,11 +88,159 @@ x=C_1(\theta-\sin\theta)+C_2,\qquad y=C_1(1-\cos\theta)-\frac{v_0^2}{2g}.
 \end{tikzpicture}
 \caption{习题 8.3 的球面最短路径示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:8.4}应用光学中的费马原理研究光线在 $xy$ 平面上的传播，已知折射率 $n$ 比氏坐标 $y$。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:8.5}在 $xy$ 平面上给定两点，试用曲线把两点相连，使连线绕 $x$ 轴旋转形成的曲面面积最小。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:8.6}试用哈密顿原理研究有心力问题。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:8.7}试由哈密顿原理直接导出复摆的运动微分方程。\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设球半径为 $R$，曲线位置矢量为 $\vect r(s)$，并以弧长 $s$ 为参数。约束为
+\[
+\vect r\cdot\vect r=R^2,
+\qquad
+\dot{\vect r}^{\,2}=1.
+\]
+最短路即球面上的测地线。对弧长泛函加拉格朗日乘子处理球面约束，Euler 方程可写成
+\[
+\ddot{\vect r}=\lambda(s)\vect r.
+\]
+由 $\vect r\cdot\dot{\vect r}=0$ 以及
+$\vect r\cdot\ddot{\vect r}=-1$ 得
+\[
+\lambda=-\frac1{R^2},
+\qquad
+\ddot{\vect r}=-\frac{1}{R^2}\vect r.
+\]
+因此运动始终位于由初始 $\vect r$ 与 $\dot{\vect r}$ 张成的过球心平面内。该平面可写为
+\[
+\alpha x+\beta y+\gamma z=0,
+\qquad \alpha^2+\beta^2+\gamma^2=1,
+\]
+与球面
+\[
+x^2+y^2+z^2=R^2
+\]
+的交线是一条大圆。故两点间的最短球面路径为连接两点的较短大圆弧：
+\[
+\boxed{\text{最短路径为过球心的大圆弧}}.
+\]
+若两点互为对跖点，则有无穷多条等长的大圆半圆弧。
+\end{solution}
+\begin{exercise}\label{ex:8.4}应用光学中的费马原理研究光线在 $xy$ 平面上的传播，已知折射率 $n$ 比氏坐标 $y$。\end{exercise}\begin{solution}
+设折射率 $n=C/y$（$C>0$），光线写成 $y=y(x)$。Fermat 原理要求光程
+\[
+\mathcal L[y]=\int \frac{C}{y}\sqrt{1+y'^2}\,\mathrm dx
+\]
+取驻值。被积函数不显含 $x$，Beltrami 恒等式给出
+\[
+\frac{C}{y\sqrt{1+y'^2}}=\frac{C}{R},
+\]
+其中 $R>0$ 为积分常数。因此
+\[
+y^2(1+y'^2)=R^2.
+\]
+整理为
+\[
+\frac{\mathrm dx}{\mathrm dy}
+=\pm\frac{y}{\sqrt{R^2-y^2}},
+\]
+积分得
+\[
+(x-x_c)^2+y^2=R^2.
+\]
+所以
+\[
+\boxed{\text{光线是圆弧，圆心位于 }x\text{ 轴上}}.
+\]
+这也可由 Snell 不变量 $n\cos\alpha=\text{常数}$ 得到。
+\end{solution}
+\begin{exercise}\label{ex:8.5}在 $xy$ 平面上给定两点，试用曲线把两点相连，使连线绕 $x$ 轴旋转形成的曲面面积最小。\end{exercise}\begin{solution}
+设连接两点的曲线为 $y=y(x)>0$。绕 $x$ 轴旋转后所得曲面的面积为
+\[
+A[y]=2\pi\int y\sqrt{1+y'^2}\,\mathrm dx.
+\]
+去掉无关常数 $2\pi$，令 $L=y\sqrt{1+y'^2}$。因 $L$ 不显含 $x$，
+\[
+L-y'L_{y'}=\frac{y}{\sqrt{1+y'^2}}=a,
+\]
+其中 $a>0$。于是
+\[
+y'^2=\frac{y^2}{a^2}-1,
+\qquad
+\frac{\mathrm dx}{\mathrm dy}=\frac{a}{\sqrt{y^2-a^2}}.
+\]
+积分得
+\[
+\operatorname{arcosh}\frac ya=\frac{x-b}{a},
+\]
+故极值曲线为悬链线
+\[
+\boxed{y=a\cosh\frac{x-b}{a}}
+\]
+（也可写成 $C_1\cosh[(x+C_2)/C_1]$）。其绕 $x$ 轴旋转所得曲面就是悬链面。常数由两个端点决定；对给定端点若存在多个驻值支，需再比较面积确定全局最小者。
+\end{solution}
+\begin{exercise}\label{ex:8.6}试用哈密顿原理研究有心力问题。\end{exercise}\begin{solution}
+有心力可由势能 $V(r)$ 表示，运动平面内取极坐标 $(r,\varphi)$。作用量为
+\[
+S=\int_{t_1}^{t_2}
+\left[\frac m2(\dot r^2+r^2\dot\varphi^2)-V(r)\right]\mathrm dt.
+\]
+Hamilton 原理 $\delta S=0$ 对 $r$、$\varphi$ 分别变分。对 $\varphi$ 有
+\[
+\frac{\mathrm d}{\mathrm dt}(mr^2\dot\varphi)=0,
+\]
+故
+\[
+\boxed{mr^2\dot\varphi=J=\text{常数}},
+\]
+即角动量守恒。对 $r$ 有
+\[
+m\ddot r-mr\dot\varphi^2+V'(r)=0,
+\]
+亦即
+\[
+\boxed{m\ddot r=\frac{J^2}{mr^3}-V'(r)}.
+\]
+因为 $L$ 不显含时间，还得到能量积分
+\[
+\boxed{E=\frac m2\dot r^2+
+\frac{J^2}{2mr^2}+V(r)}.
+\]
+从而轨道由
+\[
+\varphi-\varphi_0=
+\int_{r_0}^{r}
+\frac{J\,\mathrm d\rho}
+{\rho^2\sqrt{2m[E-V(\rho)]-J^2/\rho^2}}
+\]
+给出（径向反向时取相反号）。这与 Newton 方程或 Hamilton 方程得到的有心力结果完全相同。
+\end{solution}
+\begin{exercise}\label{ex:8.7}试由哈密顿原理直接导出复摆的运动微分方程。\end{exercise}\begin{solution}
+设复摆质量为 $m$，质心到悬点距离为 $h$，关于悬点的转动惯量为 $I$，以最低平衡位置的偏角 $\varphi$ 为广义坐标。其拉格朗日函数为
+\[
+L=\frac12I\dot\varphi^2-mgh(1-\cos\varphi).
+\]
+Hamilton 原理
+\[
+\delta\int_{t_1}^{t_2}L\,\mathrm dt=0,
+\qquad
+\delta\varphi(t_1)=\delta\varphi(t_2)=0
+\]
+给出
+\[
+\delta S=\int_{t_1}^{t_2}
+\left[-I\ddot\varphi-mgh\sin\varphi\right]\delta\varphi\,\mathrm dt=0.
+\]
+因 $\delta\varphi$ 任意，故精确运动方程为
+\[
+\boxed{I\ddot\varphi+mgh\sin\varphi=0}.
+\]
+小振幅时 $\sin\varphi\simeq\varphi$，于是
+\[
+\ddot\varphi+\frac{mgh}{I}\varphi=0,
+\]
+解为
+\[
+\boxed{\varphi=\varphi_0
+\cos\!\left(\sqrt{\frac{mgh}{I}}\,t+\alpha\right)},
+\]
+其中振幅和初相由初始条件确定。
+\end{solution}
 \begin{exercise}\label{ex:8.8}在给定两点之间挂一段均质重绳，求绳在平衡时的形状。
 \begin{figure}[ht]
 \centering
@@ -64,5 +253,56 @@ x=C_1(\theta-\sin\theta)+C_2,\qquad y=C_1(1-\cos\theta)-\frac{v_0^2}{2g}.
 \end{tikzpicture}
 \caption{习题 8.8 的均质重绳示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:8.9}根据雅可比最小作用量原理，求质量为 $m$ 的质点在均匀重力场中的运动轨道。\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设绳线密度为 $\rho$，在竖直平面内写成 $y=y(x)$，取 $y$ 向上。绳长固定为 $l$，故在重力势能
+\[
+V=\rho g\int y\,\mathrm ds
+\]
+之外，要对约束
+\[
+\int\mathrm ds=l
+\]
+引入常数乘子 $\lambda$。于是应使
+\[
+J[y]=\int (\rho gy+\lambda)\sqrt{1+y'^2}\,\mathrm dx
+\]
+取驻值。把 $a=(\rho g)^{-1}$ 乘入常数后，Beltrami 恒等式可写成
+\[
+\frac{y-\lambda_0}{\sqrt{1+y'^2}}=C_1,
+\]
+其中 $\lambda_0$ 是重新定义后的乘子。积分得
+\[
+\boxed{y=C_1\cosh\frac{x+C_2}{C_1}+\lambda_0}.
+\]
+这就是悬链线。$C_1,C_2$ 及 $\lambda_0$ 由两个端点的位置和总绳长 $l$ 三个条件共同确定。由于绳张力处处沿切线，该变分结果也等价于逐段力平衡。
+\end{solution}
+\begin{exercise}\label{ex:8.9}根据雅可比最小作用量原理，求质量为 $m$ 的质点在均匀重力场中的运动轨道。\end{exercise}\begin{solution}
+取 $y$ 轴竖直向上，势能 $V=mgy$，总能量为 $E$。Jacobi 最小作用量原理在固定能量面上写成
+\[
+\delta\int \sqrt{2m(E-mgy)}\,\mathrm ds=0.
+\]
+若轨道写成 $y=y(x)$，则泛函为
+\[
+J[y]=\int \sqrt{2m(E-mgy)}\sqrt{1+y'^2}\,\mathrm dx.
+\]
+由于被积函数不显含 $x$，
+\[
+\frac{\sqrt{2m(E-mgy)}}{\sqrt{1+y'^2}}=C.
+\]
+这个常数正可识别为水平动量 $p_x=mv_x$。因而 $v_x$ 为常数，并有
+\[
+1+y'^2=\frac{2m(E-mgy)}{p_x^2}.
+\]
+对 $x$ 求导（在 $y'\neq0$ 处，随后由连续性延拓）得
+\[
+y''=-\frac{m^2g}{p_x^2}=-\frac{g}{v_x^2}.
+\]
+积分两次，若初始点为 $(x_0,y_0)$、初速度分量为 $(v_{x0},v_{y0})$，则
+\[
+\boxed{
+y-y_0=\frac{v_{y0}}{v_{x0}}(x-x_0)
+-\frac{g}{2v_{x0}^2}(x-x_0)^2
+}.
+\]
+故 Jacobi 原理给出的轨道正是均匀重力场中的抛物线，与通常抛体运动完全一致。
+\end{solution}

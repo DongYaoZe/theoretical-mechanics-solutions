@@ -15,11 +15,11 @@ v_B=v_0\cos\varphi-
 
 \textbf{答案 1.5：} 西北风，风速 $2.12\,\mathrm{m/s}$。
 
-\textbf{答案 1.6：} 原书答案页未给出展开证明；本题列入后续人工推导队列。
+\textbf{答案 1.6：} $v e^{-\theta\cot\alpha}=\text{常数}$。
 
-\textbf{答案 1.7：} 原书答案页未给出展开证明；本题列入后续人工推导队列。
+\textbf{答案 1.7：} $a=v^3/(v_xR)$。
 
-\textbf{答案 1.8：} 原书答案页未给出展开证明；本题列入后续人工推导队列。
+\textbf{答案 1.8：} $a=v\,\mathrm dv/\mathrm d\rho$。
 
 \textbf{答案 1.9：} \[
 (\mathrm{d}s)^2=(\mathrm{d}r)^2+r^2(\mathrm{d}\theta)^2+r^2\sin^2\theta(\mathrm{d}\varphi)^2.
@@ -62,25 +62,28 @@ x=\frac{eA}{m\omega}t-\frac{eA}{m\omega^2}\sin\omega t.
 \]
 注意第一项 $(eA/m\omega)t$ 的存在。
 
-\textbf{答案 1.19：} 原书答案分四种情形给出运动方程，待题图与题面完整转录后补入。
-
-\textbf{答案 1.19：} 四种情形的原书答案分别为
-\begin{align*}
-\ddot\theta+g\sin\theta&=l\omega_0^2\sin(\omega_0t-\theta),\\
-\ddot\theta+(g-A\Omega^2\cos\Omega t)\sin\theta&=0,\\
-\ddot\theta+g\sin\theta&=A\Omega^2\cos\Omega t\cos\theta,\\
-l^2\ddot\theta+\frac{2g\sin\theta}{1+\sin^2\theta}&=0.
-\end{align*}
-小振动近似按原书答案页 461 处理。
-
-\textbf{答案 1.20：} 取 $x$ 轴竖直向下，原点在弹簧悬挂点。解为两个简正振动的叠加
+\textbf{答案 1.19：} 四种悬点运动下分别有
 \[
-x_1=A_1\cos(\omega_1t+\phi_1)+A_2\cos(\omega_2t+\phi_2)+\frac{(m_1+m_2)g}{k_1}+l_1,
+\begin{aligned}
+l\ddot\theta+g\sin\theta&=l\omega_0^2\sin(\omega_0t-\theta),\\
+l\ddot\theta+(g-A\Omega^2\cos\Omega t)\sin\theta&=0,\\
+l\ddot\theta+g\sin\theta&=A\Omega^2\cos\Omega t\cos\theta,\\
+l(1+\sin^2\theta)\ddot\theta+l\sin\theta\cos\theta\,\dot\theta^2+2g\sin\theta&=0.
+\end{aligned}
 \]
+第四种小振动频率为 $\sqrt{2g/l}$。
+
+\textbf{答案 1.20：} 平衡位置
 \[
-x_2=B_1\cos(\omega_1t+\phi_1)+B_2\cos(\omega_2t+\phi_2)+\frac{(m_1+m_2)g}{k_1}+\frac{m_2g}{k_2}+l_1+l_2,
+x_{1e}=l_1+\frac{(m_1+m_2)g}{k_1},\qquad
+x_{2e}=l_1+l_2+\frac{(m_1+m_2)g}{k_1}+\frac{m_2g}{k_2}.
 \]
-其中 $\omega_{1,2}$ 和 $A_i:B_i$ 见原书答案页 462。
+两固有频率满足
+\[
+\omega_{1,2}^2=\frac{m_2k_1+(m_1+m_2)k_2\pm
+\sqrt{[m_2k_1+(m_1+m_2)k_2]^2-4m_1m_2k_1k_2}}{2m_1m_2},
+\]
+模态比 $A_i:B_i=(k_2-m_2\omega_i^2):k_2$。
 
 \textbf{答案 1.21：} 取 $x$ 轴竖直向上，原点位于弹簧无伸缩时质点所在处：
 \[
@@ -106,7 +109,17 @@ v=v_0e^{-(k/m)t},
 h=R(1+\cos\alpha)+\frac R2\cos\alpha,\qquad \alpha=45^\circ.
 \]
 
-\textbf{答案 1.27：} 光滑时作谐振动，角频率为 $\sqrt{g/(4a)}$。粗糙时按原书答案页 462 的能量方程分段处理。
+\textbf{答案 1.27：} 光滑摆线段上质点严格作简谐运动，
+\[
+\ddot s+\frac{g}{4a}s=0,\qquad
+\omega=\sqrt{\frac{g}{4a}}.
+\]
+有摩擦时，若以摆线参数 $\theta$ 表示位置，则一段单向运动中的速度满足
+\[
+v^2=\frac{4ag}{1+\mu^2}e^{\mu(\theta-\pi)}
++2ag\left[\frac{2\mu\sin\theta+(1-\mu^2)\cos\theta}{1+\mu^2}-1\right],
+\]
+反向时按新的初值分段继续。
 
 \textbf{答案 1.28：} 球心以加速度 $g$ 下落、半径按 $v_0t$ 增大的球面。
 
@@ -121,15 +134,41 @@ h=R(1+\cos\alpha)+\frac R2\cos\alpha,\qquad \alpha=45^\circ.
 
 \textbf{答案 1.32：} 北半球向右偏、南半球向左偏 $22.73\,\mathrm m$；竖直偏差为 $13.13\cos\theta\,\mathrm m$。
 
-\textbf{答案 1.33：} 取转动坐标系、原点在 $O$、$x'$ 轴平行于管，运动为两个指数项的叠加；离管条件和作用力按原书答案页 462--463 的分段公式。
+\textbf{答案 1.33：} 令
+\[
+a=\frac{R_1^2}{l},\quad b=\frac{R_2^2}{l},\quad l^2=R_1^2+R_2^2,
+\]
+则转动系中
+\[
+x'(t)=\frac12\left(\frac{v'}{\omega_0}-a\right)e^{\omega_0t}
+-\frac12\left(\frac{v'}{\omega_0}+a\right)e^{-\omega_0t}.
+\]
+临界初速为 $v'_c=\omega_0a$；$v'>v'_c$ 时由 $x'(t_B)=b$ 求到达 $B$ 的时间，$0<v'<v'_c$ 时由 $x'(t_A)=-a$ 求返回 $A$ 的时间。
 
-\textbf{答案 1.34：} 取转动坐标系，按原书答案页 463 的角动量与摩擦方程求解。
+\textbf{答案 1.34：} 角动量守恒给出
+\[
+\omega(x)=\omega_0
+\frac{Ml^2/12+mMa^2/(M+m)}{Ml^2/12+mMx^2/(M+m)}.
+\]
+沿管方向的相对运动满足
+\[
+m\ddot x=m\omega^2x-\mu N\frac{M+m}{M},
+\]
+其中
+\[
+N=\sqrt{m^2g^2+\left(2\omega\dot x+\dot\omega x\right)^2\frac{m^2M^2}{(m+M)^2}}.
+\]
+与初值 $x(0)=a,\dot x(0)=0,\omega(0)=\omega_0$ 联立即确定运动。
 
 \textbf{答案 1.35：} $3.969\times10^5\,\mathrm N$。
 \textbf{答案 1.36：} (i) $0.22\,\mathrm{m/s^2}$；(ii) $1.22\,\mathrm{m/s}$；(iii) 原书给出的对数表达式。
 \textbf{答案 1.37：} $F\ge2mg$。\quad
 \textbf{答案 1.38：} $lM/(M-m)$。
-\textbf{答案 1.39：} 原书答案页 463 的根式表达式。
+\textbf{答案 1.39：} 炮在斜面上滑下后，若水平发射炮弹使炮瞬时停止，则炮弹速度为
+\[
+\boxed{v=\frac{P+p}{p\cos\alpha}\sqrt{2gl\sin\alpha}}.
+\]
+
 \textbf{答案 1.40：} 在墙上约 $3.43\,\mathrm m$ 处碰撞，碰后水平、竖直初速度分量分别为 $5e\,\mathrm{m/s}$ 和 $2.78\,\mathrm{m/s}$。
 \textbf{答案 1.41：} $m_2=\sqrt{m_1m_3}$。\quad
 \textbf{答案 1.42：} 已落于桌上之绳重的 3 倍。
@@ -585,10 +624,7 @@ N_2=\frac{P_2\sin(\theta+\varphi)}{\cos\theta}}.
 这里 $m$ 按原书答案的记号表示未剖分前整个均质球的质量。
 \end{solution}
 
-\begin{exercise}\label{ex:1.12}
-$AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 $EF$ 之间又用绳拉紧，$AE=DF=l/n$。地面是光滑的。求绳中张力及棒两端所受的力。
-
-\end{exercise}
+\begin{exercise}\label{ex:1.12}两根相同的均质杆 $AB,CD$，每根质量为 $M$、长度为 $l$，按原图对称放置，与水平面夹角为 $\alpha$；在 $AE=DF=l/n$ 处用绳 $EF$ 相连，并在杆上放置质量为 $m$ 的物体，接触面光滑。求绳张力及杆端所受作用力。\end{exercise}
 \begin{solution}
 原书扫描图中顶端还悬有质量为 $M$ 的物体，棒与地面的夹角为 $\alpha$。由左右对称性，只分析左棒 $AB$。
 
@@ -903,10 +939,7 @@ $m_2$ 沿右斜面向下的相对加速度同为 $\ddot s$。若要写成地面�
 两条加速度公式与原书附录一致；其符号自动判定实际运动方向。
 \end{solution}
 
-\begin{exercise}\label{ex:1.18}
-在匀强电场中有一带电质点，其质量为 $m$，电荷为 $e$，初速为零。电场强度 $E$ 随时间作角速度为 $\omega$ 的旋转。求质点的运动。
-
-\end{exercise}
+\begin{exercise}\label{ex:1.18}质量为 $m$、电荷为 $e$ 的质点初始静止于固定方向的匀强电场中；场强大小随时间为 $E(t)=A\sin\omega t$，并可忽略重力。求质点的运动。\end{exercise}
 \begin{solution}
 按原书扫描页 438--439 的完整题面，电场方向固定，而场强大小按
 \[
@@ -1015,9 +1048,7 @@ l\ddot\theta+2g\theta=0,
 所以原书给出的小振动频率 $\sqrt{2g/l}$ 仍然正确。
 \end{solution}
 
-\begin{exercise}\label{ex:1.20}
-两质点分别悬挂在串联弹簧系统的下端，求两质点的运动情况。
-\end{exercise}
+\begin{exercise}\label{ex:1.20}第一根弹簧自然长 $l_1$、劲度系数 $k_1$，下端悬挂质量 $m_1$；从 $m_1$ 再悬挂自然长 $l_2$、劲度系数 $k_2$ 的第二根弹簧，其下端悬挂质量 $m_2$。求两质点的运动。\end{exercise}
 \begin{solution}
 按原书完整题面，第一根弹簧自然长、劲度系数分别为 $l_1,k_1$，其下端挂质量 $m_1$；$m_1$ 又悬挂第二根自然长、劲度系数为 $l_2,k_2$ 的弹簧，第二根下端挂质量 $m_2$。取 $x$ 轴竖直向下，原点在第一根弹簧的固定悬点，两个质点坐标为 $x_1,x_2$。
 
@@ -1624,9 +1655,7 @@ v=\sqrt{0.031}\,\mathrm{m/s}\approx0.176\,\mathrm{m/s}.
 \]
 \end{solution}
 
-\begin{exercise}\label{ex:1.34}
-直管在光滑水平面上转动，管内质点与管壁有摩擦，求质点运动。
-\end{exercise}
+\begin{exercise}\label{ex:1.34}质量为 $M$、长度为 $l$ 的直管可在光滑水平面内绕其中点自由转动；管内有质量为 $m$ 的质点，质点与管壁的摩擦系数为 $\mu$。初始时管角速度为 $\omega_0$，质点距管中点为 $a$ 且相对管的速度为零。求质点在管内的运动。\end{exercise}
 \begin{solution}
 按原书题意，管质量为 $M$、长为 $l$，质点质量为 $m$，摩擦系数为 $\mu$；初始时管的角速度为 $\omega_0$，质点距管中点为 $a$，相对管的初速为零。取管中点为相对坐标原点，令 $x$ 轴沿管并指向质点随后滑动的方向，$x$ 为质点相对管中点的坐标，$\omega=\dot\theta$。
 
@@ -1675,7 +1704,7 @@ x(0)=a,\qquad \dot x(0)=0,\qquad \omega(0)=\omega_0
 就唯一确定质点在管内的运动，直到 $|x|=l/2$ 离管。若运动中滑动方向反转，则摩擦项应写成 $-\mu N\,\operatorname{sgn}\dot x$。这与原书答案页 463 的方程组一致。
 \end{solution}
 
-\begin{exercise}\label{ex:1.35}轮船以 $20\,\mathrm{km/h}$ 匀速航行，发动机功率为 $5000\,\mathrm{kW}$，求所受阻力。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:1.35}汽车以 $20\,\mathrm{km/h}$ 匀速行驶，发动机额定功率为 $5000$ 马力，机械效率为 $60\%$。求汽车所受阻力。\end{exercise}\begin{solution}
 原书题面给的是发动机功率 $5000$ 马力、机械效率 $\eta=60\%$。轮船匀速航行时，有效推进功率全部用来克服阻力。取公制马力 $1\,\mathrm{hp}=735\,\mathrm W$，则
 \[
 P_{\rm eff}=0.60\times5000\times735\ \mathrm W,
@@ -1692,7 +1721,7 @@ F=\frac{0.60\times5000\times735}{20/3.6}
 \boxed{F=3.969\times10^5\,\mathrm N}.
 \]
 \end{solution}
-\begin{exercise}\label{ex:1.36}列车总重、功率和阻力已知，分别求指定速度下的加速度、最高速度及由静止启动的运动。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:1.36}火车质量 $m=5.0\times10^5\,\mathrm{kg}$，机车以恒功率 $600\,\mathrm{kW}$ 牵引，运动阻力取 $4.9\times10^5\,\mathrm N$。求速度为 $1\,\mathrm{m/s}$ 时的加速度、极限速度以及由静止启动后的运动规律。\end{exercise}\begin{solution}
 按原书数据取列车质量
 \[
 m=5.0\times10^5\,\mathrm{kg},
@@ -1751,7 +1780,7 @@ x=m\left[
 \]
 与上式联立即给出由静止启动的完整运动。
 \end{solution}
-\begin{exercise}\label{ex:1.37}质量相等的物体 $A,B$，用力将 $A$ 按下，放手后求 $B$ 是否跳起。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:1.37}两个相同质量 $m$ 的物体 $A,B$ 由竖直弹簧（劲度系数 $k$）相连，$B$ 初始放在地面上。将 $A$ 向下压一力 $F$ 后由静止释放，问 $F$ 至少多大时 $B$ 会离开地面？\end{exercise}\begin{solution}
 按原书图 1.37，$A$、$B$ 质量均为 $m$，二者由竖直弹簧连接，$B$ 起初放在地面上。设弹簧劲度系数为 $k$。未另加外力时，$A$ 静止，弹簧的压缩量为
 \[
 \delta_0=\frac{mg}{k}.
@@ -1779,7 +1808,7 @@ F-mg\ge mg.
 \]
 等号时地面对 $B$ 的支持力恰降为零；再大时 $B$ 会真正跳起。
 \end{solution}
-\begin{exercise}\label{ex:1.38}列车最后一节车厢脱离后继续前进，求脱钩后列车停止前的距离。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:1.38}列车总质量为 $M$，原以恒速运行，运动阻力与质量成正比。质量为 $m$ 的末节车厢脱钩，脱钩后在阻力作用下滑行距离 $l$ 后停下；机车牵引力保持不变。求该车厢停下时它与其余列车之间的距离。\end{exercise}\begin{solution}
 原书答案所采用的模型是：脱钩前列车匀速行驶，各节车厢的阻力与质量成正比，脱钩后机车牵引力保持不变。设单位质量受到的阻力为 $q$，脱钩瞬间共同速度为 $v_0$。最后一节质量为 $m$，列车原总质量为 $M$。
 
 脱钩后最后一节只受阻力，减速度大小为 $q$。它前进距离 $l$ 后停止，因此
@@ -1813,7 +1842,7 @@ s-l=l+\frac{m}{M-m}l
 =\boxed{\frac{lM}{M-m}}.
 \]
 \end{solution}
-\begin{exercise}\label{ex:1.39}质点从光滑斜坡滑下并以水平初速度发射炮弹，求炮弹速度。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:1.39}总重为 $P+p$ 的炮（炮身重 $P$、炮弹重 $p$）从倾角为 $\alpha$ 的光滑斜面上由静止下滑距离 $l$，随后水平发射炮弹，使炮身在发射后瞬时停止。求炮弹的发射速度。\end{exercise}\begin{solution}
 按原书题意，大炮沿与水平面成 $\alpha$ 的光滑斜坡从静止滑下距离 $l$，炮身重 $P$，炮弹重 $p$；发射方向水平，并要求发射后炮身瞬时静止。
 
 发射前炮身和炮弹作为整体滑下。由机械能守恒，若发射前共同速度为 $u$，则
@@ -1838,7 +1867,7 @@ v=\frac{P+p}{p\cos\alpha}\sqrt{2gl\sin\alpha}
 \]
 这与原书答案页 463 一致。
 \end{solution}
-\begin{exercise}\label{ex:1.40}以 $60^\circ$ 角、$10\,\mathrm{m/s}$ 速度将小球斜向上抛出，求与竖直墙碰撞后的运动。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:1.40}以 $10\,\mathrm{m/s}$、仰角 $60^\circ$ 抛出一小球，前方 $3\,\mathrm m$ 处有光滑竖直墙；球与墙的恢复系数为 $e$。求碰墙位置以及碰撞后的运动。\end{exercise}\begin{solution}
 原书给出墙距抛出点 $3\,\mathrm m$，碰撞恢复系数为 $e$。取 $x$ 轴水平指向墙，$y$ 轴竖直向上，并按通常的光滑竖直墙碰撞模型处理。抛出瞬间
 \[
 v_{0x}=10\cos60^\circ=5\,\mathrm{m/s},
@@ -1875,7 +1904,7 @@ y(\tau)&=3.43+2.78\,\tau-4.9\tau^2.
 \]
 即碰后仍作抛体运动，水平初速度大小为 $5e\,\mathrm{m/s}$、方向离墙，竖直初速度为 $2.78\,\mathrm{m/s}$。
 \end{solution}
-\begin{exercise}\label{ex:1.41}三个完全弹性的球静止排列在一直线上，依次碰撞后求第二球质量。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:1.41}三个小球质量依次为 $m_1,m_2,m_3$，在一直线上作一维完全弹性碰撞。最初仅 $m_1$ 以速度 $v_1$ 运动，另两球静止；$m_1$ 先撞 $m_2$，随后 $m_2$ 撞 $m_3$。当 $m_1,m_3$ 给定时，求使第三球碰后速度最大的 $m_2$。\end{exercise}\begin{solution}
 设三球质量依次为 $m_1,m_2,m_3$，第一球初速度为 $v_1$，第二、三球初始静止。对一维完全弹性碰撞，质量为 $m_a$、速度为 $u$ 的球撞上静止的质量 $m_b$ 后，后者速度为
 \[
 \frac{2m_a}{m_a+m_b}u.
@@ -1933,7 +1962,7 @@ N=N_1+N_2=3\rho gx.
 \boxed{N=3\times\text{（已落于桌上之绳重）}}.
 \]
 \end{solution}
-\begin{exercise}\label{ex:1.43}轻质线盘在地面上，尾端系轻气球，气球受力上升，求气球上升情况。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:1.43}一条均匀柔绳长为 $l$、线密度为 $\rho$，盘放在地面上；绳尾系在一只轻气球上，气球提供恒定向上的升力 $B$。求绳被逐渐提起时的运动，并讨论能否把整条绳提离地面。\end{exercise}\begin{solution}
 按原书题意，均质软绳全长为 $l$，线密度为 $\rho$，绳盘在地面上，绳尾系于质量忽略的气球，气球受恒定升力 $B$。在尚有绳留在地面上的阶段，设气球高度为 $x$；此时被提起并随气球运动的绳长也是 $x$，其质量为 $\rho x$，速度为 $\dot x$。
 
 新加入运动部分的绳元原来静止在地面上，所以对正在运动的变质量部分写竖直动量方程：

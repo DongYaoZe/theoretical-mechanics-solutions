@@ -2,26 +2,71 @@
 \begin{oddanswers}
 \textbf{答案 13.1：} 按无粘、无旋条件由应力张量方程导出欧拉方程。
 \textbf{答案 13.2：} $y=h_0+a_0L/2g-(a_0/g)x$，不溢出的条件为 $a_0\le2gh_0/L$。
-\textbf{答案 13.3：} $p_0+\rho g(h_0+a_0L/2g)-\rho(a_0x+gy)$。
+\textbf{答案 13.3：} 马德堡半球所需拉力为
+\[
+\boxed{F=\pi R^2p_0}.
+\]
+
 \textbf{答案 13.4：} 坝每米长度受力为 $\rho gH^2/(2\cos\theta)$，对底边力矩为 $\rho gH^3/(6\cos^2\theta)$。
-\textbf{答案 13.5：} $p_0+\rho\omega^2l(L-1/2)$。
-\textbf{答案 13.6：} $p_0^{(n-1)/n}-gz(n-1)\rho_0/(nc^n)$。
-\textbf{答案 13.7：} 上端对杆的压力为 $\rho_0[\rho-h^2\rho_0/(l^2-D^2)]$，下端对杆的竖直压力见原书答案。
+\textbf{答案 13.5：}
+\[
+\boxed{p_{\rm bottom}=p_0+\rho\omega^2l\left(L-\frac l2\right)}.
+\]
+
+\textbf{答案 13.6：} 若 $p=C\rho^n$，
+\[
+\boxed{p(z)=\left[p_0^{(n-1)/n}-\frac{n-1}{nC^{1/n}}gz\right]^{n/(n-1)}}.
+\]
+
+\textbf{答案 13.7：}
+\[
+N_h=\left(\rho-\frac{h^2\rho_0}{l^2-D^2}\right)
+\frac{SlDg}{2\sqrt{l^2-D^2}},
+\]
+\[
+N_v=lSg\left(\rho-\frac{h\rho_0}{\sqrt{l^2-D^2}}\right).
+\]
+
 \textbf{答案 13.8：} $520\,\mathrm{N/m^2}$。
 \textbf{答案 13.9：} 液滴开始不久管口处形成气液分界面，压强保持为气液分界面压强。
 \textbf{答案 13.10：} $4.37\,\mathrm{cm^2}$。
 \textbf{答案 13.11：} 由伯努利方程证明射流到达地面的速率相等。
-\textbf{答案 13.12：} 漏光所需时间为 $\sqrt{2H/g}$ 与 $\sqrt2-1$ 的组合表达式，见原书答案页 470。
-\textbf{答案 13.13：} $\sqrt{2g/\rho}\,\rho/(\sqrt{S^2-s^2})\approx(s/S)\sqrt{2F/\rho S}$。
-\textbf{答案 13.14：} $\sqrt{2gh+2\omega_0^2R^2}$。
-\textbf{答案 13.15：} $\sqrt{2gh+\omega_0^2R^2}$。
+\textbf{答案 13.12：}
+\[
+t_{\rm all}=\frac{S}{s}\sqrt{\frac{2H}{g}},\qquad
+t_{1/2}=\frac{S}{s}(\sqrt2-1)\sqrt{\frac{H}{g}}.
+\]
+
+\textbf{答案 13.13：} 原题所求活塞速度
+\[
+u=\frac{s}{\sqrt{S^2-s^2}}\sqrt{\frac{2F}{\rho S}}
+\simeq\frac{s}{S}\sqrt{\frac{2F}{\rho S}}\quad(s\ll S).
+\]
+
+\textbf{答案 13.14：}
+\[
+\boxed{v=\sqrt{2gh+2la_0}}.
+\]
+
+\textbf{答案 13.15：}
+\[
+\boxed{v=\sqrt{2gh+\omega^2R^2}}.
+\]
+
 \textbf{答案 13.16：} $\sqrt{2gH}$。
 \textbf{答案 13.17：} $\frac12v^2+\frac{\gamma}{\gamma-1}p/\rho=\text{常数}$。
 \textbf{答案 13.18：} 由连续性方程可证截面变化与速度变化的单调关系。
-\textbf{答案 13.19：} $r=(3/2)\sqrt{2\eta v/(\rho-\rho_0)g}$，$m=9\sqrt2\pi[\eta v/(\rho-\rho_0)g]^{3/2}$。
+\textbf{答案 13.19：}
+\[
+r=\frac32\sqrt{\frac{2\eta v}{(\rho-\rho_0)g}},
+\]
+\[
+m=9\sqrt2\,\pi\rho\left[\frac{\eta v}{(\rho-\rho_0)g}\right]^{3/2}.
+\]
+
 \end{oddanswers}
 
-\begin{exercise}\label{ex:13.1}在静止流体中没有切应力，试由应力条件导出无粘流体的欧拉方程。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:13.1}(i) 在静止流体中没有切应力，试由连续介质平衡方程导出静止无粘流体的压强方程；(ii) 对无粘流体，由连续介质动力学方程导出 Euler 方程。\end{exercise}\begin{solution}
 流体中所谓“没有切应力”，应理解为任意取向的微小面元上，面力都只有法向分量。设应力张量为 $\boldsymbol{P}=(p_{ij})$。若对任意单位法向 $\boldsymbol{n}$，面力 $\boldsymbol{P}\boldsymbol{n}$ 都与 $\boldsymbol{n}$ 平行，则每一个方向都是 $\boldsymbol{P}$ 的本征方向，只可能有
 \[
 \boldsymbol{P}=-p\,\boldsymbol{I},\qquad p_{ij}=-p\delta_{ij},
@@ -54,7 +99,7 @@ $f_i$ 是单位体积所受体力。代入 $p_{ij}=-p\delta_{ij}$，得到
 \]
 即无粘流体的欧拉方程（原书式 (13.4.1)）。静止时 $D\boldsymbol v/Dt=0$，它又退化为上面的静力学方程。
 \end{solution}
-\begin{exercise}\label{ex:13.2}小车上有一口水柜，水沿小车方向长度为 $L$，小车以加速度 $a_0$ 前进，求水面形状及不溢出条件。
+\begin{exercise}\label{ex:13.2}小车上有一口敞口水柜，沿小车方向长度为 $L$；静止时水深为 $h_0$，水面距柜口尚有余量 $h$。小车以加速度 $a_0$ 前进，求自由液面形状、水不溢出的条件以及水中的压强分布。
 \begin{figure}[ht]
 \centering
 \begin{tikzpicture}[scale=0.7,>=Stealth]
@@ -148,7 +193,7 @@ M=\int_0^{H/\cos\theta}
 \]
 等效合力作用点距坝底沿斜面为 $M/F=H/(3\cos\theta)$。由于静水压随深度线性增大，坝的下部既承受更大的局部压力，又承担更大的抗倾覆要求，所以实际水坝必须做成上窄下宽。
 \end{solution}
-\begin{exercise}\label{ex:13.5}离心机高速旋转时，试管内液体深度为 $h$，求管底压强。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:13.5}离心机中的直试管沿半径方向放置，液柱长度为 $l$，管底距转轴为 $L$，液体密度为 $\rho$，离心机角速度为 $\omega$，自由液面受大气压 $p_0$。求管底压强。\end{exercise}\begin{solution}
 按原书记号，试管沿半径方向近似水平放置，液柱长度为 $l$，试管底距转轴为 $L$，液体密度为 $\rho$，角速度为 $\omega$。于是自由液面所在半径为 $L-l$。
 
 在随离心机转动的参考系中，液体静止。忽略重力在试管轴向上的分量，沿半径 $r$ 的平衡条件为
@@ -203,7 +248,7 @@ p=p_0e^{-gz/C},
 \]
 正好恢复恒温模型的指数气压公式。
 \end{solution}
-\begin{exercise}\label{ex:13.7}圆柱形光滑玻璃筒内有顶棒，求顶棒所受压力。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:13.7}光滑圆柱形杯内斜放一根均质棒，棒长 $l>D$、截面积 $S$、密度 $\rho$；杯的内径为 $D$，水密度为 $\rho_0$、水深为 $h$。棒的两端分别接触杯壁/杯底，求两端对杯的水平压力及下端竖直压力。\end{exercise}\begin{solution}
 按原题设，棒的横截面积记为 $S$，长度为 $l>D$，棒密度为 $\rho$，水密度为 $\rho_0$，水深为 $h$。棒的两端与光滑杯壁接触。设棒与水平面的夹角为 $\alpha$，则由几何关系
 \[
 \cos\alpha=\frac Dl,\qquad
@@ -269,21 +314,30 @@ p=\frac FA=\rho v^2
 \]
 这里使用的是题目给定的“撞墙后法向速度降为零”的动量通量模型；结果的量纲为 $\mathrm{kg\,m^{-1}s^{-2}}=\mathrm{Pa}$。
 \end{solution}
-\begin{exercise}\label{ex:13.9}图示沸腾水中使液速保持一定的装置，改变阀门高度可改变流速，说明其原理。
+\begin{exercise}\label{ex:13.9}图示为静脉滴注生理盐水的恒压头装置。通气管下端 $A$ 插入液面下，滴注开始后 $A$ 处成为气液分界面并保持大气压。说明为什么流量可近似保持恒定，以及改变通气管下端 $A$ 的高度为什么能改变滴注速度。
 \begin{figure}[ht]
 \centering
-\begin{tikzpicture}[scale=0.68,>=Stealth]
-  \draw[thick] (-1.2,0)--(-1.2,2.3)--(1.2,2.3)--(1.2,0)--cycle;
-  \draw[blue!60!black,thick] (-1.15,0.35)--(1.15,0.35);
-  \draw[thick] (0,2.3)--(0,3.0);
-  \draw[thick] (0,3.0)..controls (0.8,3.35) and (1.2,3.35)..(1.2,3.0)--(1.2,1.15);
-  \draw[fill=gray!25] (1.05,1.05) rectangle (1.35,1.25);
-  \draw[->] (1.2,1.05)--(1.2,0.35) node[right] {$v$};
-  \draw[<->] (1.65,0.35)--(1.65,1.15) node[midway,right] {$h$};
-  \node at (0,1.15) {沸腾水};
-  \node[right] at (1.4,1.15) {阀门};
+\begin{tikzpicture}[scale=0.78,>=Stealth]
+  % inverted saline bottle/reservoir
+  \draw[thick,rounded corners=2pt] (-1.3,0.2) rectangle (1.3,3.6);
+  \fill[blue!10] (-1.25,0.25) rectangle (1.25,3.15);
+  \draw[blue!60!black,thick] (-1.25,3.15)--(1.25,3.15);
+  \node at (0,2.0) {生理盐水};
+  % air tube from top, open lower end A
+  \draw[thick] (-0.55,4.25)--(-0.55,1.25);
+  \draw[thick] (-0.75,4.25)--(-0.35,4.25);
+  \draw[thick] (-0.7,1.25)--(-0.4,1.25);
+  \fill (-0.55,1.25) circle (0.045) node[left] {$A$};
+  \draw[->] (-0.95,4.05)--(-0.62,4.05) node[left] {空气};
+  % outlet tubing to B
+  \draw[thick] (0.65,0.2)--(0.65,-0.55)--(2.35,-0.55)--(2.35,-1.45);
+  \fill (2.35,-1.45) circle (0.045) node[right] {$B$};
+  \draw[->] (2.35,-1.45)--(2.35,-2.0) node[below] {$v$};
+  \draw[<->] (1.75,1.25)--(1.75,-1.45) node[midway,right] {$H$};
+  \draw[dashed] (-0.55,1.25)--(1.75,1.25);
+  \draw[dashed] (1.75,-1.45)--(2.35,-1.45);
 \end{tikzpicture}
-\caption{习题 13.9 的恒速出流装置示意图}
+\caption{习题 13.9 的静脉滴注恒压头装置示意图}
 \end{figure}
 \end{exercise}\begin{solution}
 这是静脉滴注装置的恒压头原理。与外界相通的进气管下端为 $A$。开始滴注后，瓶内液面下降使瓶内气体压强略低于大气压；很快空气便从进气管进入，直至管口 $A$ 恰好成为气液分界处。此后只要有液体流出，就有空气泡从 $A$ 补入，因此 $A$ 点始终满足
@@ -300,7 +354,7 @@ H_A=\frac{p_0}{\rho g}+z_A,
 
 因此，改变管口 $A$ 的高度就是改变恒定的可用压头，从而改变稳定滴注速度。这也解释了原书答案所说的：滴注开始不久以后，$A$ 始终保持为气液分界面，所以该处压强保持为大气压。
 \end{solution}
-\begin{exercise}\label{ex:13.10}灭火喷筒向上喷水，给定喷口截面和流量，求水柱在指定高度的截面。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:13.10}喷口截面积为 $1.5\,\mathrm{cm^2}$，竖直向上的水流量为 $60\,\mathrm{L/min}$。求离喷口 $2\,\mathrm m$ 高处水柱的截面积。\end{exercise}\begin{solution}
 忽略空气阻力，且自由水柱各处压强均为大气压。喷口面积与流量为
 \[
 A_0=1.5\,\mathrm{cm^2}=1.5\times10^{-4}\,\mathrm{m^2},\qquad
@@ -376,7 +430,7 @@ t(h)=\frac{S}{s}\sqrt{\frac{2}{g}}\left(\sqrt H-\sqrt h\right).
 \]
 可见前一半水量流出较快，后一半因水头降低而耗时更长。
 \end{solution}
-\begin{exercise}\label{ex:13.13}注射器活塞面积为 $S$、针头面积为 $s$，以力 $F$ 推动活塞，求液体从针头射出的速率。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:13.13}注射器活塞面积为 $S$、针头截面积为 $s$，以恒力 $F$ 推动活塞，液体密度为 $\rho$。忽略摩擦和高度差，求活塞移动的速率。\end{exercise}\begin{solution}
 原书题面问的是“活塞移动的速率”；当前转录题面写成了“针头射出的速率”。二者由同一推导同时得到。设液体密度为 $\rho$，活塞速度为 $u$，针头出口速度为 $v$。不可压缩条件给出
 \[
 Su=sv,
@@ -407,7 +461,7 @@ p_1-p_0=\frac{F}{S}.
  \simeq \sqrt{\frac{2F}{\rho S}}\quad(s\ll S)}.
 \]
 \end{solution}
-\begin{exercise}\label{ex:13.14}洒水车水箱后端有小孔，水箱以匀加速度前进，求水从小孔流出的速率及液柱长度。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:13.14}洒水车水箱沿行进方向长度为 $2l$，后端有小孔；静止时小孔在水面下 $h$，水箱随车以加速度 $a_0$ 匀加速前进。求水相对小孔的流出速率。\end{exercise}\begin{solution}
 原书题面给定水槽沿行进方向的长度为 $2l$，并非另求“液柱长度”；当前题面对此有转录压缩。以下按原书参数求出流速率。
 
 在随车以加速度 $a_0$ 前进的参考系中，液体还受到向后的惯性力。取 $x$ 轴沿车前进方向、$z$ 轴竖直向上，则静止液体的自由面满足
@@ -429,7 +483,7 @@ h'=h+\frac{a_0l}{g}.
 \]
 当 $a_0\to0$ 时退化为通常的托里拆利公式 $v=\sqrt{2gh}$。
 \end{solution}
-\begin{exercise}\label{ex:13.15}圆柱形水箱绕自身轴匀速转动，水箱侧壁有小孔，求水从小孔流出的速率。\end{exercise}\begin{solution}
+\begin{exercise}\label{ex:13.15}圆柱形水箱绕自身轴以角速度 $\omega$ 匀速转动，半径为 $R$；侧壁小孔比自由液面最低点低 $h$。求水相对于水箱从小孔流出的速率。\end{exercise}\begin{solution}
 原书还给出角速度 $\omega$、水槽半径 $R$，并说明小孔比槽中自由液面的最低点低 $h$；这些量在当前简写题面中被省略。
 
 在与水槽共同转动的参考系中，远离小孔的液体相对水槽静止。离心力对应的势为 $-\omega^2r^2/2$，因此稳态伯努利积分可写成

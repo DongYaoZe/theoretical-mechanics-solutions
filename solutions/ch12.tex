@@ -1,12 +1,297 @@
 \chapter{流体运动学}
 \begin{oddanswers}
 \textbf{答案 12.1：} $\vect v=-\omega y\vect i+\omega x\vect j$。
-\textbf{答案 12.2：} 四种速度场分别按原书答案页 469--470 给出流线、旋度、散度和速度势。
+\textbf{答案 12.2：} 五个速度场的流线、胁变速率张量与转动角速度见各小问正文推导；其中 (i)、(ii)、(iv)、(v) 散度为零，(iii) 一般可压缩；(i)、(ii)、(iv) 在奇点外无旋并可写出速度势。
+
 \textbf{答案 12.3：} (i) $\vect v=3a(x^2-y^2)\vect i-6axy\vect j$，流线 $y^3-3x^2y=C$；(ii) $\vect v=-(c/2\pi\rho)\vect e_\varphi$，流线为 $\rho=\text{常数}$。
-\textbf{答案 12.4：} 流线方程和速度分量见原书答案页 470。
+\textbf{答案 12.4：}
+\[
+y(x^2+y^2+1)=C\,x(x^2+y^2-1),
+\]
+且
+\[
+v_x=A\left[\frac{x+1}{(x+1)^2+y^2}+\frac{x-1}{(x-1)^2+y^2}-\frac{x}{x^2+y^2}\right],
+\]
+\[
+v_y=Ay\left[\frac1{(x+1)^2+y^2}+\frac1{(x-1)^2+y^2}-\frac1{x^2+y^2}\right].
+\]
+
 \end{oddanswers}
 
-\begin{exercise}\label{ex:12.1}某一流动的拉格朗日描述为题面所给参数方程，试改用欧拉方式描述速度场。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:12.2}给定五种速度场，试描绘流线，计算张变速率、切变速率和转动角速度；若无旋求速度势，并判断可压缩性。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:12.3}已知两组速度势，试求速度场和流线。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:12.4}已知速度势为复变函数 $A\ln(z-1/z)$ 的实部，求速度势和流线。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:12.1}某一流动的拉格朗日描述为题面所给参数方程，试改用欧拉方式描述速度场。\end{exercise}\begin{solution}
+原描述可写成
+\[
+x=r_0\cos(\omega t+\varphi_0),\qquad
+ y=r_0\sin(\omega t+\varphi_0),
+\]
+其中
+\[
+r_0=\sqrt{x_0^2+y_0^2},\qquad
+\varphi_0=\arctan\frac{y_0}{x_0}.
+\]
+对时间求导：
+\[
+\dot x=-\omega r_0\sin(\omega t+\varphi_0)=-\omega y,
+\]
+\[
+\dot y=\omega r_0\cos(\omega t+\varphi_0)=\omega x.
+\]
+因此消去粒子标号 $(x_0,y_0)$ 后，Euler 描述的速度场为
+\[
+\boxed{\vect v(x,y,t)=-\omega y\,\vect i+\omega x\,\vect j},
+\qquad v_z=0.
+\]
+这是绕原点作角速度 $\omega$ 的刚体转动。其散度为零，而旋度为
+$\nabla\times\vect v=2\omega\vect k$，故流体微团的转动角速度正是 $\omega\vect k$。
+\end{solution}
+\begin{exercise}\label{ex:12.2}给定五种速度场，试描绘流线，计算张变速率、切变速率和转动角速度；若无旋求速度势，并判断可压缩性。\end{exercise}\begin{solution}
+记
+\[
+\dot e_{ij}=\frac12\left(\frac{\partial v_i}{\partial x_j}
++\frac{\partial v_j}{\partial x_i}\right),
+\qquad
+\vect\Omega=\frac12\nabla\times\vect v.
+\]
+$\operatorname{tr}\dot{\mat e}=\nabla\cdot\vect v$；因此散度为零即不可压缩。以下各式都在速度场的奇点之外成立。
+
+\textbf{(i)}
+\[
+v_x=\frac{kx}{r^2},\qquad v_y=\frac{ky}{r^2},\qquad r^2=x^2+y^2.
+\]
+由 $\mathrm dy/\mathrm dx=y/x$ 得
+\[
+\boxed{y=C_1x,\qquad z=C_2}.
+\]
+胁变速率张量为
+\[
+\boxed{
+\dot{\mat e}=\frac{k}{r^4}
+\begin{pmatrix}
+y^2-x^2&-2xy&0\\
+-2xy&x^2-y^2&0\\
+0&0&0
+\end{pmatrix}}.
+\]
+这里 $\nabla\cdot\vect v=0$、$\vect\Omega=0$，故不可压缩且无旋。速度势满足 $\vect v=\nabla\Phi$：
+\[
+\boxed{\Phi=k\ln r+C}.
+\]
+
+\textbf{(ii)}
+\[
+v_x=-\frac{ky}{r^2},\qquad v_y=\frac{kx}{r^2}.
+\]
+速度只有极向分量 $v_\varphi=k/r$，所以流线为
+\[
+\boxed{r^2=C_2,\qquad z=C_1}.
+\]
+有
+\[
+\boxed{
+\dot{\mat e}=\frac{k}{r^4}
+\begin{pmatrix}
+2xy&y^2-x^2&0\\
+y^2-x^2&-2xy&0\\
+0&0&0
+\end{pmatrix}}.
+\]
+散度为零；在 $r\ne0$ 处旋度也为零，故
+\[
+\boxed{\Phi=k\arctan(y/x)+C}.
+\]
+这个势是多值的，绕原点一周增加 $2\pi k$；原点是点涡奇点。
+
+\textbf{(iii)}
+\[
+v_x=-\frac{2xyz}{r^2},\quad
+v_y=\frac{(x^2-y^2)z}{r^2},\quad
+v_z=\frac{y}{r^2}.
+\]
+沿流线计算可找到两个独立积分
+\[
+\boxed{\frac{x^2+y^2}{x}=C_1},
+\qquad
+\boxed{x e^{z^2}=C_2}
+\quad\left(\text{即 }x=C_2e^{-z^2}\right).
+\]
+胁变速率为
+\[
+\boxed{
+\dot{\mat e}=\frac1{r^4}
+\begin{pmatrix}
+2yz(x^2-y^2)&xz(3y^2-x^2)&-xy(r^2+1)\\
+xz(3y^2-x^2)&-4x^2yz&\frac12(x^2-y^2)(r^2+1)\\
+-xy(r^2+1)&\frac12(x^2-y^2)(r^2+1)&0
+\end{pmatrix}}.
+\]
+其散度为
+\[
+\boxed{\nabla\cdot\vect v=-\frac{2yz}{r^2}},
+\]
+故一般可压缩。旋转角速度为
+\[
+\boxed{
+\vect\Omega=
+\frac12\begin{pmatrix}
+-\dfrac{(x^2-y^2)(r^2-1)}{r^4}\\[2mm]
+-\dfrac{2xy(r^2-1)}{r^4}\\[2mm]
+\dfrac{2xz}{r^2}
+\end{pmatrix}},
+\]
+一般不为零，所以不存在全局速度势。
+
+\textbf{(iv)}
+\[
+\begin{aligned}
+v_x&=-A+B\frac{x^2-y^2}{r^4}-\frac{ky}{r^2},\\
+v_y&=2B\frac{xy}{r^4}+\frac{kx}{r^2},\qquad v_z=0.
+\end{aligned}
+\]
+沿流线的积分为
+\[
+\boxed{Ay+k\ln r-\frac{By}{r^2}=C_1,\qquad z=C_2}.
+\]
+胁变速率写成
+\[
+\boxed{
+\dot{\mat e}=\frac1{r^6}
+\begin{pmatrix}
+2Bx(3y^2-x^2)+2kxy r^2&-2By(3x^2-y^2)-k(x^4-y^4)&0\\
+-2By(3x^2-y^2)-k(x^4-y^4)&2Bx(x^2-3y^2)-2kxy r^2&0\\
+0&0&0
+\end{pmatrix}}.
+\]
+散度与旋度都为零，故不可压缩、无旋，并可取速度势
+\[
+\boxed{\Phi=-Ax-\frac{Bx}{r^2}+k\arctan(y/x)+C}.
+\]
+
+\textbf{(v)} 令
+\[
+F=\alpha\rho^n e^{-k(n+1)\varphi},
+\qquad v_\rho=kF,\quad v_\varphi=F,\quad v_z=0.
+\]
+流线满足
+\[
+\frac{\mathrm d\rho}{v_\rho}
+=\frac{\rho\,\mathrm d\varphi}{v_\varphi},
+\]
+所以
+\[
+\boxed{\rho^{n+1}e^{-k(n+1)\varphi}=C_1,\qquad z=C_2}.
+\]
+在正交柱坐标基 $(\vect e_\rho,\vect e_\varphi,\vect e_z)$ 中，胁变速率最简洁地写成
+\[
+\boxed{
+\begin{aligned}
+\dot e_{\rho\rho}&=kn\frac{F}{\rho},\\
+\dot e_{\varphi\varphi}&=-kn\frac{F}{\rho},\\
+\dot e_{\rho\varphi}=\dot e_{\varphi\rho}
+&=\frac{F}{2\rho}\{n-1-k^2(n+1)\},\\
+\dot e_{zz}&=0.
+\end{aligned}}
+\]
+故
+\[
+\boxed{\nabla\cdot\vect v=0},
+\]
+即按速度分量的通常物理定义，该流动是不可压缩的。原书某些扫描/排印版本在此处可辨出“可压缩”字样，但它与直接求散度及上式迹为零相冲突，应以计算结果为准。
+
+旋度只有 $z$ 分量：
+\[
+(\nabla\times\vect v)_z
+=\alpha(n+1)(1+k^2)\rho^{n-1}e^{-k(n+1)\varphi},
+\]
+因此
+\[
+\boxed{\Omega_z=\frac{\alpha}{2}(n+1)(1+k^2)
+\rho^{n-1}e^{-k(n+1)\varphi}}.
+\]
+一般有旋，故不存在速度势（退化参数使上述旋度为零时除外）。
+\end{solution}
+\begin{exercise}\label{ex:12.3}已知两组速度势，试求速度场和流线。\end{exercise}\begin{solution}
+速度势满足 $\vect v=\nabla\Phi$。
+
+\textbf{(i)}
+\[
+\Phi=a x(x^2-3y^2).
+\]
+于是
+\[
+\boxed{v_x=3a(x^2-y^2)},
+\qquad
+\boxed{v_y=-6axy},
+\qquad v_z=0.
+\]
+流线满足
+\[
+\frac{\mathrm dy}{\mathrm dx}=
+\frac{-2xy}{x^2-y^2}.
+\]
+直接微分
+\[
+y^3-3x^2y
+\]
+沿速度场为零，故
+\[
+\boxed{y^3-3x^2y=C}.
+\]
+
+\textbf{(ii)} 在极坐标中
+\[
+\Phi=-\frac{c}{2\pi}\varphi.
+\]
+因此
+\[
+v_\rho=\frac{\partial\Phi}{\partial\rho}=0,
+\qquad
+v_\varphi=\frac1\rho\frac{\partial\Phi}{\partial\varphi}
+=-\frac{c}{2\pi\rho}.
+\]
+即
+\[
+\boxed{\vect v=-\frac{c}{2\pi\rho}\vect e_\varphi},
+\]
+速度处处沿圆周方向，所以
+\[
+\boxed{\rho=\text{常数}}
+\]
+是流线。原点是势函数多值性的奇点。
+\end{solution}
+\begin{exercise}\label{ex:12.4}已知速度势为复变函数 $A\ln(z-1/z)$ 的实部，求速度势和流线。\end{exercise}\begin{solution}
+设复变量 $z=x+iy$，复势
+\[
+W(z)=A\ln\left(z-\frac1z\right)
+=A\{\ln(z-1)+\ln(z+1)-\ln z\}.
+\]
+速度势是 $\Phi=\Re W$，所以
+\[
+\Phi=A\left[
+\frac12\ln((x-1)^2+y^2)
++\frac12\ln((x+1)^2+y^2)
+-\frac12\ln(x^2+y^2)
+\right].
+\]
+求梯度得到
+\[
+\boxed{
+v_x=A\left[
+\frac{x+1}{(x+1)^2+y^2}
++\frac{x-1}{(x-1)^2+y^2}
+-\frac{x}{x^2+y^2}
+\right]},
+\]
+\[
+\boxed{
+v_y=Ay\left[
+\frac1{(x+1)^2+y^2}
++\frac1{(x-1)^2+y^2}
+-\frac1{x^2+y^2}
+\right]}.
+\]
+复势的虚部是流函数（差一个整体符号只改变流线常数的取法）。令 $\Im W=\text{常数}$ 并取正切，可整理为
+\[
+\boxed{y(x^2+y^2+1)=C\,x(x^2+y^2-1)}.
+\]
+这就是流线族。$z=0$ 与 $z=\pm1$ 是复势的奇点，流线表达式应在避开这些点的区域理解。
+\end{solution}

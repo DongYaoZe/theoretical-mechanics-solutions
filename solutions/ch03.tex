@@ -7,7 +7,10 @@
 R\ddot\theta=R\omega_0^2\sin\theta\cos\theta-g\sin\theta.
 \]
 
-\textbf{答案 3.3：} $v=\sqrt{gl/3}$。
+\textbf{答案 3.3：} 链全部离开桌边时
+\[
+\boxed{v=\frac{\sqrt{3gl}}{2}}.
+\]
 
 \textbf{答案 3.4：}
 \[
@@ -15,7 +18,12 @@ R\ddot\theta=R\omega_0^2\sin\theta\cos\theta-g\sin\theta.
 \qquad \dot x_O=0.
 \]
 
-\textbf{答案 3.5：} 质点滑到 $B$ 点时环的速度为 $l\omega_0/(l+\pi R)$；滑到 $C$ 点时环的角速度为 $\omega_0$，相对速度为 $2\sqrt{Rg}$。
+\textbf{答案 3.5：} 质点到 $B$ 点时
+\[
+\dot\phi_B=\frac{I\omega_0}{I+mR^2},\qquad
+u_B=\sqrt{2Rg+\frac{I\omega_0^2R^2}{I+mR^2}};
+\]
+到 $C$ 点时 $\dot\phi_C=\omega_0$、$u_C=2\sqrt{Rg}$。
 
 \textbf{答案 3.6：} 小幅运动周期为 $\pi\sqrt{6(R-r)/g}$。
 
@@ -24,11 +32,11 @@ R\ddot\theta=R\omega_0^2\sin\theta\cos\theta-g\sin\theta.
 \begin{aligned}
 F_r&=m(\ddot r-r\dot\theta^2-r\dot\varphi^2\sin^2\theta),\\
 F_\theta&=m(r\ddot\theta+2\dot r\dot\theta-r\dot\varphi^2\sin\theta\cos\theta),\\
-F_\varphi&=m(r\ddot\varphi+2\dot r\dot\varphi+2r\dot\theta\dot\varphi\cot\theta).
+F_\varphi&=m(r\sin\theta\,\ddot\varphi+2\dot r\sin\theta\,\dot\varphi+2r\cos\theta\,\dot\theta\dot\varphi).
 \end{aligned}
 \]
 
-\textbf{答案 3.8--3.9：} 由两个广义坐标的拉格朗日方程得到原书答案页 464 所列联立方程。
+\textbf{答案 3.8--3.9：} 选题面所示两个广义坐标后，直接由 Euler--Lagrange 方程得到正文列出的两组耦合运动方程。
 
 \textbf{答案 3.10：} $\ddot\theta+\omega_0^2\sin\theta=0$。
 
@@ -50,7 +58,11 @@ F_\varphi&=m(r\ddot\varphi+2\dot r\dot\varphi+2r\dot\theta\dot\varphi\cot\theta)
 
 \textbf{答案 3.19：} $\cos\theta=2/3$。
 
-\textbf{答案 3.20：} 由法向运动方程 $N=mv^2/R$，压力比等于该点曲率。
+\textbf{答案 3.20：} 若抛物线写为 $y=x^2/(2a)$，则法向压力为
+\[
+\boxed{N=m\bigl(v_0^2+2gy_0+ga\bigr)\kappa},
+\]
+因此在同一条轨道上 $N$ 与曲率 $\kappa$ 成正比。
 
 \textbf{答案 3.21：} 时间平移、空间平移和空间转动分别给出能量、总动量和总角动量守恒。
 \end{oddanswers}
@@ -158,9 +170,7 @@ m\ddot x+kx+mg=0.
 其中 $C_1,C_2$ 由初始条件确定。
 \end{solution}
 
-\begin{exercise}\label{ex:3.2}
-半径为 $R$ 的光滑钢丝圆圈以角速度 $\omega_0$ 绕竖直直径转动。质点 $M$ 穿在圆圈上，求运动方程及平衡位置附近的小振动频率。
-\end{exercise}
+\begin{exercise}\label{ex:3.2}半径为 $R$ 的光滑金属圆环绕其竖直直径以恒角速度 $\omega_0$ 转动，质量为 $m$ 的质点可在环上滑动。建立运动方程，讨论平衡位置及其小振动与临界角速度，并求题设由 $C$ 到 $B$ 的运动时间。\end{exercise}
 \begin{solution}
 按原书题图，令 $\theta$ 为质点所在半径与最低点方向 $OC$ 的夹角，故 $\theta=0$ 在最低点 $C$。圆圈绕竖直直径以恒定角速度 $\omega_0$ 转动，质点质量记为 $m$。质点到转轴的距离为 $R\sin\theta$，因此
 \[
@@ -226,8 +236,7 @@ t_{C\to B}=\sqrt{\frac{R}{\omega_0^2R+g}}
 在 $\omega_0<\omega_c$ 时，除最低点外离心惯性力的切向分量不足以抵消重力切向分量；超过临界值后，两者可在离开最低点的位置相抵。恰在临界值时最低点是退化稳定平衡，线性小振动频率为零。
 \end{solution}
 
-\begin{exercise}\label{ex:3.3}
-匀质链长为 $l$，一部分置于光滑水平桌面上，另一部分垂下。问在链全部离开桌面的瞬间，链的速度多大？
+\begin{exercise}\label{ex:3.3}均匀链长为 $l$，初始时一半放在光滑水平桌面上、一半竖直悬下，并由静止释放。求链恰好全部离开桌边时的速度。
 \begin{figure}[ht]
 \centering
 \begin{tikzpicture}[scale=0.7,>=Stealth]
@@ -278,9 +287,7 @@ x(t)=\frac l2\cosh\left(\sqrt{\frac gl}\,t\right).
 也可直接由能量守恒得到同一结果。
 \end{solution}
 
-\begin{exercise}\label{ex:3.4}
-用手扶持均质杆 $AB$ 使其立于光滑水平面上，放手任其倾倒，求解运动。已知杆长为 $2l$。
-\end{exercise}
+\begin{exercise}\label{ex:3.4}长为 $2l$ 的均质细杆 $AB$ 两端均在光滑水平面上接触，初始时杆与水平面夹角为 $\alpha$ 且由静止开始倒下。求杆的运动。\end{exercise}
 \begin{solution}
 按原书题图，设杆与水平面的夹角为 $\theta$，放手时 $\theta=\alpha$ 且 $\dot\theta=0$。杆长为 $2l$，质心记为 $O$，故只要端点 $A$ 仍与光滑水平面接触，就有
 \[
@@ -325,9 +332,7 @@ t=\sqrt{\frac{l}{6g}}
 这与 $x_O=\text{常数}$ 一起完全确定杆的运动。
 \end{solution}
 
-\begin{exercise}\label{ex:3.5}
-空心圆环可绕竖直直径转动，环上有质点从静止点 $A$ 出发，在微小扰动下滑动。求质点滑到 $B,C$ 点时的速度及其在平衡位置附近的振动频率。
-\end{exercise}
+\begin{exercise}\label{ex:3.5}半径为 $R$、关于竖直直径 $AC$ 的转动惯量为 $I$ 的圆环可绕该直径自由转动，初始角速度为 $\omega_0$。质量为 $m$ 的质点初置于环的最高点 $A$，受微扰后沿光滑环下滑。求质点到达 $B,C$ 时环的角速度与质点速度，并讨论 $C$ 点附近的稳定性。\end{exercise}
 \begin{solution}
 按原书题面，空心圆环绕其竖直直径 $AC$ 自由转动，转动惯量为 $I$、半径为 $R$，初始角速度为 $\omega_0$；质量为 $m$ 的质点最初位于轴上的最高点 $A$，受微扰后沿光滑环内壁下滑。令 $\theta$ 从 $A$ 向下量，令 $\phi$ 为圆环绕 $AC$ 的转角。则
 \[
@@ -470,9 +475,7 @@ F_\varphi={}&m\left(r\sin\theta\,\ddot\varphi
 这正是球坐标中加速度三个物理分量乘以质量所得的运动方程。特别要注意，$F_\varphi$ 的物理分量中不能漏掉整体的 $\sin\theta$ 因子。
 \end{solution}
 
-\begin{exercise}\label{ex:3.8}
-均质圆环可绕通过圆心且垂直环面的水平轴自转；均质杆 $AB$ 长 $l$、质量 $m$，两端在环上自由滑动。求系统运动情况。
-\end{exercise}
+\begin{exercise}\label{ex:3.8}质量为 $M$、半径为 $R$ 的圆环可绕通过环上一点 $O$ 且垂直于环面的水平轴转动；环内有质量为 $m$、长度为 $l$ 的均质杆，可在环面内自由转动。求系统的运动方程。\end{exercise}
 \begin{solution}
 原书印刷页 445 的题意是：圆环绕\emph{通过环上一点 $O$} 且垂直于环面的水平轴转动，而不是绕圆心转动。以下按原书题意求解。设环质量为 $M$、半径为 $R$，杆质量为 $m$、长度为 $l$。令通过 $O$ 的圆环直径与竖直方向夹角为 $\theta$；令环心到杆质心的连线与竖直方向夹角为 $\varphi$。由于杆是圆内固定长度的弦，杆质心到环心的距离恒为
 \[
@@ -505,9 +508,7 @@ V=-(M+m)gR\cos\theta-mgh\cos\varphi.
 给定 $\theta,\varphi$ 及其初速度后，这两个耦合非线性方程确定系统运动；由于 $L$ 不显含时间，相应总机械能守恒，可作为积分与数值计算的校验。
 \end{solution}
 
-\begin{exercise}\label{ex:3.9}
-均质杆和弹簧组成的系统在竖直方向运动，求质点和杆的运动方程。
-\end{exercise}
+\begin{exercise}\label{ex:3.9}自然长为 $l$、劲度系数为 $k$ 的竖直弹簧上端固定，下端悬挂一根长度为 $L$、质量为 $M$ 的均质杆，杆可在竖直平面内摆动。求系统的运动方程。\end{exercise}
 \begin{solution}
 按原书题面，弹簧自然长度为 $l$、劲度系数为 $k$，上端固定；下端悬挂一根长度为 $L$、质量为 $M$ 的均质杆，杆可在某一竖直平面内摆动。取 $x$ 轴竖直向下，原点在弹簧上端；令 $x$ 为弹簧下端（亦即杆的悬点）的坐标，$\theta$ 为杆与竖直向下方向的夹角。
 
@@ -657,9 +658,7 @@ MR^2\ddot\varphi+\frac{MgR^2}{l}\varphi=0,
 可见频率与圆环的质量和半径均无关。
 \end{solution}
 
-\begin{exercise}\label{ex:3.13}
-质点放在光滑斜面上，斜面底面为粗糙平面；圆柱具有光滑细轴，轴上悬挂单摆，求系统拉格朗日方程。
-\end{exercise}
+\begin{exercise}\label{ex:3.13}质量为 $M$ 的楔块置于光滑水平桌面；质量为 $m_1$、半径为 $R$ 的均质圆柱沿楔块倾角为 $\theta$ 的粗糙斜面无滑动滚下；圆柱轴上另悬挂长为 $l$、质量为 $m_2$ 的摆球。建立系统的拉格朗日方程。\end{exercise}
 \begin{solution}
 按原书图 3.13 的完整装置，楔子质量为 $M$，置于光滑水平面；半径为 $R$、质量为 $m_1$ 的均质圆柱在倾角为 $\theta$ 的粗糙斜面上无滑动滚下。先不加摆球。取楔子向右位移为 $x$，圆柱沿斜面向下的位移为 $s$。圆柱质心速度满足
 \[
@@ -823,9 +822,11 @@ S_\alpha=\int_{t_-}^{t_+}Q_\alpha\,\mathrm dt,
 这就是拉格朗日方程的冲量形式。它说明冲击造成的广义动量跃变恰等于相应的广义冲量。
 \end{solution}
 
-\begin{exercise}\label{ex:3.16}
-由拉格朗日函数出发，写出相应的拉格朗日方程。
-\end{exercise}
+\begin{exercise}\label{ex:3.16}已知带电粒子在电磁场中的拉格朗日函数
+\[
+L=\frac12m\vect v^{\,2}+e\vect A(\vect r,t)\cdot\vect v-e\phi(\vect r,t),
+\]
+由拉格朗日方程导出 Lorentz 力运动方程。\end{exercise}
 \begin{solution}
 原书所指式 (3.4.8) 是带电粒子在电磁场中的拉格朗日函数，可写成
 \[
@@ -869,9 +870,11 @@ m\dot v_i=e\left[-\frac{\partial\phi}{\partial x_i}
 即由该拉格朗日函数直接得到洛伦兹力方程。
 \end{solution}
 
-\begin{exercise}\label{ex:3.17}
-由给定的拉格朗日函数出发，写出相应的拉格朗日方程。
-\end{exercise}
+\begin{exercise}\label{ex:3.17}由相对论质点的拉格朗日函数
+\[
+L=-m_0c^2\sqrt{1-v^2/c^2}-U(\vect r,t)
+\]
+导出相应的运动方程。\end{exercise}
 \begin{solution}
 原书式 (3.4.12) 对应相对论质点的拉格朗日函数。若外力由势能 $U(\vect r,t)$ 给出，可写为
 \[
@@ -896,9 +899,7 @@ L=-m_0c^2\sqrt{1-\frac{v^2}{c^2}}-U(\vect r,t).
 在 $v\ll c$ 的极限下，括号中的动量趋于 $m_0\vect v$，相应地恢复牛顿第二定律。
 \end{solution}
 
-\begin{exercise}\label{ex:3.18}
-研究轻子动力学系统的几何效应，求其拉格朗日函数并写出运动方程。
-\end{exercise}
+\begin{exercise}\label{ex:3.18}质量为 $M$、磁矩为 $\vect\mu$ 的磁体与质量为 $m$、电荷为 $e$ 的带电粒子相互作用。以两者位置、速度分别为 $(\vect R,\vect V)$ 和 $(\vect r,\vect v)$，并用磁体产生的矢势 $\vect A(\vect r-\vect R)$ 写出拉格朗日函数并导出运动方程。\end{exercise}
 \begin{solution}
 按原书题面，质量为 $M$、磁矩为 $\vect\mu$ 的磁体与质量为 $m$、电荷为 $e$ 的带电粒子相互作用。记粒子的位置、速度为 $\vect r,\vect v$，磁体的位置、速度为 $\vect R,\vect V$，并令
 \[
@@ -984,9 +985,7 @@ g\cos\theta=\frac{v^2}{R}=2g(1-\cos\theta),
 此时支持力由正值连续降到零，条件与脱离的物理含义一致。
 \end{solution}
 
-\begin{exercise}\label{ex:3.20}
-光滑钢丝弯成抛物线，轴竖直、顶点在下，质点沿抛物线滑下，试证质点对钢丝的压力比等于该点的曲率。
-\end{exercise}
+\begin{exercise}\label{ex:3.20}一光滑金属丝为竖直平面内的抛物线 $y=x^2/(2a)$。质点在重力作用下沿其滑动，证明质点对金属丝的压力与所在点的曲率成正比。\end{exercise}
 \begin{solution}
 原书题意是证明压力与所在点的曲率成正比。取竖直向上为 $y$ 轴，把抛物线写成
 \[

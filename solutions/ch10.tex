@@ -8,21 +8,306 @@ m\left(1+\frac{x^2}{4a^2}\right)\ddot x+\frac{mx\dot x^2}{4a^2}-m\omega^2x+\frac
 
 \textbf{答案 10.2：} 平衡点为 $(0,0)$；$\varepsilon>0$ 时该平衡点不稳定。
 
-\textbf{答案 10.3：} 按教材 §5.1 初始条件作数值积分，得到两摆角的相图。
+\textbf{答案 10.3：} 对 §5.1 的两组同步初态 $\theta_1(0)=\theta_2(0)=30^\circ$ 或 $60^\circ$，始终有 $\theta_1=\theta_2$；取截面 $\theta_2=0,\dot\theta_2>0$ 时，每组轨道各对应一个 Poincar\'e 不动点。
 
-\textbf{答案 10.4：} 不动点为 $x=0$ 以及三个二重不动点 $x\approx0.1599,0.5144,0.9563$，稳定性按线性化判定。
+\textbf{答案 10.4：} $F_3$ 的普通不动点为
+\[
+x=0,\qquad x=1-1/\mu\approx0.7388,
+\]
+均不稳定；在 $\mu=1+\sqrt8$ 还有三个二重不动点
+\[
+x\approx0.1599,\ 0.5144,\ 0.9563,
+\]
+其乘子 $(F_3)'=+1$，处于鞍结分岔的中性临界状态。
 
 \textbf{答案 10.5：} 由变换 $u=-(v^2+v_x)$ 将 KdV 方程化为修正的 KdV 方程。
 
-\textbf{答案 10.6：} 修正 KdV 方程的两个守恒流和守恒密度见原书答案页 468。
+\textbf{答案 10.6：} 可取守恒密度
+\[
+\rho_1=u,\qquad \rho_2=\frac12u^2,\qquad \rho_3=\frac12(u_x^2+u^4),
+\]
+其中前两个守恒流为
+\[
+j_1=-2u^3+u_{xx},\qquad
+j_2=-\frac32u^4+uu_{xx}-\frac12u_x^2.
+\]
 
-\textbf{答案 10.7：} 代入 $u(x,t)=2\alpha\,\mathrm{sech}[2\alpha(x-4\beta t)]\exp\{2i[\beta x+(\alpha^2-\beta^2)t]\}$ 可直接验证非线性薛定谔方程。
+\textbf{答案 10.7：}
+\[
+u(x,t)=2\alpha\,\mathrm{sech}[2\alpha(x-4\beta t)]
+\exp\{2i[\beta x+2(\alpha^2-\beta^2)t]\}
+\]
+可直接代入 $iu_t+u_{xx}+2|u|^2u=0$ 验证。
+
 \end{oddanswers}
 
-\begin{exercise}\label{ex:10.1}轴为竖直面、顶点在下的抛物线形金属丝以角速度 $\omega$ 绕轴转动，光滑小环在金属丝上滑动。求运动方程及平衡点稳定性。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:10.2}范德波摄子的动力学微分方程为 $m\ddot x-\varepsilon(1-x^2)\dot x+m\omega_0^2x=f\cos\omega_Dt$，讨论平衡点及数值轨线。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:10.3}分别给出双摆在指定初始条件下的庞加莱截面。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:10.4}用数值计算确定逻辑斯谛映射 $F_3(x)=F(F(F(x)))$ 在 $\mu=1+\sqrt8$ 时的不动点及稳定性。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:10.5}证明由变换 $u=-(v^2+v_x)$ 从 KdV 方程可得到修正的 KdV 方程。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:10.6}试写出修正 KdV 方程的两个守恒流和密度。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:10.7}验证非线性薛定谔方程的单孤子解。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:10.1}轴为竖直面、顶点在下的抛物线形金属丝以角速度 $\omega$ 绕轴转动，光滑小环在金属丝上滑动。求运动方程及平衡点稳定性。\end{exercise}\begin{solution}
+以抛物线的横坐标 $x$ 为广义坐标，竖直坐标为
+\[
+y=\frac{x^2}{4a}.
+\]
+金属丝绕竖直轴以恒角速度 $\omega$ 转动，因此小环的速度平方为
+\[
+v^2=\left(1+\frac{x^2}{4a^2}\right)\dot x^2+\omega^2x^2.
+\]
+取顶点为重力势能零点，
+\[
+L=\frac m2\left(1+\frac{x^2}{4a^2}\right)\dot x^2
++\frac m2\omega^2x^2-\frac{mgx^2}{4a}.
+\]
+Euler--Lagrange 方程给出
+\[
+\boxed{
+m\left(1+\frac{x^2}{4a^2}\right)\ddot x
++\frac{mx\dot x^2}{4a^2}
+-m\omega^2x+\frac{mgx}{2a}=0 }.
+\]
+平衡时 $\dot x=\ddot x=0$，故通常只有 $x=0$。在原点附近线性化：
+\[
+\ddot x+\left(\frac{g}{2a}-\omega^2\right)x=0.
+\]
+因此
+\[
+\boxed{\omega<\sqrt{\frac g{2a}}:\ (0,0)\text{ 为稳定椭圆点}},
+\]
+\[
+\boxed{\omega>\sqrt{\frac g{2a}}:\ (0,0)\text{ 为不稳定双曲点}}.
+\]
+临界值 $\omega=\sqrt{g/(2a)}$ 时二次有效势消失，线性判据退化；静止状态下任意固定 $x$ 都满足方程，是临界退化情形。
+\end{solution}
+\begin{exercise}\label{ex:10.2}范德波摄子的动力学微分方程为 $m\ddot x-\varepsilon(1-x^2)\dot x+m\omega_0^2x=f\cos\omega_Dt$，讨论平衡点及数值轨线。\end{exercise}\begin{solution}
+先令外力 $f=0$。写成一阶系统
+\[
+\dot x=v,\qquad
+\dot v=\frac{\varepsilon}{m}(1-x^2)v-\omega_0^2x.
+\]
+唯一平衡点是
+\[
+\boxed{(x,v)=(0,0)}.
+\]
+在原点线性化得到
+\[
+m\ddot x-\varepsilon\dot x+m\omega_0^2x=0,
+\]
+特征根满足
+\[
+m\lambda^2-\varepsilon\lambda+m\omega_0^2=0.
+\]
+其根的实部为 $\varepsilon/(2m)>0$，故
+\[
+\boxed{\varepsilon>0\text{ 时原点不稳定}}.
+\]
+当振幅增大到 $|x|>1$ 时阻尼项改变符号并耗散能量，因此无外力的 Van der Pol 系统一般趋向稳定极限环。
+
+题给数值条件 $m=\omega_0=1$、$f=20$、$\omega_D=1.4$、$\varepsilon=0.1$、$x(0)=0.5$、$v(0)=0$ 时，积分方程为
+\[
+\dot x=v,\qquad
+\dot v=0.1(1-x^2)v-x+20\cos(1.4t).
+\]
+用四阶 Runge--Kutta 或自适应 Runge--Kutta 积分即可直接得到 $x(t)$ 与相图。本仓库按相对误差 $10^{-10}$ 数值积分到 $t=100$；所得轨线范围约为
+\[
+-8.442\lesssim x\lesssim7.908,
+\qquad
+-16.615\lesssim\dot x\lesssim16.024.
+\]
+前 $40$ 个时间单位的 $x-t$ 曲线及去掉初始过渡后的相图如下。
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.88\linewidth]{figures/ch10_ex10_2_xt.pdf}
+\caption{习题 10.2：题给参数下的 $x-t$ 数值曲线}
+\end{figure}
+\begin{figure}[ht]
+\centering
+\includegraphics[width=.68\linewidth]{figures/ch10_ex10_2_phase.pdf}
+\caption{习题 10.2：题给参数下的 $x-\dot x$ 相图（舍去 $t<20$ 的过渡段）}
+\end{figure}
+强迫项存在时相图不再是自治二维系统中的单一闭合极限环；上述曲线应理解为题给周期驱动下的受迫响应。
+\end{solution}
+\begin{exercise}\label{ex:10.3}分别给出双摆在指定初始条件下的庞加莱截面。\end{exercise}\begin{solution}
+§5.1 的系统由两个完全相同的摆通过弹簧耦合。若两摆从相同角度同时由静止释放，初始条件具有交换对称性，运动过程中始终有
+\[
+\theta_1(t)=\theta_2(t)=\theta(t).
+\]
+此时弹簧两端的相对位移为零，耦合力不参与这一对称模态。若保留摆的非线性而不作小角近似，公共角满足
+\[
+\boxed{\ddot\theta+\frac gl\sin\theta=0}.
+\]
+其能量积分为
+\[
+\frac12l^2\dot\theta^2+gl(1-\cos\theta)
+=gl(1-\cos\Theta),
+\]
+其中 $\Theta=30^\circ$ 或 $60^\circ$。故
+\[
+\dot\theta^2=\frac{2g}{l}(\cos\theta-\cos\Theta).
+\]
+运动是周期的，周期可写为
+\[
+T=4\sqrt{\frac lg}\,K\!\left(\sin\frac\Theta2\right),
+\]
+$K$ 为第一类完全椭圆积分。
+
+例如取常用 Poincar\'e 截面
+\[
+\theta_2=0,\qquad \dot\theta_2>0,
+\]
+由于始终有 $(\theta_1,\dot\theta_1)=(\theta_2,\dot\theta_2)$，每一周期在截面上都回到同一点
+\[
+\boxed{
+(\theta_1,\dot\theta_1)=
+\left(0,\sqrt{\frac{2g}{l}(1-\cos\Theta)}\right)}.
+\]
+因此 $30^\circ$ 与 $60^\circ$ 两组初态各给一个 Poincar\'e 不动点；$60^\circ$ 的点离原点更远。若只采用 §5.1 的线性化方程，则同样结论成立，只需把运动写成
+$\theta=\Theta\cos\sqrt{g/l}\,t$。要出现二维岛链或混沌点云，必须破坏两摆完全相同的同步初态。
+\end{solution}
+\begin{exercise}\label{ex:10.4}用数值计算确定逻辑斯谛映射 $F_3(x)=F(F(F(x)))$ 在 $\mu=1+\sqrt8$ 时的不动点及稳定性。\end{exercise}\begin{solution}
+取逻辑斯谛映射
+\[
+F(x)=\mu x(1-x),\qquad \mu=1+\sqrt8\approx3.828427.
+\]
+三次迭代的不动点满足
+\[
+F_3(x)-x=0.
+\]
+这是八次多项式。先除去 $F(x)-x$，可把根分成普通不动点和周期三轨道上的点。
+
+普通不动点为
+\[
+\boxed{x_0=0},\qquad
+\boxed{x_1=1-\frac1\mu\approx0.738796}.
+\]
+它们作为 $F_3$ 的不动点，其乘子分别为
+\[
+(F_3)'(0)=\mu^3\approx56.113,
+\]
+\[
+(F_3)'(x_1)=(2-\mu)^3\approx-6.113.
+\]
+两者绝对值都大于 1，故均不稳定。
+
+在 $\mu=1+\sqrt8$ 恰好发生周期三轨道的鞍结分岔。余下六次因子出现三个二重实根：
+\[
+\boxed{x\approx0.1599,\quad0.5144,\quad0.9563}.
+\]
+这三个点在 $F$ 下依次循环，构成一个周期三轨道。由于是二重根，分岔点处
+\[
+\boxed{(F_3)'=+1},
+\]
+故它们在临界参数处是中性（抛物型）不动点；参数稍越过临界值后，稳定和不稳定的两个周期三轨道分离。这个 $+1$ 乘子也正是鞍结分岔的数值判据。
+\end{solution}
+\begin{exercise}\label{ex:10.5}证明由变换 $u=-(v^2+v_x)$ 从 KdV 方程可得到修正的 KdV 方程。\end{exercise}\begin{solution}
+教材的 KdV 方程为
+\[
+u_t+6uu_x+u_{xxx}=0.
+\]
+作 Miura 变换
+\[
+\boxed{u=-(v^2+v_x)}.
+\]
+记修正 KdV 方程左端为
+\[
+M[v]=v_t-6v^2v_x+v_{xxx}.
+\]
+直接对 $u$ 求导并整理，有恒等式
+\[
+\boxed{
+u_t+6uu_x+u_{xxx}
+=-\left(\frac{\partial}{\partial x}+2v\right)M[v]}.
+\]
+例如
+\[
+u_t=-2vv_t-v_{xt},
+\qquad
+u_x=-2vv_x-v_{xx},
+\]
+再把 $u_{xxx}$ 展开，所有不含 $M[v]$ 的项逐项相消，即得上式。因此只要 $v$ 满足
+\[
+\boxed{v_t-6v^2v_x+v_{xxx}=0},
+\]
+右端便为零，从而由 Miura 变换得到的 $u$ 必满足 KdV 方程。这里的结论是“mKdV 的解经该变换产生 KdV 的解”；反向求 $v$ 则要解一个 Riccati 型方程，并非简单代数逆变换。
+\end{solution}
+\begin{exercise}\label{ex:10.6}试写出修正 KdV 方程的两个守恒流和密度。\end{exercise}\begin{solution}
+修正 KdV 方程写成
+\[
+u_t-6u^2u_x+u_{xxx}=0.
+\]
+守恒律采用教材约定
+\[
+\frac{\partial\rho}{\partial t}+
+\frac{\partial j}{\partial x}=0.
+\]
+前三个守恒密度可取
+\[
+\boxed{\rho_1=u},\qquad
+\boxed{\rho_2=\frac12u^2},\qquad
+\boxed{\rho_3=\frac12(u_x^2+u^4)}.
+\]
+对应守恒流分别为
+\[
+\boxed{j_1=-2u^3+u_{xx}},
+\]
+\[
+\boxed{j_2=-\frac32u^4+uu_{xx}-\frac12u_x^2},
+\]
+\[
+\boxed{
+j_3=-2u^6+2u^3u_{xx}-6u^2u_x^2
++u_xu_{xxx}-\frac12u_{xx}^2}.
+\]
+逐项求导即可验证。例如第一式
+\[
+(\rho_1)_t=6u^2u_x-u_{xxx}=-\partial_xj_1,
+\]
+第二式由方程乘以 $u$ 得到；第三式把方程及其 $x$ 导数代入
+$\partial_t(u_x^2+u^4)/2$ 后分部整理即可。若 $u$ 及其各阶导数在无穷远充分衰减，则
+\[
+\int_{-\infty}^{\infty}\rho_i\,\mathrm dx
+\]
+均为运动积分。
+\end{solution}
+\begin{exercise}\label{ex:10.7}验证非线性薛定谔方程的单孤子解。\end{exercise}\begin{solution}
+方程为
+\[
+iu_t+u_{xx}+2|u|^2u=0.
+\]
+令
+\[
+\xi=2\alpha(x-4\beta t),\qquad
+\Phi=2\{\beta x+2(\alpha^2-\beta^2)t\},
+\]
+并写
+\[
+u=R(\xi)e^{i\Phi},\qquad R=2\alpha\,\operatorname{sech}\xi.
+\]
+因为
+\[
+R_t=-4\beta R_x,
+\qquad
+\Phi_x=2\beta,
+\qquad
+\Phi_t=4(\alpha^2-\beta^2),
+\]
+代入 NLS 后，虚部为
+\[
+R_t+2\Phi_xR_x=-4\beta R_x+4\beta R_x=0.
+\]
+另一方面 $R$ 满足恒等式
+\[
+R_{xx}=4\alpha^2R-2R^3.
+\]
+于是实部为
+\[
+-\Phi_tR+R_{xx}-\Phi_x^2R+2R^3
+\]
+\[
+=-4(\alpha^2-\beta^2)R
++(4\alpha^2R-2R^3)-4\beta^2R+2R^3=0.
+\]
+故
+\[
+\boxed{
+u(x,t)=2\alpha\,\operatorname{sech}[2\alpha(x-4\beta t)]
+\exp\!\{2i[\beta x+2(\alpha^2-\beta^2)t]\}}
+\]
+确为非线性薛定谔方程的单孤子解。其包络以速度 $4\beta$ 平移，峰值振幅为 $2|\alpha|$；$\beta=0$ 时得到静止包络孤子。
+\end{solution}
