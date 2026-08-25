@@ -50,6 +50,22 @@
 
 \begin{exercise}\label{ex:5.3}
 质量均为 $m$ 的两个质点由三个弹簧相连，求两质点水平方向的小振动。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.7,>=Stealth]
+  \draw[thick] (-2.2,0)--(2.2,0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-1.9,0)--(-0.75,0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-0.45,0)--(0.45,0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (0.75,0)--(1.9,0);
+  \fill (-0.6,0) circle (0.16);
+  \fill (0.6,0) circle (0.16);
+  \node at (-0.6,0.35) {$m$};
+  \node at (0.6,0.35) {$m$};
+  \draw[->] (-0.6,0)--(-0.05,0) node[above] {$x_1$};
+  \draw[->] (0.6,0)--(1.15,0) node[above] {$x_2$};
+\end{tikzpicture}
+\caption{习题 5.3 的三弹簧双质点示意图}
+\end{figure}
 \end{exercise}
 \begin{solution}\end{solution}
 
@@ -100,5 +116,23 @@
 
 \begin{exercise}\label{ex:5.10}
 质点 $m$ 由三根弹簧连接在平面内，求平衡位置附近的小振动频率和运动。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (-1.8,1.35);
+  \coordinate (B) at (1.8,1.35);
+  \coordinate (C) at (0,-1.55);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (A)--(O);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (B)--(O);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (C)--(O);
+  \fill (O) circle (0.18);
+  \node[right] at (0.18,0) {$m$};
+  \fill (A) circle (0.05) (B) circle (0.05) (C) circle (0.05);
+  \draw[->] (O)--(0.9,0.3) node[above] {$x$};
+  \draw[->] (O)--(-0.25,0.9) node[left] {$y$};
+\end{tikzpicture}
+\caption{习题 5.10 的平面三弹簧质点示意图}
+\end{figure}
 \end{exercise}
 \begin{solution}\end{solution}
