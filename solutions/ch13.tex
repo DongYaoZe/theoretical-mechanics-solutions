@@ -33,11 +33,9 @@ $f_i$ 是单位体积所受体力。代入 $p_{ij}=-p\delta_{ij}$，得到
 即无粘流体的欧拉方程（原书式 (13.4.1)）。静止时 $D\boldsymbol v/Dt=0$，它又退化为上面的静力学方程。
 \end{solution}
 \begin{exercise}\label{ex:13.2}小车上有一口敞口水柜，沿小车方向长度为 $L$；静止时水深为 $h_0$，水面距柜口尚有余量 $h$。小车以加速度 $a_0$ 前进，求自由液面形状、水不溢出的条件以及水中的压强分布。
-% Original textbook scan crop; source PDF physical p.472.
 \begin{center}
   \includegraphics[width=.50\linewidth]{figures/original_fig_13_2.png}
 
-  {\small 原书题 13.2 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
 \end{center}
 \end{exercise}\begin{solution}
 取随小车一起运动的非惯性系，$x$ 轴沿小车加速度 $\boldsymbol a_0$ 方向，$y$ 轴竖直向上，并令 $x=0$ 在水柜后壁。设静止时水深为 $h_0$，水面距敞口尚有余量 $h$。在小车系中，单位体积水所受有效体力为
@@ -246,11 +244,9 @@ p=\frac FA=\rho v^2
 与压强的量纲一致。
 \end{solution}
 \begin{exercise}\label{ex:13.9}图示为静脉滴注生理盐水的恒压头装置。通气管下端 $A$ 插入液面下，滴注开始后 $A$ 处成为气液分界面并保持大气压。说明为什么流量可近似保持恒定，以及改变通气管下端 $A$ 的高度为什么能改变滴注速度。
-% Original textbook scan crop; source PDF physical p.472.
 \begin{center}
   \includegraphics[width=.34\linewidth]{figures/original_fig_13_9.png}
 
-  {\small 原书题 13.9 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
 \end{center}
 \end{exercise}\begin{solution}
 这是静脉滴注装置的恒压头原理。与外界相通的进气管下端为 $A$。开始滴注后，瓶内液面下降使瓶内气体压强略低于大气压；很快空气便从进气管进入，直至管口 $A$ 恰好成为气液分界处。此后只要有液体流出，就有空气泡从 $A$ 补入，因此 $A$ 点始终满足
@@ -344,7 +340,7 @@ t(h)=\frac{S}{s}\sqrt{\frac{2}{g}}\left(\sqrt H-\sqrt h\right).
 可见前一半水量流出较快，后一半因水头降低而耗时更长。
 \end{solution}
 \begin{exercise}\label{ex:13.13}注射器活塞面积为 $S$、针头截面积为 $s$，以恒力 $F$ 推动活塞，液体密度为 $\rho$。忽略摩擦和高度差，求活塞移动的速率。\end{exercise}\begin{solution}
-原书题面问的是“活塞移动的速率”；当前转录题面写成了“针头射出的速率”。二者由同一推导同时得到。设液体密度为 $\rho$，活塞速度为 $u$，针头出口速度为 $v$。不可压缩条件给出
+设活塞速度为 $u$，针头出口速度为 $v$。不可压缩条件给出
 \[
 Su=sv,
 \qquad v=\frac{S}{s}u.
@@ -363,20 +359,13 @@ p_1-p_0=\frac{F}{S}.
 \frac{F}{\rho S}=\frac12(v^2-u^2)
  =\frac{u^2}{2}\left(\frac{S^2}{s^2}-1\right).
 \]
-所以原书所求的活塞速度为
+所以活塞速度为
 \[
 \boxed{u=\frac{s}{\sqrt{S^2-s^2}}\sqrt{\frac{2F}{\rho S}}
  \simeq \frac{s}{S}\sqrt{\frac{2F}{\rho S}}\quad(s\ll S)}.
 \]
-相应地，按当前转录题面所求的针头射出速度为
-\[
-\boxed{v=\frac{S}{\sqrt{S^2-s^2}}\sqrt{\frac{2F}{\rho S}}
- \simeq \sqrt{\frac{2F}{\rho S}}\quad(s\ll S)}.
-\]
 \end{solution}
 \begin{exercise}\label{ex:13.14}洒水车水箱沿行进方向长度为 $2l$，后端有小孔；静止时小孔在水面下 $h$，水箱随车以加速度 $a_0$ 匀加速前进。求水相对小孔的流出速率。\end{exercise}\begin{solution}
-原书题面给定水槽沿行进方向的长度为 $2l$，并非另求“液柱长度”；当前题面对此有转录压缩。以下按原书参数求出流速率。
-
 在随车以加速度 $a_0$ 前进的参考系中，液体还受到向后的惯性力。取 $x$ 轴沿车前进方向、$z$ 轴竖直向上，则静止液体的自由面满足
 \[
 a_0x+gz=\text{常数},
@@ -397,8 +386,6 @@ h'=h+\frac{a_0l}{g}.
 当 $a_0\to0$ 时退化为通常的托里拆利公式 $v=\sqrt{2gh}$。
 \end{solution}
 \begin{exercise}\label{ex:13.15}圆柱形水箱绕自身轴以角速度 $\omega$ 匀速转动，半径为 $R$；侧壁小孔比自由液面最低点低 $h$。求水相对于水箱从小孔流出的速率。\end{exercise}\begin{solution}
-原书还给出角速度 $\omega$、水槽半径 $R$，并说明小孔比槽中自由液面的最低点低 $h$；这些量在当前简写题面中被省略。
-
 在与水槽共同转动的参考系中，远离小孔的液体相对水槽静止。离心力对应的单位质量势为
 \[
 \Phi_{\rm cf}=-\frac12\omega^2r^2.
@@ -420,11 +407,9 @@ gz_c=\frac{u_h^2}{2}+g(z_c-h)-\frac12\omega^2R^2.
 这里的速度是水相对于孔口（水槽）的流出速率；当 $\omega\to0$ 时恢复 $\sqrt{2gh}$。
 \end{solution}
 \begin{exercise}\label{ex:13.16}虹吸管将液体从高处输送到低处，计算液体在 $B$ 处流出的速率。
-% Original textbook scan crop; source PDF physical p.473.
 \begin{center}
   \includegraphics[width=.40\linewidth]{figures/original_fig_13_16.png}
 
-  {\small 原书题 13.16 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
 \end{center}
 \end{exercise}\begin{solution}
 设大容器自由液面到出口 $B$ 的竖直高度差为 $H$。管内液体不可压缩、忽略粘性损失，且容器截面远大于虹吸管截面，所以自由液面的速度可忽略。自由液面与出口 $B$ 都受大气压 $p_0$。取 $B$ 为零势能面，伯努利方程给出

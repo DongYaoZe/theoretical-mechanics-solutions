@@ -1,5 +1,4 @@
 \chapter{拉格朗日动力学}
-本章题面依据附录印刷页 443--446 的截图转录，答案依据原书答案页 464--465 转录。
 
 \begin{exercise}\label{ex:3.1}
 按拉格朗日方式求解习题 1.17、1.20、1.21。
@@ -104,7 +103,7 @@ m\ddot x+kx+mg=0.
 
 \begin{exercise}\label{ex:3.2}半径为 $R$ 的光滑金属圆环绕其竖直直径以恒角速度 $\omega_0$ 转动，质量为 $m$ 的质点可在环上滑动。建立运动方程，讨论平衡位置及其小振动与临界角速度，并求题设由 $C$ 到 $B$ 的运动时间。\end{exercise}
 \begin{solution}
-按原书题图，令 $\theta$ 为质点所在半径与最低点方向 $OC$ 的夹角，故 $\theta=0$ 在最低点 $C$。圆圈绕竖直直径以恒定角速度 $\omega_0$ 转动，质点质量记为 $m$。质点到转轴的距离为 $R\sin\theta$，因此
+令 $\theta$ 为质点所在半径与最低点方向 $OC$ 的夹角，故 $\theta=0$ 在最低点 $C$。圆圈绕竖直直径以恒定角速度 $\omega_0$ 转动，质点质量记为 $m$。质点到转轴的距离为 $R\sin\theta$，因此
 \[
 T=\frac12mR^2\left(\dot\theta^2+\omega_0^2\sin^2\theta\right),
 \qquad
@@ -115,7 +114,6 @@ V=-mgR\cos\theta.
 \boxed{R\ddot\theta=R\omega_0^2\sin\theta\cos\theta-g\sin\theta}.
 \]
 
-原书题面还包括从 $C$ 到 $B$ 的时间、平衡位置以及临界角速度，下面一并求出。
 
 若质点从 $C$ 出发且初速恰能到达最高点 $A$，则在 $A$ 有 $\theta=\pi,\dot\theta=0$。由能量积分
 \[
@@ -169,11 +167,9 @@ t_{C\to B}=\sqrt{\frac{R}{\omega_0^2R+g}}
 \end{solution}
 
 \begin{exercise}\label{ex:3.3}均匀链长为 $l$，初始时一半放在光滑水平桌面上、一半竖直悬下，并由静止释放。求链恰好全部离开桌边时的速度。
-% Original textbook scan crop; source PDF physical p.457.
 \begin{center}
   \includegraphics[width=.46\linewidth]{figures/original_fig_3_3.png}
 
-  {\small 原书题 3.3 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
 \end{center}
 \end{exercise}
 \begin{solution}
@@ -314,11 +310,9 @@ v_B^2=u_B^2+R^2\dot\phi_B^2.
 
 \begin{exercise}\label{ex:3.6}
 半径为 $r$ 的均质柱在半径为 $R$ 的柱形槽内作无滑动滚动，写出拉格朗日方程，并求近似小幅摆动的周期。
-% Original textbook scan crop; source PDF physical p.457.
 \begin{center}
   \includegraphics[width=.52\linewidth]{figures/original_fig_3_6.png}
 
-  {\small 原书题 3.6 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
 \end{center}
 \end{exercise}
 \begin{solution}
@@ -944,7 +938,7 @@ v^2+2gy=v_0^2+2gy_0=\text{常数}.
 \begin{exercise}\label{ex:3.21}
 两个具有相互作用的质点系的拉格朗日函数为
 \[
-L=\frac12m(\dot{\vect r}_1^2+\dot{\vect r}_2^2)-V(|\vect r_1-\vect r_2|)。
+L=\frac12m(\dot{\vect r}_1^2+\dot{\vect r}_2^2)-V(|\vect r_1-\vect r_2|)
 \]
 试对坐标变换分别计算 $\delta L$，并求相应守恒量。
 \end{exercise}
@@ -954,7 +948,7 @@ L=\frac12m(\dot{\vect r}_1^2+\dot{\vect r}_2^2)-V(|\vect r_1-\vect r_2|)。
 \vect p_i=\frac{\partial L}{\partial\dot{\vect r}_i}
 =m\dot{\vect r}_i.
 \]
-逐一考察原书给出的三个无穷小变换。
+逐一考察三个无穷小变换。
 
 \textbf{(i) 时间平移。}
 原书写成轨道上的无穷小变换
