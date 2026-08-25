@@ -17,15 +17,18 @@
 \makeatletter
 \titleimage{
   chapteroddimage={c9,c10,c11},
+  partoddimage={c9,c10,c11},
   chapterevenimage={c11,c10,c9},
+  partevenimage={c11,c10,c9},
 }
 \chapimage{\beautybook@chapterimagename}
+\partimage{\beautybook@partimagename}
 \makeatother
 \hypersetup{
-  pdftitle={力学（下册）理论力学习题解答},
+  pdftitle={力学（第四版）习题解答},
   pdfauthor={董耀择},
-  pdfsubject={理论力学习题解答},
-  pdfkeywords={理论力学, 梁昆淼, 习题解答}
+  pdfsubject={力学习题解答},
+  pdfkeywords={力学, 理论力学, 梁昆淼, 习题解答}
 }
 
 \newcommand{\vect}[1]{\bm{#1}}
@@ -49,9 +52,9 @@
 
 \begin{document}
 \thispagestyle{empty}
-\title{力学（下册）理论力学（第四版）}
-\subtitle{自用版习题解答}
-\edition{完本整合版}
+\title{力学（第四版）}
+\subtitle{上、下册习题解答}
+\edition{双册整合版}
 \bookseries{普通高等教育“十一五”国家级规划教材\\配套非官方学习参考}
 \author{董耀择（编校）}
 \pressname{KYM Honors School}
@@ -62,13 +65,14 @@
 
 \frontmatter
 \chapter*{前言}
-本工程依据梁昆淼原著、鞠国兴和施毅修订的《力学（下册）理论力学（第四版）》建立。当前版本已整理附录全部 212 道习题，并在逐题核对扫描题面、独立推导和附录结果对账的基础上完成解答。OCR 仅用于辅助定位；若附录印刷结果与独立推导存在差异，正文会明确说明。
+本工程整理梁昆淼《力学（上册）（第四版）》与《力学（下册）理论力学（第四版）》书后习题。上册收录 239 道习题，下册收录 212 道习题，共 451 道；题面与关键配图以原书扫描页为准，解答以独立推导为主，并用书后答案核对最终结果。
 
 \tableofcontents
 \mainmatter
-\input{solutions/index}
+\input{01上册答案}
+\input{02下册答案}
 
 \bottomimage{hummingbird-8013214}
-\summary{《力学（下册）理论力学（第四版）》212 道习题的非官方完整解答与校勘。}
+\summary{梁昆淼《力学（第四版）》上、下册共 451 道习题的非官方完整解答。}
 \makebottomcover
 \end{document}
