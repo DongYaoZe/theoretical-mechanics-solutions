@@ -1,0 +1,654 @@
+\chapter{质点系动力学的运动定理}
+
+\begin{exercise}[11.1]\label{ex:u:11.1}
+炮身重 $P$，置于光滑平台上，发射出一颗重为 $P'$ 的炮弹。炮弹出口速率为 $v_0$，仰角为 $\varphi$。求炮身所得速度的大小与方向。
+\end{exercise}
+\begin{solution}
+平台光滑，水平方向无外力冲量，因此发射前后的水平动量守恒。设炮身质量为 $M=P/g$，炮弹质量为 $m=P'/g$，炮身向后速度大小为 $V$。炮弹相对炮身的出口速度水平分量为 $v_0\cos\varphi$，故炮弹相对地面的水平速度为 $v_0\cos\varphi-V$。
+
+取炮弹射出方向的水平分量为正，由水平动量守恒，
+\[
+-MV+m\left(v_0\cos\varphi-V\right)=0.
+\]
+因此
+\[
+\boxed{V=\frac{P'}{P+P'}v_0\cos\varphi},
+\]
+方向沿水平方向且与炮弹的水平运动方向相反。若 $P'\ll P$，则
+\[
+\boxed{V\simeq\frac{P'}{P}v_0\cos\varphi}.
+\]
+\end{solution}
+
+\begin{exercise}[11.2]\label{ex:u:11.2}
+在 4.11 题中的大楔子重 $P$，水平边长 $L$；小楔子重 $P'$，水平边长 $l$。小楔子从斜边上最高位置无初速地滑下，问小楔子滑到底时大楔子移动多远？
+\end{exercise}
+\begin{solution}
+系统在水平方向不受外力，因此水平质心位置不变。小楔子相对大楔子从斜面最高处滑到底时，其水平方向相对位移为 $L-l$。设大楔子向反方向移动距离 $x$，则小楔子相对地面的水平位移为 $L-l-x$。
+
+由质心不动，
+\[
+\frac{P}{g}(-x)+\frac{P'}{g}(L-l-x)=0.
+\]
+解得
+\[
+\boxed{x=\frac{P'}{P+P'}(L-l)}.
+\]
+大楔子的移动方向与小楔子的水平运动方向相反。
+\end{solution}
+
+\begin{exercise}[11.3]\label{ex:u:11.3}
+体重为 $P$ 的人拿着重为 $P'$ 的物体跳远。起跳仰角为 $\varphi$，初速为 $v_0$。到达最高点时，将手中物体以水平方向向后的相对速度 $u$ 抛出。问跳远成绩因而增加多少？
+\end{exercise}
+\begin{solution}
+到达最高点时，人和物体的共同水平速度仍为 $v_0\cos\varphi$，竖直速度为零。设人的质量为 $M=P/g$，物体质量为 $m=P'/g$。抛出过程很短，水平方向动量守恒。若抛出后人的水平速度增加 $\Delta v$，则物体相对人的水平速度为 $-u$，于是
+\[
+(M+m)v_0\cos\varphi
+=M(v_0\cos\varphi+\Delta v)
++m(v_0\cos\varphi+\Delta v-u).
+\]
+故
+\[
+\Delta v=\frac{m}{M+m}u=\frac{P'}{P+P'}u.
+\]
+最高点离落地点高度所对应的剩余飞行时间为
+\[
+t=\frac{v_0\sin\varphi}{g}.
+\]
+因而跳远距离的增加量为
+\[
+\boxed{\Delta L=\frac{P'}{P+P'}\frac{u v_0\sin\varphi}{g}}.
+\]
+当 $P'\ll P$ 时，
+\[
+\boxed{\Delta L\simeq\frac{u v_0P'\sin\varphi}{Pg}}.
+\]
+\end{solution}
+
+\begin{exercise}[11.4]\label{ex:u:11.4}
+半径为 $R$、质量为 $M$ 的光滑圆柱体横卧于光滑水平面上。质量为 $m$ 的质点从圆柱最高处无初速度地滑下，求质点的绝对轨迹。
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_11_4.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取圆柱中心初始位置为原点，水平向右为 $x$ 轴，竖直向上为 $y$ 轴。设质点相对圆柱中心的转角为 $\theta$，圆柱中心的水平位移为 $X$，则
+\[
+x=X+R\sin\theta,\qquad y=R\cos\theta.
+\]
+水平方向质心位置不变，初始时两者横坐标均为零，因此
+\[
+MX+m(X+R\sin\theta)=0,
+\]
+从而
+\[
+X=-\frac{mR}{M+m}\sin\theta.
+\]
+代回质点坐标得
+\[
+x=\frac{MR}{M+m}\sin\theta,
+\qquad y=R\cos\theta.
+\]
+消去 $\theta$，得到绝对轨迹
+\[
+\boxed{\frac{x^2}{\left(\dfrac{MR}{M+m}\right)^2}
++\frac{y^2}{R^2}=1}.
+\]
+故轨迹为椭圆，竖直长轴为 $2R$，水平短轴为 $2MR/(M+m)$。
+\end{solution}
+
+\begin{exercise}[11.5]\label{ex:u:11.5}
+用手扶持匀质杆 $AB$ 使斜立于光滑水平面上。放手任杆倾倒，棒长为 $2l$，求 $B$ 点的轨迹。
+\begin{center}
+  \includegraphics[width=.40\linewidth]{upper/figures/original_fig_11_5.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+杆只受重力和地面的竖直支持力，因此水平方向质心坐标不变。设杆与水平面夹角为 $\alpha$，杆的质心横坐标为常量 $x_C$。由于质心在杆中点，
+\[
+x_B-x_C=l\cos\alpha,
+\qquad y_B=2l\sin\alpha.
+\]
+消去 $\alpha$ 得
+\[
+\boxed{\frac{(x_B-x_C)^2}{l^2}+\frac{y_B^2}{(2l)^2}=1}.
+\]
+因此 $B$ 点作椭圆运动，水平短轴为 $2l$，竖直长轴为 $4l$。
+\end{solution}
+
+\begin{exercise}[11.6]\label{ex:u:11.6}
+均匀细杆长为 $l$，重为 $P$，在水平面内以角速度 $\omega$ 绕一端 $A$ 转动。求与 $A$ 端相距 $x$ 的截面上的张力。
+\end{exercise}
+\begin{solution}
+杆的线密度为
+\[
+\lambda=\frac{P}{lg}.
+\]
+距 $A$ 为 $x$ 的截面需要拉住外侧从 $r=x$ 到 $r=l$ 的杆段。该杆段上质量元 $\lambda\,\mathrm dr$ 所需向心力为
+\[
+\mathrm dF=\lambda\omega^2 r\,\mathrm dr.
+\]
+因此截面张力为
+\[
+T(x)=\int_x^l\lambda\omega^2r\,\mathrm dr
+=\frac{P\omega^2}{lg}\frac{l^2-x^2}{2}.
+\]
+故
+\[
+\boxed{T(x)=\frac{P\omega^2(l^2-x^2)}{2lg}}.
+\]
+截面两侧的内力大小相等、方向相反。
+\end{solution}
+
+\begin{exercise}[11.7]\label{ex:u:11.7}
+将煤仓中的煤通过传送带倾入敞车，在 $2\,\mathrm s$ 内倾入的煤有 $10\,\mathrm t$，在这段时间内火车行驶 $10\,\mathrm m$。求机车牵引敞车所需增加的力。煤进入敞车的绝对速度垂直于火车行驶方向。
+\end{exercise}
+\begin{solution}
+火车速度为
+\[
+v=\frac{10}{2}=5\,\mathrm{m/s},
+\]
+煤的质量流率为
+\[
+\dot m=\frac{10^4}{2}=5.0\times10^3\,\mathrm{kg/s}.
+\]
+煤在进入敞车以前沿火车运动方向没有速度分量，进入后必须获得沿车行方向的速度 $v$。因此机车额外提供的水平动量率为
+\[
+F=\dot m\,v.
+\]
+故
+\[
+\boxed{F=5.0\times10^3\times5
+=2.5\times10^4\,\mathrm N}.
+\]
+\end{solution}
+
+\begin{exercise}[11.8]\label{ex:u:11.8}
+一个质量为 $m$ 的猴子与一质量相同的石块，以一细绳相连，挂在一光滑的定滑轮两侧，起初静止不动。若猴子以相对绳子的速度 $u$ 沿绳上爬，求石块的运动。
+\end{exercise}
+\begin{solution}
+取猴子和石块的向上速度分别为 $v_m$、$v_s$。绳不可伸长，所以猴子一侧绳的速度为 $-v_s$。猴子相对绳以速度 $u$ 向上爬，故
+\[
+v_m-(-v_s)=u,
+\qquad v_m+v_s=u.
+\]
+猴子和石块质量相同，且都受同一绳张力与重力，所以二者的加速度相同。由初始都静止可知在整个过程中
+\[
+v_m=v_s.
+\]
+于是
+\[
+\boxed{v_s=v_m=\frac{u}{2}}.
+\]
+石块以速度 $u/2$ 向上运动。
+\end{solution}
+
+\begin{exercise}[11.9]\label{ex:u:11.9}
+质量分别为 $m_1$ 及 $m_2$ 的二滑块分别穿于二平行水平光滑导杆上，二导杆间的距离为 $d$。再以一劲度系数为 $k$、自然长度为 $d$ 的轻弹簧连接。若起初 $m_1$ 位于 $x_1=0$ 处，$m_2$ 位于 $x_2=l$ 处，且其速度均为零，试求释放后两滑块的最大速度。
+\begin{center}
+  \includegraphics[width=.46\linewidth]{upper/figures/original_fig_11_9.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设两滑块沿导杆的相对横向间距为
+\[
+q=x_2-x_1.
+\]
+弹簧长度为 $\sqrt{q^2+d^2}$。初始弹簧伸长量为
+\[
+\Delta_0=\sqrt{l^2+d^2}-d.
+\]
+系统水平方向无外力，故
+\[
+m_1v_1+m_2v_2=0.
+\]
+速度达到最大时弹簧恰为自然长，即 $q=0$，此时初始弹性势能全部转化为两滑块动能：
+\[
+\frac12k\Delta_0^2
+=\frac12m_1v_1^2+\frac12m_2v_2^2.
+\]
+联立动量关系得
+\[
+\boxed{v_{1\max}=\sqrt{\frac{k m_2}{m_1(m_1+m_2)}}
+\left(\sqrt{l^2+d^2}-d\right)},
+\]
+\[
+\boxed{v_{2\max}=\sqrt{\frac{k m_1}{m_2(m_1+m_2)}}
+\left(\sqrt{l^2+d^2}-d\right)}.
+\]
+两者方向相反。
+\end{solution}
+
+\begin{exercise}[11.10]\label{ex:u:11.10}
+如图所示，质量为 $2m$ 的直角楔子放在水平面上，质点 $P$ 的质量为 $3m$，质点 $Q$ 的质量为 $m$。所有接触都是光滑的，不计滑轮和绳子的质量，求楔子的加速度、绳中张力和楔子对 $P$ 点的反作用力。
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_11_10.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设楔子向右位移为 $X$，质点 $P$ 沿斜面向下位移为 $s$。斜面倾角为 $30^\circ$。绳长不变，所以当 $P$ 沿斜面下滑 $s$ 时，$Q$ 上升同样距离 $s$。
+
+系统动能为
+\[
+T=\frac12(2m)\dot X^2
++\frac12(3m)\left[(\dot X+\dot s\cos30^\circ)^2
++(\dot s\sin30^\circ)^2\right]
++\frac12m(\dot X^2+\dot s^2),
+\]
+即
+\[
+T=3m\dot X^2+3m\cos30^\circ\,\dot X\dot s+2m\dot s^2.
+\]
+相应的重力势能变化为
+\[
+U=-3mg\,s\sin30^\circ+mgs=-\frac12mgs.
+\]
+由 $X$ 为循环坐标，
+\[
+6\ddot X+3\cos30^\circ\,\ddot s=0,
+\]
+而 $s$ 的拉格朗日方程给出
+\[
+3\cos30^\circ\,\ddot X+4\ddot s=\frac g2.
+\]
+解得
+\[
+\ddot s=\frac{4g}{23},
+\qquad
+\ddot X=-\frac{\sqrt3\,g}{23}.
+\]
+因此楔子加速度大小为
+\[
+\boxed{a=\frac{\sqrt3}{23}g},
+\]
+方向向左。
+
+对 $Q$ 写竖直方向运动方程，
+\[
+T-mg=m\ddot s,
+\]
+故
+\[
+\boxed{T=\frac{27}{23}mg}.
+\]
+
+取斜面外法线单位向量为
+\[
+\boldsymbol n=\left(\frac12,\frac{\sqrt3}{2}\right).
+\]
+质点 $P$ 的法向加速度为
+\[
+a_n=\frac12\ddot X=-\frac{\sqrt3}{46}g.
+\]
+张力沿斜面，对法向无分量，因此
+\[
+N-3mg\cos30^\circ=3m a_n.
+\]
+于是
+\[
+\boxed{N=\frac{33\sqrt3}{23}mg}.
+\]
+\end{solution}
+
+\begin{exercise}[11.11]\label{ex:u:11.11}
+一冰雹落在一水平冰面上，它的下落速度与竖直线成 $30^\circ$ 角，回跳速度与竖直线成 $60^\circ$ 角。假定雹子与冰面的接触是光滑的，求它们的碰撞恢复系数 $e$。
+\end{exercise}
+\begin{solution}
+设碰前、碰后速率分别为 $u$、$v$。由于接触面光滑，水平方向速度分量在碰撞中不变：
+\[
+u\sin30^\circ=v\sin60^\circ.
+\]
+故
+\[
+v=\frac{u}{\sqrt3}.
+\]
+恢复系数等于法向分离速度与接近速度之比：
+\[
+e=\frac{v\cos60^\circ}{u\cos30^\circ}
+=\frac{1}{3}.
+\]
+因此
+\[
+\boxed{e=\frac13}.
+\]
+\end{solution}
+
+\begin{exercise}[11.12]\label{ex:u:11.12}
+质量为 $m$ 的圆球同另一质量为 $m_1$ 的静止圆球碰撞。假定它们之间的接触是光滑的，在碰后两球的速度方向互相垂直，求证
+\[
+m=e m_1,
+\]
+其中 $e$ 为碰撞的恢复系数。
+\end{exercise}
+\begin{solution}
+取碰撞瞬间两球连心线为法向 $n$，其垂直方向为切向 $t$。设质量为 $m$ 的球碰前速度的法向分量为 $u_n$，切向分量为 $u_t$。光滑碰撞中切向速度不变，因此碰后该球的切向分量仍为 $u_t$；质量为 $m_1$ 的球只获得法向速度。
+
+设碰后质量为 $m$ 的球法向速度为 $v_n$，另一球法向速度为 $V$。法向动量守恒和恢复系数关系分别为
+\[
+mu_n=mv_n+m_1V,
+\]
+\[
+V-v_n=e u_n.
+\]
+解得
+\[
+v_n=\frac{m-e m_1}{m+m_1}u_n.
+\]
+碰后第二球速度沿法线，而两球碰后速度互相垂直；对非退化碰撞 $V\neq0$，故第一球的法向分量必须为零，即 $v_n=0$。因此
+\[
+\boxed{m=e m_1}.
+\]
+\end{solution}
+
+\begin{exercise}[11.13]\label{ex:u:11.13}
+用线把一质量为 $M$ 的圆环悬挂起来，两个质量为 $m$ 的小球可在圆环上作无摩擦滑动。若同时在环顶端释放小球，使它们沿着环的两边下滑。证明：如果 $m>3M/2$，圆环在小球滑到某一位置时会开始上升，并求出现这一现象时小球滑过的角度 $\theta$。
+\begin{center}
+  \includegraphics[width=.40\linewidth]{upper/figures/original_fig_11_13.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+在悬线仍绷直、圆环尚未移动时，圆环可视为固定。设每个小球从顶端下滑到与竖直向上半径夹角为 $\theta$ 的位置，记 $c=\cos\theta$。由机械能守恒，
+\[
+\frac12mv^2=mgR(1-c),
+\qquad
+v^2=2gR(1-c).
+\]
+沿指向圆心的径向列方程。设圆环对小球的径向内力为 $N$，则
+\[
+N+mgc=m\frac{v^2}{R},
+\]
+所以
+\[
+N=mg(2-3c).
+\]
+小球对圆环的反作用力竖直分量为 $Nc$。两个小球合起来给圆环的竖直作用力为
+\[
+2mg(2c-3c^2).
+\]
+设悬线张力为 $T$，圆环尚静止时有
+\[
+T+2mg(2c-3c^2)-Mg=0,
+\]
+即
+\[
+T=g\left(M-4mc+6mc^2\right).
+\]
+当按固定圆环计算得到 $T=0$ 时，悬线再也不能提供向下的力；继续运动时悬线变松，圆环开始上升。因此临界条件为
+\[
+6mc^2-4mc+M=0.
+\]
+解得
+\[
+c=\frac13\left(1\pm\sqrt{1-\frac{3M}{2m}}\right).
+\]
+小球从顶端开始时 $c=1$，首先遇到的是较大的根，故
+\[
+\boxed{\cos\theta=\frac13\left(1+\sqrt{1-\frac{3M}{2m}}\right)}.
+\]
+要有实数临界位置必须 $m\ge3M/2$；当 $m>3M/2$ 时，圆环确会在小球滑到该位置时开始上升。
+\end{solution}
+
+\begin{exercise}[11.14]\label{ex:u:11.14}
+一个质量为 $m$ 的子弹以速度 $v_0$ 向一个质量为 $M$ 的靶射去，靶中的洞含有一劲度系数为 $k$ 的弹簧，开始时靶是静止的，且可以无摩擦地在水平面上滑动。求弹簧被压缩的最大距离 $\Delta x$。
+\begin{center}
+  \includegraphics[width=.40\linewidth]{upper/figures/original_fig_11_14.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+水平方向无外力，因此总动量守恒。弹簧达到最大压缩时，子弹与靶之间的相对速度瞬时为零，二者具有共同速度 $V$：
+\[
+mv_0=(M+m)V,
+\qquad
+V=\frac{m}{M+m}v_0.
+\]
+系统无摩擦，机械能守恒：
+\[
+\frac12mv_0^2
+=\frac12(M+m)V^2+\frac12k(\Delta x)^2.
+\]
+代入 $V$ 后得
+\[
+\boxed{\Delta x=v_0\sqrt{\frac{mM}{k(M+m)}}}.
+\]
+\end{solution}
+
+\begin{exercise}[11.15]\label{ex:u:11.15}
+铁砧连同砧上的工件共有 $250\,\mathrm t$。$12\,\mathrm t$ 的汽锤以 $5\,\mathrm{m/s}$ 的速率锻打工件。设碰撞是无弹性的，求汽锤锻打工件的功、消耗于使基座发生振动的能量，并求汽锤的效率。
+\end{exercise}
+\begin{solution}
+设汽锤质量 $m=1.2\times10^4\,\mathrm{kg}$，铁砧和工件总质量 $M=2.5\times10^5\,\mathrm{kg}$，汽锤速度 $u=5\,\mathrm{m/s}$。完全非弹性碰撞后共同速度为
+\[
+V=\frac{mu}{M+m}.
+\]
+汽锤初始动能
+\[
+K_0=\frac12mu^2=1.50\times10^5\,\mathrm J.
+\]
+碰后整体平动动能即传给基座振动的机械能：
+\[
+K_f=\frac12(M+m)V^2
+=\frac12\frac{m^2u^2}{M+m}
+\approx6.87\times10^3\,\mathrm J.
+\]
+碰撞中用于锻打工件的功为损失的机械能
+\[
+W=K_0-K_f\approx1.43\times10^5\,\mathrm J.
+\]
+效率为
+\[
+\eta=\frac{W}{K_0}
+=1-\frac{m}{M+m}
+=\frac{M}{M+m}
+\approx0.954.
+\]
+因此
+\[
+\boxed{W\approx1.43\times10^5\,\mathrm J,\qquad
+E_{\rm vib}\approx6.87\times10^3\,\mathrm J,\qquad
+\eta\approx95\%}.
+\]
+\end{solution}
+
+\begin{exercise}[11.16]\label{ex:u:11.16}
+打桩机的锤质量 $M=350\,\mathrm{kg}$，从 $h=2\,\mathrm m$ 的高度落下打桩 $n=25$ 次，将质量为 $m=50\,\mathrm{kg}$ 的桩打进土中 $s=5\,\mathrm{cm}$。撞击是无弹性的。问桩子能承受多大压力而不致下沉？
+\end{exercise}
+\begin{solution}
+锤每次撞桩前速度由自由落体得
+\[
+u=\sqrt{2gh}.
+\]
+完全非弹性碰撞后，锤与桩的共同速度为
+\[
+V=\frac{M}{M+m}u.
+\]
+每次碰撞后可用于克服土壤阻力的动能为
+\[
+K=\frac12(M+m)V^2
+=\frac{M^2}{M+m}gh.
+\]
+设土壤对桩的平均阻力为 $R$。在 $n$ 次打击使桩总共下沉 $s$ 的过程中，碰后动能总输入为 $nK$，锤和桩的重力还作功 $(M+m)gs$。能量平衡给出
+\[
+Rs=(M+m)gs+n\frac{M^2}{M+m}gh.
+\]
+所以
+\[
+\boxed{R=\left[M+m+\frac{nhM^2}{s(M+m)}\right]g}.
+\]
+代入数据，取 $g\approx10\,\mathrm{m/s^2}$，
+\[
+\boxed{R\approx3.06\times10^6\,\mathrm N}.
+\]
+\end{solution}
+
+\begin{exercise}[11.17]\label{ex:u:11.17}
+质量为 $m$ 的枪弹沿水平方向射进质量为 $M$ 的冲击摆，使摆升高达到悬线偏离竖直方向 $\theta$ 角，悬线长 $l$。求枪弹射入木块前的速度。
+\begin{center}
+  \includegraphics[width=.40\linewidth]{upper/figures/original_fig_11_17.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设子弹入射速度为 $u$，嵌入木块后共同速度为 $V$。碰撞时间很短，水平方向动量守恒：
+\[
+mu=(M+m)V.
+\]
+碰撞后摆上升到最大偏角 $\theta$，质心升高
+\[
+h=l(1-\cos\theta).
+\]
+由碰撞后的机械能守恒，
+\[
+\frac12(M+m)V^2=(M+m)gl(1-\cos\theta),
+\]
+故
+\[
+V=\sqrt{2gl(1-\cos\theta)}.
+\]
+于是
+\[
+\boxed{u=\frac{M+m}{m}\sqrt{2gl(1-\cos\theta)}}.
+\]
+\end{solution}
+
+\begin{exercise}[11.18]\label{ex:u:11.18}
+质量为 $m_1$ 和 $m_2$ 的两质点相互吸引，引力大小为
+\[
+F=-\frac{k m_1m_2}{r^2},
+\]
+其中 $r$ 为两者之间的距离，$k$ 为常量。开始时两者静止而相距 $a$，求距离减为 $a/2$ 时两质点的速度各为多大。
+\end{exercise}
+\begin{solution}
+系统初始总动量为零，因此任意时刻
+\[
+m_1v_1=m_2v_2=p,
+\]
+其中 $v_1,v_2$ 表示相向运动的速率。
+
+相互作用势能为
+\[
+U(r)=-\frac{k m_1m_2}{r}.
+\]
+从 $r=a$ 缩短到 $r=a/2$，势能减少
+\[
+\Delta U=-\frac{2km_1m_2}{a}+\frac{km_1m_2}{a}
+=-\frac{km_1m_2}{a},
+\]
+所以动能增加 $km_1m_2/a$。于是
+\[
+\frac{p^2}{2m_1}+\frac{p^2}{2m_2}
+=\frac{km_1m_2}{a}.
+\]
+解得
+\[
+p=m_1m_2\sqrt{\frac{2k}{a(m_1+m_2)}}.
+\]
+因此
+\[
+\boxed{v_1=m_2\sqrt{\frac{2k}{a(m_1+m_2)}}},
+\qquad
+\boxed{v_2=m_1\sqrt{\frac{2k}{a(m_1+m_2)}}}.
+\]
+\end{solution}
+
+\begin{exercise}[11.19]\label{ex:u:11.19}
+质量为 $M$ 的光滑球 $B$ 悬在不可伸长的轻绳上，质量为 $m$ 的光滑球 $A$ 以竖直向下的速度 $u$ 与它碰撞。碰撞时两球连心线与竖直方向成 $\theta$ 角。求两球碰后的速度。设恢复系数为 $e$。
+\end{exercise}
+\begin{solution}
+取竖直向下为 $y$ 正方向，取连心线单位向量在水平、竖直方向的分量为
+\[
+\boldsymbol n=(\sin\theta,\cos\theta).
+\]
+碰撞光滑，冲量只沿连心线。设冲量大小为 $J$。球 $B$ 受绳长约束，在碰撞瞬间只能具有水平方向速度。于是碰后
+\[
+v_{Ax}=-\frac{J}{m}\sin\theta,
+\qquad
+v_{Ay}=u-\frac{J}{m}\cos\theta,
+\]
+而球 $B$ 的水平速度满足
+\[
+M v_B=J\sin\theta.
+\]
+沿连心线应用恢复系数关系，分离相对速度等于 $e$ 倍接近相对速度：
+\[
+v_B\sin\theta-\left(v_{Ax}\sin\theta+v_{Ay}\cos\theta\right)
+=e u\cos\theta.
+\]
+代入各速度分量得
+\[
+J\left(\frac1m+\frac{\sin^2\theta}{M}\right)
+=(1+e)u\cos\theta,
+\]
+故
+\[
+J=\frac{mM(1+e)u\cos\theta}{M+m\sin^2\theta}.
+\]
+于是球 $A$ 的速度分量为
+\[
+\boxed{v_{Ax}=-\frac{M(1+e)u\sin\theta\cos\theta}
+{M+m\sin^2\theta}},
+\]
+\[
+\boxed{v_{Ay}=u\left[1-\frac{M(1+e)\cos^2\theta}
+{M+m\sin^2\theta}\right]},
+\]
+球 $B$ 的速度为水平的，大小
+\[
+\boxed{v_B=\frac{m(1+e)u\sin\theta\cos\theta}
+{M+m\sin^2\theta}}.
+\]
+符号方向取决于图中水平正方向；两球的水平速度方向相反。
+\end{solution}
+
+\begin{exercise}[11.20]\label{ex:u:11.20}
+某甲在地面上立定跳高可使重心升高 $H$。现在让他和体重同为 $P$ 的某乙分站在轻滑轮两方的秤盘中，盘重为 $P'$。求某甲在盘中立定跳高使重心升高多少。设在秤盘上和在地面上跳高付出同样多的能量。
+\begin{center}
+  \includegraphics[width=.38\linewidth]{upper/figures/original_fig_11_20.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设每人的质量为 $m=P/g$，每个秤盘质量为 $m'=P'/g$。某甲在地面起跳时付出的机械能为
+\[
+E=mgH.
+\]
+
+考虑他在秤盘中起跳的极短时间，忽略重力冲量。设甲离盘瞬间向上速度为 $v$，甲所在秤盘向下速度大小为 $w$，另一秤盘连同乙向上速度同为 $w$。设甲对秤盘的冲量大小为 $J$，绳张力冲量为 $I$。对甲有
+\[
+J=mv.
+\]
+对甲所在的空秤盘和另一侧的“乙+秤盘”分别写冲量方程，可得
+\[
+m'w=J-I,
+\qquad
+(m+m')w=I.
+\]
+相加得到
+\[
+(m+2m')w=J=mv,
+\qquad
+w=\frac{m}{m+2m'}v.
+\]
+
+起跳后瞬间系统总动能为
+\[
+K=\frac12mv^2+
+\frac12m'w^2+
+\frac12(m+m')w^2
+=\frac12mv^2\frac{2(m+m')}{m+2m'}.
+\]
+题设两种起跳付出相同能量，因此
+\[
+mgH=K,
+\]
+从而
+\[
+v^2=gH\frac{m+2m'}{m+m'}.
+\]
+甲离盘后作竖直上抛，重心继续上升
+\[
+h=\frac{v^2}{2g}
+=H\frac{m+2m'}{2(m+m')}.
+\]
+换回重量 $P,P'$，
+\[
+\boxed{h=\frac{H(P+2P')}{2(P+P')}}.
+\]
+\end{solution}
