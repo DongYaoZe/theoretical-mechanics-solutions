@@ -590,6 +590,38 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \end{exercise}
 \begin{solution}
+原书扫描图中顶端还悬有质量为 $M$ 的物体，棒与地面的夹角为 $\alpha$。由左右对称性，只分析左棒 $AB$。
+
+设绳的张力为 $T$。绳在 $E$ 点水平向内拉棒；设另一棒通过上端接触处 $B$ 对左棒施加的水平向外作用力为 $H$。地面光滑，所以 $A$ 点只有竖直支持力 $N_A$。顶端所悬物体的重量由两棒对称分担，因此 $B$ 点还有竖直向下的力 $Mg/2$。
+
+水平方向和竖直方向的平衡分别给出
+\[
+H=T,\qquad
+N_A=mg+\frac{Mg}{2}=\left(m+\frac M2\right)g.
+\]
+对 $A$ 点取力矩。由于 $AE=l/n$，有
+\[
+Hl\sin\alpha-T\frac{l}{n}\sin\alpha
+-mg\frac l2\cos\alpha-\frac{Mg}{2}l\cos\alpha=0.
+\]
+代入 $H=T$ 后
+\[
+T\left(1-\frac1n\right)\sin\alpha
+=\frac{M+m}{2}g\cos\alpha,
+\]
+故
+\[
+\boxed{T=\frac{(M+m)ng\cot\alpha}{2(n-1)}}.
+\]
+因此 $A$ 端受到竖直向上的力
+\[
+\boxed{N_A=\left(m+\frac M2\right)g},
+\]
+而 $B$ 端受到竖直向下的 $Mg/2$ 和水平向外的力
+\[
+\boxed{H=T=\frac{(M+m)ng\cot\alpha}{2(n-1)}}.
+\]
+这些结果与原书附录答案一致。
 \end{solution}
 
 \begin{exercise}\label{ex:1.13}
@@ -613,6 +645,28 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \end{exercise}
 \begin{solution}
+设菱形上半部每根杆与竖直线的夹角为 $\alpha$，杆长为 $l$。记水平半对角线、竖直半对角线分别为
+\[
+x=l\sin\alpha,\qquad y=l\cos\alpha,
+\]
+于是约束为 $x^2+y^2=l^2$，从而
+\[
+x\,\delta x+y\,\delta y=0.
+\]
+
+四根杆和铰链均理想，内力在虚功中相消。上、下两个顶点各受大小为 $F$ 的向内竖直力，左、右两个顶点各受大小为 $P$ 的向内水平力，所以平衡时外力虚功为
+\[
+-2F\,\delta y-2P\,\delta x=0.
+\]
+利用 $\delta x=-(y/x)\delta y$，得到
+\[
+F-P\frac{y}{x}=0.
+\]
+因此
+\[
+\boxed{P=F\frac{x}{y}=F\tan\alpha}.
+\]
+这也可以由任一铰点处沿两杆方向分解力直接得到。
 \end{solution}
 
 \begin{exercise}\label{ex:1.14}
@@ -638,6 +692,33 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \end{exercise}
 \begin{solution}
+由于三脚架完全对称，三根脚所受的轴向压力大小相同，记为 $C$。每根脚与竖直方向夹角为 $\theta$。顶端竖直方向平衡给出
+\[
+3C\cos\theta=W,
+\qquad
+C=\frac{W}{3\cos\theta}.
+\]
+
+因此每只脚在着地点具有大小
+\[
+C\sin\theta=\frac W3\tan\theta
+\]
+的水平向外分力。地面光滑，抵消它的只能是地面绳圈的拉力。
+
+在等边三角形的一个顶点，两段绳的张力均为 $T$，夹角为 $60^\circ$。它们的合力沿该顶点指向三角形中心，大小为
+\[
+2T\cos30^\circ=\sqrt3\,T.
+\]
+平衡条件为
+\[
+\sqrt3\,T=\frac W3\tan\theta,
+\]
+故
+\[
+\boxed{T=\frac{W\tan\theta}{3\sqrt3}
+=\frac{\sqrt3}{9}W\tan\theta}.
+\]
+与原书给出的约 $0.19W\tan\theta$ 一致。
 \end{solution}
 
 \begin{exercise}\label{ex:1.15}
@@ -660,6 +741,27 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \end{exercise}
 \begin{solution}
+取桌面小孔为极点，桌面上绳长为径向坐标 $R(t)$。设桌下绳端向下的位移为 $y(t)$。绳不可伸长，所以
+\[
+R+y=\text{常数},
+\qquad
+\ddot R=-\ddot y=-a_0.
+\]
+
+绳张力 $T$ 沿径向指向小孔。图中 $v$ 是质点的瞬时切向速度，因此 $v=R\dot\varphi$。极坐标的径向加速度为
+\[
+a_R=\ddot R-R\dot\varphi^2
+=-a_0-\frac{v^2}{R}.
+\]
+取径向向外为正，Newton 第二定律给出
+\[
+-T=m a_R=-m\left(a_0+\frac{v^2}{R}\right).
+\]
+所以
+\[
+\boxed{T=m\left(a_0+\frac{v^2}{R}\right)}.
+\]
+其中 $ma_0$ 只对应绳长加速收缩所需的径向力；质点同时还需要向心力 $mv^2/R$，不能漏掉后一项。
 \end{solution}
 
 \begin{exercise}\label{ex:1.16}
@@ -667,6 +769,51 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \end{exercise}
 \begin{solution}
+以 $y$ 为参数写抛物线
+\[
+x=\frac{y^2}{2}.
+\]
+质点从 $(2,2)$ 由静止开始沿上支向下滑。机械能守恒给出
+\[
+\frac12mv^2+mgy=2mg,
+\qquad
+v^2=2g(2-y).
+\]
+
+曲线 $x=y^2/2$ 的曲率半径为
+\[
+\rho=\frac{(1+y^2)^{3/2}}{|\mathrm d^2x/\mathrm dy^2|}
+=(1+y^2)^{3/2}.
+\]
+指向曲率中心的单位法向量可取为
+\[
+\boldsymbol n=\frac{(1,-y)}{\sqrt{1+y^2}}.
+\]
+重力在这一法向上的分量为
+\[
+mg\frac{y}{\sqrt{1+y^2}}.
+\]
+当质点刚好脱离轨道时，轨道支持力降为零，所需法向加速度完全由重力提供，因此
+\[
+\frac{mv^2}{\rho}=mg\frac{y}{\sqrt{1+y^2}},
+\]
+即
+\[
+v^2=gy(1+y^2).
+\]
+与能量式联立：
+\[
+2(2-y)=y(1+y^2),
+\]
+所以
+\[
+y^3+3y-4=0=(y-1)(y^2+y+4).
+\]
+物理解为 $y=1$，于是
+\[
+\boxed{(x,y)=\left(\frac12,1\right)}.
+\]
+与原书答案一致。
 \end{solution}
 
 \begin{exercise}\label{ex:1.17}
@@ -690,6 +837,70 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \end{exercise}
 \begin{solution}
+设棱柱质量为 $M$。取棱柱相对地面的水平位移 $X$ 向右为正；取绳的相对位移 $s$ 为正时 $m_1$ 沿左斜面向上、同时 $m_2$ 沿右斜面向下。由绳不可伸长，两物体相对棱柱的位移大小相同。
+
+两物体的速度平方分别为
+\[
+v_1^2=(\dot X+\dot s\cos\alpha)^2
++(\dot s\sin\alpha)^2,
+\]
+\[
+v_2^2=(\dot X+\dot s\cos\beta)^2
++(\dot s\sin\beta)^2.
+\]
+因此系统动能为
+\[
+T=\frac12(M+m_1+m_2)\dot X^2
++(m_1\cos\alpha+m_2\cos\beta)\dot X\dot s
++\frac12(m_1+m_2)\dot s^2.
+\]
+略去与运动无关的常数后，势能为
+\[
+V=(m_1\sin\alpha-m_2\sin\beta)gs.
+\]
+
+令
+\[
+A=M+m_1+m_2,\quad
+B=m_1\cos\alpha+m_2\cos\beta,\quad
+C=m_1+m_2,
+\]
+则 $X,s$ 的 Lagrange 方程是
+\[
+A\ddot X+B\ddot s=0,
+\]
+\[
+B\ddot X+C\ddot s
++(m_1\sin\alpha-m_2\sin\beta)g=0.
+\]
+记
+\[
+D=AC-B^2
+=(m_1+m_2)(M+m_1+m_2)
+-(m_1\cos\alpha+m_2\cos\beta)^2,
+\]
+解得棱柱向右的加速度
+\[
+\boxed{
+\ddot X=
+\frac{(m_1\sin\alpha-m_2\sin\beta)
+(m_1\cos\alpha+m_2\cos\beta)g}{D}}
+\]
+以及 $m_1$ 沿左斜面向上的相对加速度
+\[
+\boxed{
+\ddot s=
+\frac{(m_2\sin\beta-m_1\sin\alpha)
+(M+m_1+m_2)g}{D}}.
+\]
+$m_2$ 沿右斜面向下的相对加速度同为 $\ddot s$。若要写成地面惯性系中的加速度分量，则
+\[
+\boldsymbol a_1=(\ddot X+\ddot s\cos\alpha,\,\ddot s\sin\alpha),
+\]
+\[
+\boldsymbol a_2=(\ddot X+\ddot s\cos\beta,\,-\ddot s\sin\beta).
+\]
+两条加速度公式与原书附录一致；其符号自动判定实际运动方向。
 \end{solution}
 
 \begin{exercise}\label{ex:1.18}
@@ -697,18 +908,179 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \end{exercise}
 \begin{solution}
+按原书扫描页 438--439 的完整题面，电场方向固定，而场强大小按
+\[
+E(t)=A\sin\omega t
+\]
+变化；质点重力相对于电场力可以忽略。取 $x$ 轴沿电场正方向，并令 $t=0$ 时质点位于 $x=0$ 且初速为零，则 Newton 方程为
+\[
+m\ddot x=eA\sin\omega t.
+\]
+第一次积分得
+\[
+\dot x=\frac{eA}{m\omega}(1-\cos\omega t),
+\]
+再积分得到
+\[
+x=\frac{eA}{m\omega}t
+-\frac{eA}{m\omega^2}\sin\omega t.
+\]
+因此
+\[
+\boxed{x(t)=\frac{eA}{m\omega}t
+-\frac{eA}{m\omega^2}\sin\omega t}.
+\]
+平均速度为 $eA/(m\omega)$，所以解中第一项的线性漂移不能漏掉。这个结果与原书附录一致。
 \end{solution}
 
 \begin{exercise}\label{ex:1.19}
 研究单摆的运动，悬挂点分别作匀速圆周运动、竖直方向简谐运动、水平方向简谐运动，以及小环在光滑水平钢丝上运动四种情形。
 \end{exercise}
 \begin{solution}
+设摆长为 $l$，$\theta$ 为摆线相对竖直向下方向的夹角，悬点在惯性系中的坐标为 $(x_0(t),y_0(t))$，其中 $y$ 轴向上。摆球位置为
+\[
+x=x_0+l\sin\theta,\qquad
+y=y_0-l\cos\theta.
+\]
+沿摆动切向投影 Newton 方程，可得处理各种运动悬点的统一方程
+\[
+\boxed{l\ddot\theta+g\sin\theta
+=-\ddot x_0\cos\theta-\ddot y_0\sin\theta}.
+\]
+
+\textbf{(i) 悬点沿竖直圆周匀速运动。}
+沿原书答案的相位约定取
+\[
+x_0=l\sin\omega_0t,\qquad
+ y_0=-l\cos\omega_0t.
+\]
+于是
+\[
+\boxed{l\ddot\theta+g\sin\theta
+=l\omega_0^2\sin(\omega_0t-\theta)}.
+\]
+若悬点圆周半径另记为 $a$，只需把右端的 $l$ 换成 $a$。
+
+\textbf{(ii) 悬点作竖直简谐运动。}
+取 $y_0=A\cos\Omega t$、$x_0=0$，有 $\ddot y_0=-A\Omega^2\cos\Omega t$，故
+\[
+\boxed{l\ddot\theta+
+\bigl(g-A\Omega^2\cos\Omega t\bigr)\sin\theta=0}.
+\]
+这是一类参数激励摆方程。
+
+\textbf{(iii) 悬点作水平简谐运动。}
+取 $x_0=A\cos\Omega t$、$y_0=0$，则
+\[
+\boxed{l\ddot\theta+g\sin\theta
+=A\Omega^2\cos\Omega t\cos\theta}.
+\]
+小振动时 $\sin\theta\simeq\theta,\ \cos\theta\simeq1$，于是
+\[
+\ddot\theta+\frac gl\theta
+=\frac{A\Omega^2}{l}\cos\Omega t.
+\]
+当 $\Omega^2\ne g/l$ 时
+\[
+\boxed{
+\theta=C_1\cos\left(\sqrt{\frac gl}\,t+C_2\right)
++\frac{A\Omega^2}{g-l\Omega^2}\cos\Omega t}.
+\]
+若 $\Omega=\sqrt{g/l}$，则发生线性近似下的共振，特解可取
+$\theta_p=(A\Omega/2l)t\sin\Omega t$。
+
+\textbf{(iv) 悬点小环可沿光滑水平钢丝运动，且环与摆球质量相同。}
+设二者质量均为 $m$，小环横坐标为 $X$。系统 Lagrange 函数为
+\[
+L=m\dot X^2+ml\dot X\cos\theta\,\dot\theta
++\frac12ml^2\dot\theta^2+mgl\cos\theta.
+\]
+$X$ 为循环坐标，故
+\[
+2m\dot X+ml\cos\theta\,\dot\theta=\text{常数}.
+\]
+将它与 $\theta$ 的 Lagrange 方程联立消去 $X$，得到精确的非线性方程
+\[
+\boxed{
+l(1+\sin^2\theta)\ddot\theta
++l\sin\theta\cos\theta\,\dot\theta^2
++2g\sin\theta=0}.
+\]
+原书附录在这一小问把首项印成 $l^2\ddot\theta$，与第二项量纲不一致；即使把它按量纲改为 $l\ddot\theta$，严格消元后仍会多出上式中的 $\dot\theta^2$ 项。不过在线性小振动阶该项为高阶小量，因此仍有
+\[
+l\ddot\theta+2g\theta=0,
+\qquad
+\boxed{\theta=C_1\cos\left(\sqrt{\frac{2g}{l}}\,t+C_2\right)}.
+\]
+所以原书给出的小振动频率 $\sqrt{2g/l}$ 仍然正确。
 \end{solution}
 
 \begin{exercise}\label{ex:1.20}
 两质点分别悬挂在串联弹簧系统的下端，求两质点的运动情况。
 \end{exercise}
 \begin{solution}
+按原书完整题面，第一根弹簧自然长、劲度系数分别为 $l_1,k_1$，其下端挂质量 $m_1$；$m_1$ 又悬挂第二根自然长、劲度系数为 $l_2,k_2$ 的弹簧，第二根下端挂质量 $m_2$。取 $x$ 轴竖直向下，原点在第一根弹簧的固定悬点，两个质点坐标为 $x_1,x_2$。
+
+两根弹簧的伸长量分别为
+\[
+\Delta_1=x_1-l_1,\qquad
+\Delta_2=x_2-x_1-l_2.
+\]
+Newton 方程为
+\[
+m_1\ddot x_1=m_1g-k_1\Delta_1+k_2\Delta_2,
+\]
+\[
+m_2\ddot x_2=m_2g-k_2\Delta_2.
+\]
+静平衡位置为
+\[
+x_{1e}=l_1+\frac{(m_1+m_2)g}{k_1},
+\]
+\[
+x_{2e}=l_1+l_2+\frac{(m_1+m_2)g}{k_1}
++\frac{m_2g}{k_2}.
+\]
+令 $u=x_1-x_{1e}$、$v=x_2-x_{2e}$，则
+\[
+m_1\ddot u+(k_1+k_2)u-k_2v=0,
+\]
+\[
+m_2\ddot v-k_2u+k_2v=0.
+\]
+设一个简正模态为 $(u,v)=(A,B)\cos(\omega t+\phi)$，则
+\[
+\begin{vmatrix}
+k_1+k_2-m_1\omega^2&-k_2\\
+-k_2&k_2-m_2\omega^2
+\end{vmatrix}=0.
+\]
+因此两个固有频率满足
+\[
+\boxed{
+\omega_{1,2}^2=
+\frac{m_2k_1+m_1k_2+m_2k_2
+\pm\sqrt{(m_2k_1+m_1k_2+m_2k_2)^2-4m_1m_2k_1k_2}}
+{2m_1m_2}}.
+\]
+相应振幅比可写成
+\[
+\boxed{
+A_i:B_i=(k_2-m_2\omega_i^2):k_2
+=k_2:(k_1+k_2-m_1\omega_i^2)},\qquad i=1,2.
+\]
+于是一般运动为
+\[
+\boxed{
+x_1=A_1\cos(\omega_1t+\phi_1)
++A_2\cos(\omega_2t+\phi_2)+x_{1e}},
+\]
+\[
+\boxed{
+x_2=B_1\cos(\omega_1t+\phi_1)
++B_2\cos(\omega_2t+\phi_2)+x_{2e}},
+\]
+其中每一对 $(A_i,B_i)$ 按上式满足相应模态比，常数由初始条件确定。与原书附录答案一致。
 \end{solution}
 
 \begin{exercise}\label{ex:1.21}
@@ -731,12 +1103,57 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 \end{figure}
 \end{exercise}
 \begin{solution}
+取 $x$ 轴竖直向上，并以弹簧恰为自然长度时质点所在位置为原点。绳不可伸长，所以质点向上位移 $x$ 时，弹簧长度相应减少 $x$；因此弹簧的伸长量为 $-x$，绳张力为
+\[
+T=-kx.
+\]
+
+对质点沿竖直方向应用 Newton 第二定律：
+\[
+m\ddot x=T-mg=-kx-mg,
+\]
+即
+\[
+\ddot x+\frac{k}{m}x=-g.
+\]
+平衡位置是 $x_e=-mg/k$。令 $u=x-x_e=x+mg/k$，则
+\[
+\ddot u+\frac{k}{m}u=0.
+\]
+所以
+\[
+\boxed{
+x=C_1\cos\left(\sqrt{\frac{k}{m}}t+C_2\right)-\frac{mg}{k}}.
+\]
+振动角频率为 $\sqrt{k/m}$，平衡位置在所取原点下方 $mg/k$。
 \end{solution}
 
 \begin{exercise}\label{ex:1.22}
 劲度系数 $k=240\,\mathrm{N/m}$ 的弹性绳水平放置，物体质量 $m=0.3\,\mathrm{kg}$，摩擦系数 $\mu=1/4$，绳伸长 $0.01\,\mathrm m$ 后放手。求恢复自然长度时的速度。
 \end{exercise}
 \begin{solution}
+设开始时弹性绳的伸长量为
+\[
+\Delta=0.01\,\mathrm m.
+\]
+物体从静止释放到绳恢复自然长度，共滑过距离 $\Delta$。初始弹性势能为 $k\Delta^2/2$，滑动摩擦力大小为 $\mu mg$，其做功为 $-\mu mg\Delta$。由功--能定理
+\[
+\frac12mv^2
+=\frac12k\Delta^2-\mu mg\Delta.
+\]
+因此
+\[
+\boxed{v=\sqrt{\frac{k}{m}\Delta^2-2\mu g\Delta}}.
+\]
+代入 $k=240\,\mathrm{N/m}$、$m=0.3\,\mathrm{kg}$、$\mu=1/4$、$\Delta=0.01\,\mathrm m$，取 $g=9.8\,\mathrm{m/s^2}$，得到
+\[
+v=\sqrt{0.031}\,\mathrm{m/s}\approx0.176\,\mathrm{m/s}.
+\]
+故
+\[
+\boxed{v\approx0.17\,\mathrm{m/s}}.
+\]
+同时 $k\Delta^2/2>\mu mg\Delta$，所以物体确实能够滑到绳的自然长度位置。
 \end{solution}
 
 \begin{exercise}\label{ex:1.23}
