@@ -63,11 +63,121 @@
 \textbf{答案 6.27--6.28：} 见原书答案页 467--468，待逐式核对后补入。
 \end{oddanswers}
 
-\begin{exercise}\label{ex:6.1}试证平行轴定理 $I_{ij}=I'_{ij}+I^0_{ij}$。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.2}在通过物体质心的惯量主轴上取定一点 $O$，试证通过质心的惯量主轴平行于通过 $O$ 的惯量主轴。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.3}计算匀质椭球体对于中心点 $O$ 的惯量张量。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.4}计算匀质长方形薄板对于中心点的惯量张量。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.5}计算 6.4 题中长方形薄板对于其对角线的转动惯量。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:6.1}试证平行轴定理 $I_{ij}=I'_{ij}+I^0_{ij}$。\end{exercise}\begin{solution}
+设质心为 $C$，从 $O$ 指向 $C$ 的位移为 $\vect a$。对任一质量元，用 $\vect\rho$ 表示它相对质心的位置，于是
+\[
+r_i=a_i+\rho_i,\qquad \int \rho_i\,\mathrm dm=0.
+\]
+关于 $O$ 的惯量张量按定义为
+\[
+I_{ij}=\int\bigl(r^2\delta_{ij}-r_i r_j\bigr)\,\mathrm dm.
+\]
+把 $r_i=a_i+\rho_i$ 代入。含 $a_i\rho_j$ 或 $\rho_i a_j$ 的交叉项都因质心定义而积分为零，故
+\[
+I_{ij}=\int\bigl(\rho^2\delta_{ij}-\rho_i\rho_j\bigr)\,\mathrm dm
++m\bigl(a^2\delta_{ij}-a_i a_j\bigr).
+\]
+第一项正是关于质心的惯量张量 $I'_{ij}$；第二项等于把全部质量 $m$ 集中在质心 $C$ 时相对 $O$ 的惯量张量 $I^0_{ij}$。因此
+\[
+\boxed{I_{ij}=I'_{ij}+I^0_{ij}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.2}在通过物体质心的惯量主轴上取定一点 $O$，试证通过质心的惯量主轴平行于通过 $O$ 的惯量主轴。\end{exercise}\begin{solution}
+设 $C$ 为质心，$\vect e$ 是题设那根通过 $C$ 的主轴方向单位矢量，并且 $O$ 位于这条直线上。因此从 $O$ 到 $C$ 的位移可写成
+\[
+\vect a=a\vect e.
+\]
+记关于质心和关于 $O$ 的惯量张量分别为 $\mat I_C$、$\mat I_O$。由平行轴定理
+\[
+\mat I_O=\mat I_C+m\left(a^2\mat 1-\vect a\vect a^{\mathsf T}\right).
+\]
+因为 $\vect e$ 是 $\mat I_C$ 的本征方向，设 $\mat I_C\vect e=I_e\vect e$；又因 $\vect a\parallel\vect e$，有
+\[
+\left(a^2\mat 1-\vect a\vect a^{\mathsf T}\right)\vect e=0.
+\]
+于是
+\[
+\mat I_O\vect e=I_e\vect e.
+\]
+所以同一方向 $\vect e$ 对 $O$ 仍是惯量张量的本征方向，即通过 $O$ 且平行于原质心主轴的直线也是主轴。证毕。
+\end{solution}
+\begin{exercise}\label{ex:6.3}计算匀质椭球体对于中心点 $O$ 的惯量张量。\end{exercise}\begin{solution}
+设椭球为
+\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}\le1,
+\]
+坐标轴沿三条半轴，质量为 $m$。由关于三个坐标平面的反射对称性，三个惯量积均为零，所以中心坐标轴已经是主轴。
+
+作伸缩变换 $x=au$、$y=bv$、$z=cw$，椭球化为单位球。单位球内由球对称性
+\[
+\langle u^2\rangle=\langle v^2\rangle=\langle w^2\rangle=\frac15,
+\]
+故
+\[
+\int x^2\,\mathrm dm=\frac{ma^2}{5},\qquad
+\int y^2\,\mathrm dm=\frac{mb^2}{5},\qquad
+\int z^2\,\mathrm dm=\frac{mc^2}{5}.
+\]
+于是
+\[
+I_{xx}=\int(y^2+z^2)\,\mathrm dm=\frac{m(b^2+c^2)}5,
+\]
+其余两项循环置换得到。因此
+\[
+\boxed{
+\mat I_O=\operatorname{diag}\left(
+\frac{m(b^2+c^2)}5,
+\frac{m(c^2+a^2)}5,
+\frac{m(a^2+b^2)}5
+\right)}.
+\]
+球体极限 $a=b=c=R$ 给出 $I=2mR^2/5$，与均匀实心球一致。
+\end{solution}
+\begin{exercise}\label{ex:6.4}计算匀质长方形薄板对于中心点的惯量张量。\end{exercise}\begin{solution}
+薄板边长为 $a$、$b$，质量为 $m$。为与本书答案的分量次序一致，取中心为原点，$x$ 轴沿宽为 $b$ 的边，$y$ 轴沿长为 $a$ 的边，$z$ 轴垂直板面。面密度为 $\sigma=m/(ab)$，且
+\[
+-\frac b2\le x\le\frac b2,\qquad
+-\frac a2\le y\le\frac a2,\qquad z=0.
+\]
+由中心反射对称性，所有惯量积为零。直接积分得
+\[
+I_{xx}=\sigma\int_{-b/2}^{b/2}\!\mathrm dx
+\int_{-a/2}^{a/2}y^2\,\mathrm dy=\frac{ma^2}{12},
+\]
+\[
+I_{yy}=\frac{mb^2}{12},\qquad
+I_{zz}=I_{xx}+I_{yy}=\frac{m(a^2+b^2)}{12}.
+\]
+故
+\[
+\boxed{
+\mat I_O=\operatorname{diag}\left(
+\frac{ma^2}{12},\frac{mb^2}{12},\frac{m(a^2+b^2)}{12}
+\right)}.
+\]
+若交换 $x,y$ 两轴，前两个对角元也相应交换，物理内容不变。
+\end{solution}
+\begin{exercise}\label{ex:6.5}计算 6.4 题中长方形薄板对于其对角线的转动惯量。\end{exercise}\begin{solution}
+沿用 6.4 题的坐标约定。板面对角线的方向单位矢量可取为
+\[
+\vect e=\frac{(b,a,0)}{\sqrt{a^2+b^2}}.
+\]
+绕通过中心、方向为 $\vect e$ 的轴的转动惯量为二次型
+\[
+I_d=\vect e^{\mathsf T}\mat I_O\vect e.
+\]
+因 $I_{xy}=0$，代入 6.4 题所得 $I_{xx}=ma^2/12$、$I_{yy}=mb^2/12$，有
+\[
+I_d=\frac{1}{a^2+b^2}\left(
+\frac{ma^2}{12}b^2+\frac{mb^2}{12}a^2
+\right).
+\]
+所以
+\[
+\boxed{I_d=\frac{ma^2b^2}{6(a^2+b^2)}}.
+\]
+当 $a=b$ 时得到 $I_d=ma^2/12$，与正方形板内任一过中心主对角方向的结果相符。
+\end{solution}
 \begin{exercise}\label{ex:6.6}平端枢轴轴承中压力均匀分布，求摩擦力的力矩。
 \begin{figure}[ht]
 \centering
@@ -80,7 +190,30 @@
 \end{tikzpicture}
 \caption{习题 6.6 的轴承示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设轴端面半径为 $R$，总压力为 $F$，且压力在圆面上均匀分布，则单位面积压力
+\[
+p=\frac{F}{\pi R^2}.
+\]
+取半径为 $r$、宽为 $\mathrm dr$ 的圆环，面积元为
+\[
+\mathrm dA=2\pi r\,\mathrm dr.
+\]
+圆环上的摩擦力大小为 $\mathrm df=\mu p\,\mathrm dA$，其对轴线的摩擦力矩大小为
+\[
+\mathrm dM=r\,\mathrm df=2\pi\mu p\,r^2\,\mathrm dr.
+\]
+积分得
+\[
+M=2\pi\mu p\int_0^R r^2\,\mathrm dr
+=\frac{2\pi\mu}{3}\frac{F}{\pi R^2}R^3.
+\]
+故摩擦力矩的大小为
+\[
+\boxed{M=\frac23\mu FR},
+\]
+方向与轴的相对转动方向相反。
+\end{solution}
 \begin{exercise}\label{ex:6.7}两个匀质圆柱分别绕平行自身轴旋转并互相接触，求达到稳定状态后的最终角速度。
 \begin{figure}[ht]
 \centering
@@ -94,10 +227,120 @@
 \end{tikzpicture}
 \caption{习题 6.7 的接触圆柱示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.8}水平力作用于立方体上表面，求使立方体不滑动所需的最小摩擦系数和力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.9}矩形匀质薄板绕一边摆动，求摆动周期。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.10}匀质长方形薄板绕对角线转动，求顶点轴承所受作用力。\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+把两圆柱从同一侧观察，并把题给的初始转向取为角速度正方向。均匀实心圆柱关于自身轴的转动惯量为
+\[
+I_1=\frac12M_1R_1^2,\qquad I_2=\frac12M_2R_2^2.
+\]
+接触后发生滑动摩擦。设摩擦在达到稳定状态前给出的切向冲量大小为 $J$，其力矩都使原正向角速度减小，于是角冲量方程为
+\[
+I_1(\omega_1-\Omega_1)=-R_1J,\qquad
+I_2(\omega_2-\Omega_2)=-R_2J.
+\]
+稳定状态下接触点不再相对滑动。由于两圆柱外接，按上述同一正向约定有
+\[
+R_1\omega_1+R_2\omega_2=0.
+\]
+消去 $J$。由前两式先得
+\[
+M_1R_1(\omega_1-\Omega_1)
+=M_2R_2(\omega_2-\Omega_2),
+\]
+再结合无滑动条件，得到
+\[
+\boxed{
+\omega_1=\frac{M_1R_1\Omega_1-M_2R_2\Omega_2}
+{(M_1+M_2)R_1}},
+\]
+\[
+\boxed{
+\omega_2=\frac{M_2R_2\Omega_2-M_1R_1\Omega_1}
+{(M_1+M_2)R_2}}.
+\]
+两式自动满足 $R_1\omega_1+R_2\omega_2=0$。例如两圆柱完全相同且初始角速度相同，则最终都停转，这是摩擦耗散的对称极限。
+\end{solution}
+\begin{exercise}\label{ex:6.8}水平力作用于立方体上表面，求使立方体不滑动所需的最小摩擦系数和力。\end{exercise}\begin{solution}
+设立方体边长为 $l$、质量为 $m$，水平力 $F$ 作用在上表面并试图把立方体推倒。若要求先倾倒而不先滑动，则临界时地面的合反力通过将成为转轴的下边缘。
+
+对该下边缘取矩。水平力的力臂为 $l$，重力的力臂为 $l/2$，临界倾倒条件为
+\[
+Fl=mg\frac l2,
+\]
+所以
+\[
+\boxed{F_{\rm tip}=\frac{mg}{2}}.
+\]
+在尚未滑动时，水平静摩擦力应平衡外力，即 $f=F$；竖直方向有 $N=mg$。静摩擦条件 $f\le\mu N$ 在临界倾倒时给出
+\[
+\frac{mg}{2}\le\mu mg.
+\]
+因此要使立方体能够不滑动而开始倾倒，至少应有
+\[
+\boxed{\mu_{\min}=\frac12},\qquad
+\boxed{F=\frac{mg}{2}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.9}矩形匀质薄板绕一边摆动，求摆动周期。\end{exercise}\begin{solution}
+按原题记号，薄板边长为 $a$、$b$，以长为 $b$ 的边为固定转轴，该边与竖直方向夹角为 $\theta$。质心到转轴的垂直距离为 $a/2$。只有重力在垂直于转轴方向的分量 $mg\sin\theta$ 对转轴产生回复力矩。
+
+设薄板相对最低平衡位置绕该边转过小角 $\varphi$。关于这条边的转动惯量由平行轴定理为
+\[
+I=\frac{ma^2}{12}+m\left(\frac a2\right)^2
+=\frac{ma^2}{3}.
+\]
+重力势能可写为
+\[
+U=mg\frac a2\sin\theta\,(1-\cos\varphi),
+\]
+故小振幅下运动方程为
+\[
+I\ddot\varphi+mg\frac a2\sin\theta\,\varphi=0.
+\]
+于是
+\[
+\omega^2=\frac{3g\sin\theta}{2a},
+\]
+从而周期为
+\[
+\boxed{T=2\pi\sqrt{\frac{2a}{3g\sin\theta}}}.
+\]
+当 $\theta\to0$ 时重力对竖直转轴没有回复力矩，$T\to\infty$；当 $\theta=\pi/2$ 时退化为水平边悬挂的通常物理摆结果。
+\end{solution}
+\begin{exercise}\label{ex:6.10}匀质长方形薄板绕对角线转动，求顶点轴承所受作用力。\end{exercise}\begin{solution}
+设薄板质量为 $m$，边长为 $a,b$，中心为 $C$，取 $x,y$ 轴分别沿边 $a,b$，$z$ 轴垂直板面。令
+\[
+L=\sqrt{a^2+b^2},\qquad
+\vect e=\frac{(a,b,0)}{L}
+\]
+为对角线 $AB$ 的单位方向。板绕 $AB$ 以恒定角速度 $\omega_0$ 转动，所以
+\[
+\vect\omega=\omega_0\vect e.
+\]
+中心主惯量为
+\[
+I_x=\frac{mb^2}{12},\qquad
+I_y=\frac{ma^2}{12}.
+\]
+对角线一般不是主轴，因此角动量 $\vect H=\mat I\vect\omega$ 不与 $\vect\omega$ 平行。由于 $\vect H$ 随板绕固定轴匀速转动，轴承必须提供力偶矩
+\[
+\vect\tau=\frac{\mathrm d\vect H}{\mathrm dt}
+=\vect\omega\times\vect H
+=\omega_0^2\vect e\times(\mat I\vect e).
+\]
+其大小为
+\[
+\tau=\omega_0^2\frac{ab}{L^2}\lvert I_y-I_x\rvert
+=\frac{m\omega_0^2ab\lvert a^2-b^2\rvert}{12L^2}.
+\]
+质心位于转轴上，纯转动动载荷的合力为零，故 $A,B$ 两轴承的横向动载荷大小相等、方向相反；这对力以间距 $L$ 构成上述力偶，即 $FL=\tau$。因此每个轴承所受动载荷的大小为
+\[
+\boxed{
+F=\frac{m\omega_0^2ab\lvert a^2-b^2\rvert}
+{12(a^2+b^2)^{3/2}}
+}.
+\]
+本书取 $a>b$ 时可去掉绝对值，正好得到附录答案。两力均在板面内并垂直于 $AB$，方向彼此相反。这里按附录口径只计匀速转动造成的动载荷；若另计重力支承反力，应再按瞬时姿态叠加。
+\end{solution}
 \begin{exercise}\label{ex:6.11}均质杆置于水平桌面上，求倒下运动和开始滑动的角度。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.12}匀质圆盘竖直站立且附有质点，求放手瞬间角加速度和不滑动条件。
 \begin{figure}[ht]
