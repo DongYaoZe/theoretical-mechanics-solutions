@@ -24,7 +24,53 @@
 \begin{exercise}\label{ex:5.1}
 求解习题 1.10 的小振动。
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+记两圆柱质量为 $m_1=P_1/g$、$m_2=P_2/g$，并令
+\[
+\rho=R-r,\qquad \sin\alpha=\frac{r}{R-r}.
+\]
+由于两个圆柱始终同时与圆槽及彼此接触，两圆柱中心在半径为 $\rho$ 的圆上运动，而且两中心对槽心所张的夹角恒为 $2\alpha$。取广义坐标 $\varphi$，使两圆柱中心的竖直坐标分别为
+\[
+y_1=-\rho\sin(\varphi+2\alpha),\qquad
+y_2=-\rho\sin\varphi.
+\]
+于是动能、势能为
+\[
+T=\frac12(m_1+m_2)\rho^2\dot\varphi^2,
+\qquad
+V=-g\rho\bigl[m_1\sin(\varphi+2\alpha)+m_2\sin\varphi\bigr].
+\]
+平衡位置 $\varphi_0$ 由 $V'(\varphi_0)=0$ 决定，即
+\[
+m_1\cos(\varphi_0+2\alpha)+m_2\cos\varphi_0=0,
+\]
+从而
+\[
+\tan\varphi_0=
+\frac{m_2+m_1\cos2\alpha}{m_1\sin2\alpha}
+=\frac{P_2+P_1\cos2\alpha}{P_1\sin2\alpha},
+\]
+这正是习题 1.10 的平衡条件。
+
+令 $\eta=\varphi-\varphi_0$，在平衡位置保留二阶项，
+\[
+V=V_0+\frac12 g\rho
+\bigl[m_1\sin(\varphi_0+2\alpha)+m_2\sin\varphi_0\bigr]\eta^2+O(\eta^3).
+\]
+故线性化方程为
+\[
+(m_1+m_2)\rho^2\ddot\eta
++g\rho\bigl[m_1\sin(\varphi_0+2\alpha)+m_2\sin\varphi_0\bigr]\eta=0.
+\]
+因此稳定平衡附近的小振动为简谐振动，角频率
+\[
+\boxed{
+\omega^2=
+\frac{g\,[m_1\sin(2\alpha+\varphi_0)+m_2\sin\varphi_0]}
+{(m_1+m_2)(R-r)}}.
+\]
+括号内为正时平衡稳定；这也给出了一个直接的稳定性检查。
+\end{solution}
 
 \begin{exercise}\label{ex:5.2}
 摆是由长为 $l$ 的刚性轻杆和固定于其末端、质量为 $m$ 的质点组成。距悬挂点为 $a$ 处有两个劲度系数均为 $k$ 的弹簧连接在杆上。求小振动频率。
@@ -46,7 +92,40 @@
 \caption{习题 5.2 的摆与对称弹簧示意图}
 \end{figure}
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+以杆偏离竖直方向的小角 $\theta$ 为广义坐标。质点速度为 $l\dot\theta$，故
+\[
+T=\frac12ml^2\dot\theta^2.
+\]
+平衡时两弹簧均处于自然状态。小角转动后，距悬点 $a$ 处的连接点水平位移为
+\[
+x=a\sin\theta=a\theta+O(\theta^3),
+\]
+两根弹簧各伸长约 $|x|$，所以弹性势能为
+\[
+V_s=2\cdot\frac12kx^2=ka^2\theta^2+O(\theta^4).
+\]
+重力势能相对最低点为
+\[
+V_g=mgl(1-\cos\theta)=\frac12mgl\theta^2+O(\theta^4).
+\]
+因而二次近似下
+\[
+L_2=\frac12ml^2\dot\theta^2-
+\frac12\bigl(mgl+2ka^2\bigr)\theta^2.
+\]
+拉格朗日方程给出
+\[
+ml^2\ddot\theta+(mgl+2ka^2)\theta=0.
+\]
+所以
+\[
+\boxed{\omega=\sqrt{\frac gl+\frac{2ka^2}{ml^2}}},
+\qquad
+T_{\rm period}=\frac{2\pi}{\omega}.
+\]
+当 $k\to0$ 时退化为普通单摆的 $\sqrt{g/l}$，可作为极限检查。
+\end{solution}
 
 \begin{exercise}\label{ex:5.3}
 质量均为 $m$ 的两个质点由三个弹簧相连，求两质点水平方向的小振动。
@@ -67,32 +146,284 @@
 \caption{习题 5.3 的三弹簧双质点示意图}
 \end{figure}
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+设两质点相对平衡位置向右的位移分别为 $x_1,x_2$。两侧弹簧的劲度系数为 $k$，中间弹簧为 $K$。则
+\[
+T=\frac12m(\dot x_1^2+\dot x_2^2),
+\]
+\[
+V=\frac12kx_1^2+\frac12K(x_2-x_1)^2+\frac12kx_2^2.
+\]
+拉格朗日方程为
+\[
+m\ddot x_1+(k+K)x_1-Kx_2=0,
+\qquad
+m\ddot x_2+(k+K)x_2-Kx_1=0.
+\]
+引入对称、反对称坐标
+\[
+q_+=x_1+x_2,\qquad q_-=x_1-x_2.
+\]
+两式相加、相减即得完全解耦的方程
+\[
+\ddot q_++\frac{k}{m}q_+=0,
+\qquad
+\ddot q_-+\frac{k+2K}{m}q_-=0.
+\]
+因此两个简正频率为
+\[
+\boxed{\omega_+=\sqrt{\frac{k}{m}},\qquad
+\omega_-=\sqrt{\frac{k+2K}{m}}}.
+\]
+其中低频模态 $x_1=x_2$，中间弹簧不伸缩；高频模态 $x_1=-x_2$。一般运动可写为
+\[
+q_+=A_+\cos(\omega_+t+\phi_+),\qquad
+q_-=A_-\cos(\omega_-t+\phi_-),
+\]
+再由 $x_1=(q_++q_-)/2$、$x_2=(q_+-q_-)/2$ 还原。
+\end{solution}
 
 \begin{exercise}\label{ex:5.4}
 质量为 $2m$ 的滑块在光滑水平面上，滑块上悬挂长为 $l$、质量为 $m$ 的单摆。求系统的小振动解。
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+取滑块向右位移为 $x$，摆角 $\theta$ 从竖直向下方向量起。摆球的位置为
+\[
+x_b=x+l\sin\theta,\qquad y_b=-l\cos\theta.
+\]
+在 $\theta=0$ 附近保留到二次项，系统的动能和势能为
+\[
+T_2=\frac12(2m)\dot x^2+
+\frac12m\bigl(\dot x^2+2l\dot x\dot\theta+l^2\dot\theta^2\bigr)
+=\frac32m\dot x^2+ml\dot x\dot\theta+\frac12ml^2\dot\theta^2,
+\]
+\[
+V_2=\frac12mgl\theta^2.
+\]
+故线性化拉格朗日方程为
+\[
+3\ddot x+l\ddot\theta=0,
+\qquad
+\ddot x+l\ddot\theta+g\theta=0.
+\]
+第一式积分一次说明水平方向总动量守恒。消去 $\ddot x$ 得
+\[
+\ddot\theta+\frac{3g}{2l}\theta=0,
+\qquad
+\omega=\sqrt{\frac{3g}{2l}}.
+\]
+因此一般小振动解为
+\[
+\boxed{
+\theta=A\cos\omega t+B\sin\omega t,
+\qquad
+x=C_0+C_1t-\frac l3\theta}.
+\]
+这里 $C_1t$ 是整个系统质心的匀速平移零频模态，不能漏掉。
+
+原书附录还给了一个初值特例：
+$x(0)=0,\ \dot x(0)=1,\ \theta(0)=0.1,\ \dot\theta(0)=0$。代入上式得到
+\[
+\boxed{
+\theta=\frac1{10}\cos\!\left(\sqrt{\frac{3g}{2l}}\,t\right),
+\qquad
+x=t+\frac l{30}\left[1-\cos\!\left(\sqrt{\frac{3g}{2l}}\,t\right)\right]}.
+\]
+\end{solution}
 
 \begin{exercise}\label{ex:5.5}
 平面双摆的悬挂点并非固定，而是在质量为 $M$ 的环上；环套在光滑水平钢丝上。写出拉格朗日方程并求小振动解。
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+设环在钢丝上的水平坐标为 $x$；上、下两摆杆相对竖直向下方向的小角分别为 $\theta_1,\theta_2$。两摆球质量为 $m_1,m_2$，杆长为 $l_1,l_2$。在小角近似下，二次动能为
+\begin{align*}
+T_2={}&\frac12(M+m_1+m_2)\dot x^2
+ +(m_1+m_2)l_1\dot x\dot\theta_1+m_2l_2\dot x\dot\theta_2\\
+&+\frac12(m_1+m_2)l_1^2\dot\theta_1^2
+ +m_2l_1l_2\dot\theta_1\dot\theta_2
+ +\frac12m_2l_2^2\dot\theta_2^2,
+\end{align*}
+而二次势能为
+\[
+V_2=\frac12(m_1+m_2)gl_1\theta_1^2+
+\frac12m_2gl_2\theta_2^2.
+\]
+于是线性化拉格朗日方程为
+\begin{align*}
+&(M+m_1+m_2)\ddot x+(m_1+m_2)l_1\ddot\theta_1+m_2l_2\ddot\theta_2=0,\\
+&(m_1+m_2)l_1\ddot x+(m_1+m_2)l_1^2\ddot\theta_1
+ +m_2l_1l_2\ddot\theta_2+(m_1+m_2)gl_1\theta_1=0,\\
+&m_2l_2\ddot x+m_2l_1l_2\ddot\theta_1+m_2l_2^2\ddot\theta_2
+ +m_2gl_2\theta_2=0.
+\end{align*}
+第一式就是水平方向动量守恒。
+
+按题目要求取特例
+\[
+M=2m_1=2m_2,\qquad l_1=l_2=l.
+\]
+写 $m_1=m_2=m$，则 $M=2m$。由第一式消去 $x$ 后，角变量的两个本征模态为
+\[
+(\theta_1,\theta_2)\propto(1,2),
+\quad \omega_1=\sqrt{\frac gl};
+\qquad
+(\theta_1,\theta_2)\propto(1,-1),
+\quad \omega_2=2\sqrt{\frac gl}.
+\]
+又由
+\[
+4\ddot x+2l\ddot\theta_1+l\ddot\theta_2=0
+\]
+两次积分可得
+\[
+x=C_1t+C_2-\frac l4(2\theta_1+\theta_2).
+\]
+因此一般解可写成
+\[
+\boxed{
+\begin{aligned}
+\theta_1={}&A^{(1)}\cos(\omega_1t+\phi_1)
+ +A^{(2)}\cos(\omega_2t+\phi_2),\\
+\theta_2={}&2A^{(1)}\cos(\omega_1t+\phi_1)
+ -A^{(2)}\cos(\omega_2t+\phi_2),\\
+x={}&C_1t+C_2-lA^{(1)}\cos(\omega_1t+\phi_1)
+ -\frac l4A^{(2)}\cos(\omega_2t+\phi_2).
+\end{aligned}}
+\]
+这与原书附录的特例完全一致。
+\end{solution}
 
 \begin{exercise}\label{ex:5.6}
 均质圆环质量为 $M$、半径为 $R$，可绕环上一点而垂直于环面的水平轴自由转动；质量为 $m$ 的质点穿在环上，可自由滑动。写出拉格朗日方程，求小振动解。
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+取过固定点 $O$ 与圆心 $C$ 的直径与竖直向下方向的夹角为 $\varphi$，取 $C$ 到质点的连线与竖直向下方向的夹角为 $\theta$。均质圆环绕过环上一点、垂直环面的轴的转动惯量为
+\[
+I_O=I_C+MR^2=2MR^2.
+\]
+质点的位置可写为两段半径矢量之和。保留小角二次项后
+\[
+T_2=\frac12R^2\bigl[(2M+m)\dot\varphi^2
+ +2m\dot\varphi\dot\theta+m\dot\theta^2\bigr],
+\]
+\[
+V_2=\frac12(M+m)gR\varphi^2+\frac12mgR\theta^2.
+\]
+所以小振动方程是
+\[
+\boxed{
+\begin{aligned}
+(2M+m)R\ddot\varphi+mR\ddot\theta+(M+m)g\varphi&=0,\\
+R\ddot\varphi+R\ddot\theta+g\theta&=0.
+\end{aligned}}
+\]
+令
+\[
+Q_1=(M+m)\varphi+m\theta,
+\qquad Q_2=\varphi-\theta,
+\]
+可将二次型同时对角化，得到
+\[
+\ddot Q_1+\frac{g}{2R}Q_1=0,
+\qquad
+\ddot Q_2+\frac{(M+m)g}{MR}Q_2=0.
+\]
+故简正坐标及简正角频率为
+\[
+\boxed{
+Q_1=(M+m)\varphi+m\theta,
+\quad \omega_1=\sqrt{\frac g{2R}};
+\qquad
+Q_2=\varphi-\theta,
+\quad \omega_2=\sqrt{\frac{(M+m)g}{MR}}}.
+\]
+第一模态 $\varphi=\theta$ 时，整个构形近似一起摆动，频率正好为圆环绕边缘轴作物理摆的 $\sqrt{g/(2R)}$，可作为结果的物理检查。
+\end{solution}
 
 \begin{exercise}\label{ex:5.7}
 均质矩形薄板边长为 $a,b$，质量为 $m$，四角各用一根长度相等的悬线悬挂。求小振动频率。
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+扫描页原题为“四角各用一根相同弹簧悬挂”，并非不可伸长的悬线。以下按原题，设每根弹簧的劲度系数为 $k$，以水平平衡位置为零位形；自然长度只决定静伸长，不进入二次小振动方程。
+
+取质心竖直位移为 $z$，再取薄板绕两条过质心且分别平行于边 $a,b$ 的中线的小转角为 $\alpha,\beta$。四角的竖直位移在线性近似下为
+\[
+z\pm\frac b2\alpha\pm\frac a2\beta,
+\]
+四种正负号恰好各出现一次。因此四根弹簧的二次势能为
+\begin{align*}
+V_2&=\frac12k\sum_{i=1}^4(\Delta l_i)^2\\
+&=\frac12\bigl(4kz^2+kb^2\alpha^2+ka^2\beta^2\bigr).
+\end{align*}
+板的二次动能为
+\[
+T_2=\frac12m\dot z^2+
+\frac12\frac{mb^2}{12}\dot\alpha^2+
+\frac12\frac{ma^2}{12}\dot\beta^2.
+\]
+三个坐标已经解耦，于是
+\[
+m\ddot z+4kz=0,
+\qquad
+\frac{mb^2}{12}\ddot\alpha+kb^2\alpha=0,
+\qquad
+\frac{ma^2}{12}\ddot\beta+ka^2\beta=0.
+\]
+故三组小振动角频率为
+\[
+\boxed{
+\omega_z=2\sqrt{\frac{k}{m}},
+\qquad
+\omega_\alpha=\omega_\beta=2\sqrt{\frac{3k}{m}}}.
+\]
+后两个转动模态简并，而且边长 $a,b$ 消去，这是转动惯量与弹簧回复力矩都含相同边长平方因子的结果。
+
+原书附录 5.7 的质心频率印刷式看起来为 $\sqrt{k/m}/2$，与上述由四根并联弹簧直接得到的 $2\sqrt{k/m}$ 相差因子 $4$；同时附录给出的两个转动频率 $2\sqrt{3k/m}$ 与本推导一致。故质心频率应视为附录排印错误，整合阶段宜专门复核。
+\end{solution}
 
 \begin{exercise}\label{ex:5.8}
 某一力学系统作小振动，试将系统的动能和势能用广义坐标表示，并计算由初始条件决定的时间平均动能。
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+设系统在稳定平衡位置附近有 $n$ 个自由度，取小位移坐标 $q_i$。小振动只需保留二次项，故
+\[
+T_2=\frac12\sum_{i,j}a_{ij}\dot q_i\dot q_j,
+\qquad
+V_2=\frac12\sum_{i,j}b_{ij}q_iq_j,
+\]
+其中质量矩阵 $A=(a_{ij})$ 正定，稳定平衡时刚度矩阵 $B=(b_{ij})$ 也正定。作简正变换 $q=S Q$，可同时把两个二次型化为对角形。适当归一化后可写成
+\[
+\boxed{
+T_2=\frac12\sum_{r=1}^n\dot Q_r^2,
+\qquad
+V_2=\frac12\sum_{r=1}^n\omega_r^2Q_r^2}.
+\]
+若不把模态质量归一为 $1$，只需在第 $r$ 项同时乘上模态质量 $M_r$，以下结论不变。
+
+每个简正坐标满足
+\[
+\ddot Q_r+\omega_r^2Q_r=0,
+\qquad
+Q_r=A_r\cos(\omega_rt+\phi_r).
+\]
+因此
+\[
+T_r=\frac12A_r^2\omega_r^2\sin^2(\omega_rt+\phi_r),
+\qquad
+V_r=\frac12A_r^2\omega_r^2\cos^2(\omega_rt+\phi_r).
+\]
+对任一完整周期取时间平均，$\overline{\sin^2}=\overline{\cos^2}=1/2$，故
+\[
+\overline T_r=\overline V_r=\frac14A_r^2\omega_r^2.
+\]
+各模态相加即得
+\[
+\boxed{
+\overline T=\overline V=
+\frac14\sum_{r=1}^nA_r^2\omega_r^2=\frac E2}.
+\]
+这里 $E=T_2+V_2$ 为小振动近似下的总能量。若各频率不公度，取足够长时间平均也得到同一结论。
+\end{solution}
 
 \begin{exercise}\label{ex:5.9}
 两根轻弹簧下端悬挂一细棒，棒长为 $l$、质量为 $m$，两弹簧自然长度和劲度系数均为 $l_0,k$。求棒在竖直平面内的小振动。
@@ -112,7 +443,39 @@
 \caption{习题 5.9 的双弹簧悬棒示意图}
 \end{figure}
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+以棒的水平平衡位置为基准，取质心竖直位移 $y$（向下为正）和棒绕质心的小转角 $\theta$ 为广义坐标。静伸长已由重力平衡条件吸收，因此二次小振动势能只需考虑相对平衡位置的伸长量。
+
+棒两端的竖直位移分别为
+\[
+y_1=y-\frac l2\theta,
+\qquad
+y_2=y+\frac l2\theta.
+\]
+于是
+\[
+V_2=\frac12k y_1^2+\frac12k y_2^2
+=ky^2+\frac14kl^2\theta^2.
+\]
+均质细棒关于质心的转动惯量 $I=ml^2/12$，故
+\[
+T_2=\frac12m\dot y^2+\frac12\frac{ml^2}{12}\dot\theta^2.
+\]
+两个坐标已解耦。拉格朗日方程为
+\[
+m\ddot y+2ky=0,
+\qquad
+\frac{ml^2}{12}\ddot\theta+\frac{kl^2}{2}\theta=0.
+\]
+因此两组简正角频率为
+\[
+\boxed{
+\omega_1=\sqrt{\frac{2k}{m}},
+\qquad
+\omega_2=\sqrt{\frac{6k}{m}}}.
+\]
+第一模态是棒保持水平的上下平动，第二模态是质心不动的微小转动。自然长度 $l_0$ 只影响静平衡伸长，不影响这两个线性化频率。
+\end{solution}
 
 \begin{exercise}\label{ex:5.10}
 质点 $m$ 由三根弹簧连接在平面内，求平衡位置附近的小振动频率和运动。
@@ -135,4 +498,59 @@
 \caption{习题 5.10 的平面三弹簧质点示意图}
 \end{figure}
 \end{exercise}
-\begin{solution}\end{solution}
+\begin{solution}
+扫描页原图实际包含两个质量均为 $m$ 的质点：一个只能沿 $x$ 轴运动，另一个只能沿 $y$ 轴运动；它们分别由一根弹簧与原点 $O$ 相连，并由第三根弹簧彼此相连。三根弹簧劲度系数均为 $k$。平衡时两轴向弹簧长均为 $l$，斜弹簧长为 $\sqrt2\,l$。令 $x,y$ 分别为两个质点从平衡位置沿正 $x$、正 $y$ 方向的位移。
+
+此时动能为
+\[
+T=\frac12m(\dot x^2+\dot y^2).
+\]
+两轴向弹簧的伸长分别为 $x,y$，斜弹簧的长度为
+\[
+s=\sqrt{(l+x)^2+(l+y)^2}.
+\]
+故精确到所需阶数的拉格朗日函数可写为
+\[
+L=\frac12m(\dot x^2+\dot y^2)
+-\frac12k\left[x^2+y^2+
+\left(\sqrt{(l+x)^2+(l+y)^2}-\sqrt2\,l\right)^2\right].
+\]
+在 $x,y\ll l$ 时
+\[
+s-\sqrt2\,l=\frac{x+y}{\sqrt2}+O(x^2,xy,y^2),
+\]
+所以二次势能为
+\[
+V_2=\frac12k\left[x^2+y^2+\frac12(x+y)^2\right].
+\]
+运动方程因此是
+\[
+m\ddot x+\frac k2(3x+y)=0,
+\qquad
+m\ddot y+\frac k2(x+3y)=0.
+\]
+取简正坐标
+\[
+Q_1=x-y,\qquad Q_2=x+y,
+\]
+便有
+\[
+\ddot Q_1+\frac{k}{m}Q_1=0,
+\qquad
+\ddot Q_2+\frac{2k}{m}Q_2=0.
+\]
+故
+\[
+\boxed{\omega_1=\sqrt{\frac{k}{m}},\qquad
+\omega_2=\sqrt{\frac{2k}{m}}}.
+\]
+一般运动为
+\[
+\boxed{
+\begin{aligned}
+x={}&C_1\cos(\omega_1t+\phi_1)+C_2\cos(\omega_2t+\phi_2),\\
+y={}&-C_1\cos(\omega_1t+\phi_1)+C_2\cos(\omega_2t+\phi_2).
+\end{aligned}}
+\]
+低频模态中两质点反相运动、斜弹簧在线性阶不伸缩；高频模态中两质点同相远离原点，斜弹簧也参与回复。
+\end{solution}
