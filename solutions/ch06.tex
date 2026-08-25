@@ -98,7 +98,47 @@
 \begin{exercise}\label{ex:6.8}水平力作用于立方体上表面，求使立方体不滑动所需的最小摩擦系数和力。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.9}矩形匀质薄板绕一边摆动，求摆动周期。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.10}匀质长方形薄板绕对角线转动，求顶点轴承所受作用力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.11}均质杆置于水平桌面上，求倒下运动和开始滑动的角度。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:6.11}均质杆置于水平桌面上，求倒下运动和开始滑动的角度。\end{exercise}\begin{solution}
+设杆长为 $l$、质量为 $m$，桌边与杆的交点为 $O$。初始时杆有 $2l/3$ 伸出桌外，故质心 $C$ 在桌外一侧，且
+\[
+OC=\frac{2l}{3}-\frac l2=\frac l6.
+\]
+在尚未滑动的阶段，杆以桌边为瞬时定轴。令杆从水平位置向下转过角 $\theta$，则
+\[
+I_O=I_C+mOC^2=\frac{ml^2}{12}+m\left(\frac l6\right)^2=\frac{ml^2}{9}.
+\]
+由机械能守恒，质心下降 $(l/6)\sin\theta$，所以
+\[
+\frac12I_O\dot\theta^2=mg\frac l6\sin\theta,
+\qquad
+\boxed{\dot\theta=\sqrt{\frac{3g}{l}\sin\theta}}.
+\]
+再对 $O$ 取矩，得
+\[
+I_O\ddot\theta=mg\frac l6\cos\theta,
+\qquad
+\ddot\theta=\frac{3g}{2l}\cos\theta.
+\]
+为判断何时开始滑动，把桌边对杆的作用力分解为沿杆的摩擦力 $f$ 与垂直于杆的支持力 $N$。以沿杆向桌外为径向正方向、沿 $\theta$ 增大方向为切向正方向，质心加速度为
+\[
+\vect a_C=-\frac l6\dot\theta^2\vect e_r+\frac l6\ddot\theta\vect e_\theta.
+\]
+沿两方向列牛顿方程并代入上式可得作用力的大小
+\[
+f=\frac32mg\sin\theta,
+\qquad
+N=\frac34mg\cos\theta.
+\]
+故静摩擦能够维持定轴转动的条件为
+\[
+\frac fN=2\tan\theta\le \mu.
+\]
+等号首次成立时杆开始沿桌边滑动，因此
+\[
+\boxed{\theta_0=\arctan\frac\mu2}.
+\]
+这也表明附录中根式对应的是 $\dot\theta$，而不是角加速度。
+\end{solution}
 \begin{exercise}\label{ex:6.12}匀质圆盘竖直站立且附有质点，求放手瞬间角加速度和不滑动条件。
 \begin{figure}[ht]
 \centering
@@ -112,10 +152,156 @@
 \end{tikzpicture}
 \caption{习题 6.12 的圆盘与附着质点示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.13}均质棒下端在粗糙地面上倒下，求瞬时作用力及不滑动的摩擦系数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.14}小球被水平弹射后在粗糙面上运动，求无滑滚动时间和最终能量分配。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.15}怎样敲击静止小球可使它一开始就作无滑滚动？\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设圆盘半径为 $R$，圆盘与附着质点的质量均为 $M$。放手瞬间附着质点位于圆心同高处，即它相对圆心的半径 $R/2$ 水平。若接触点不滑动，地面接触点 $P$ 可作为该瞬间的转动中心。
+
+圆盘对 $P$ 的转动惯量为
+\[
+I_{P,\text{盘}}=\frac12MR^2+MR^2=\frac32MR^2,
+\]
+而质点到 $P$ 的距离平方为 $R^2+(R/2)^2=5R^2/4$，故
+\[
+I_P=\frac32MR^2+\frac54MR^2=\frac{11}{4}MR^2.
+\]
+放手瞬间圆盘本身的重力作用线通过 $P$，对 $P$ 无力矩；只有附着质点的重力产生力矩 $MgR/2$。于是
+\[
+I_P\ddot\varphi=Mg\frac R2,
+\qquad
+\boxed{\ddot\varphi=\frac{2g}{11R}}.
+\]
+
+还需检查这一无滑动假设所需的摩擦。取滚动方向为水平正向，放手瞬间 $\omega=0$。圆心的水平加速度为 $R\ddot\varphi$；系统质心位于圆心向质点一侧 $R/4$，故其加速度分量为
+\[
+a_{Gx}=R\ddot\varphi,
+\qquad
+a_{Gy}=-\frac R4\ddot\varphi.
+\]
+对总质量 $2M$ 列平动方程：
+\[
+f=2MR\ddot\varphi=\frac{4}{11}Mg,
+\]
+以及
+\[
+N-2Mg=2M\left(-\frac R4\ddot\varphi\right)
+=-\frac1{11}Mg,
+\qquad
+N=\frac{21}{11}Mg.
+\]
+因此必须有
+\[
+|f|\le\mu N
+\quad\Longrightarrow\quad
+\boxed{\mu\ge\frac4{21}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.13}均质棒下端在粗糙地面上倒下，求瞬时作用力及不滑动的摩擦系数。\end{exercise}\begin{solution}
+设棒长为 $l$、质量为 $m$，放手时与地面夹角为 $\theta_0$。若下端在放手瞬间不滑动，则可把下端 $O$ 看成瞬时定点。均质棒关于端点的转动惯量为
+\[
+I_O=\frac13ml^2.
+\]
+重力对 $O$ 的力矩为 $mg(l/2)\cos\theta_0$，故刚放手时
+\[
+\alpha=\frac{mg(l/2)\cos\theta_0}{I_O}
+=\frac{3g}{2l}\cos\theta_0.
+\]
+此时角速度尚为零，所以质心只有切向加速度。取水平方向沿棒倒下的一侧为正、竖直向上为正，质心坐标为
+\[
+x_C=\frac l2\cos\theta,
+\qquad
+y_C=\frac l2\sin\theta.
+\]
+在 $t=0$ 处由 $\dot\theta=0$、$\ddot\theta=-\alpha$ 得
+\[
+a_{Cx}=\frac34g\sin\theta_0\cos\theta_0,
+\qquad
+a_{Cy}=-\frac34g\cos^2\theta_0.
+\]
+设地面对棒的水平摩擦力为 $F$、竖直支持力为 $N$，由质心平动方程
+\[
+F=ma_{Cx},
+\qquad N-mg=ma_{Cy},
+\]
+于是
+\[
+\boxed{F=\frac34mg\sin\theta_0\cos\theta_0},
+\qquad
+\boxed{N=mg\left(1-\frac34\cos^2\theta_0\right)}.
+\]
+要使下端不滑动，必须满足 $F\le\mu N$，因此
+\[
+\boxed{\mu\ge
+\frac{3\sin\theta_0\cos\theta_0}{4-3\cos^2\theta_0}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.14}小球被水平弹射后在粗糙面上运动，求无滑滚动时间和最终能量分配。\end{exercise}\begin{solution}
+设均质实心小球的质量、半径分别为 $m,R$，初速度为 $v_0$，初始角速度为零。滑动阶段动摩擦力大小为 $f=\mu mg$，方向与质心速度相反，因此
+\[
+\dot v=-\mu g.
+\]
+小球关于质心的转动惯量为 $I=2mR^2/5$，摩擦力矩使其角速度增大：
+\[
+I\dot\omega=fR
+\quad\Longrightarrow\quad
+\dot\omega=\frac{5\mu g}{2R}.
+\]
+故滑动阶段
+\[
+v=v_0-\mu gt,
+\qquad
+\omega=\frac{5\mu g}{2R}t.
+\]
+当接触点相对地面的速度第一次为零，即 $v=R\omega$ 时进入无滑滚动。于是
+\[
+v_0-\mu gt=\frac52\mu gt,
+\qquad
+\boxed{t=\frac{2v_0}{7\mu g}}.
+\]
+此时
+\[
+v=\frac57v_0,
+\qquad
+\omega=\frac{5v_0}{7R}.
+\]
+以初始动能 $E_0=mv_0^2/2$ 为单位，最终平动动能为
+\[
+\frac{\frac12mv^2}{E_0}=\frac{25}{49},
+\]
+转动动能为
+\[
+\frac{\frac12I\omega^2}{E_0}=\frac{10}{49}.
+\]
+因此摩擦耗散的能量比例为
+\[
+1-\frac{25+10}{49}=\frac27.
+\]
+即
+\[
+\boxed{E_{\rm tr}:E_0=\frac{25}{49},\quad
+E_{\rm rot}:E_0=\frac{10}{49},\quad
+\Delta E:E_0=\frac27}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.15}怎样敲击静止小球可使它一开始就作无滑滚动？\end{exercise}\begin{solution}
+设均质实心小球质量为 $m$、半径为 $R$。用一个水平冲量 $J$ 敲击小球，冲量作用线距球心的竖直距离为 $b$。碰撞时间极短，可忽略重力和地面普通力在这段时间内的冲量；敲击后
+\[
+mv=J,
+\qquad
+I\omega=Jb,
+\]
+其中 $I=2mR^2/5$。
+
+若一开始便无滑滚动，必须满足 $v=R\omega$。消去 $v,\omega,J$ 得
+\[
+\frac1m=\frac{Rb}{I},
+\qquad
+b=\frac{I}{mR}=\frac{2R}{5}.
+\]
+球心距地面的高度为 $R$，所以敲击点应在球心上方 $2R/5$ 处，即距地面
+\[
+\boxed{h=R+\frac{2R}{5}=\frac75R}.
+\]
+此时平动与转动冲量恰好满足滚动约束，接触点在敲击后瞬间相对地面静止。
+\end{solution}
 \begin{exercise}\label{ex:6.16}求麦克斯韦滚摆轮轴下降阶段或上升阶段的加速度。
 \begin{figure}[ht]
 \centering
@@ -130,9 +316,107 @@
 \end{tikzpicture}
 \caption{习题 6.16 的麦克斯韦滚摆示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.17}梯子从光滑地面和墙面滑下，求上端离开墙面的位置。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.18}粗糙半球形碗内小球从碗边滚下，求经过碗底的速度。\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设轮的质量为 $M$、轴的质量为 $m$，总质量为 $M+m$，绳绕在半径为 $r$ 的轴上。下降阶段取向下为正，设两根绳的总张力为 $T$，轮轴质心加速度为 $a$，角加速度为 $\alpha$。平动和绕质心转动方程为
+\[
+(M+m)g-T=(M+m)a,
+\qquad
+Tr=I\alpha.
+\]
+绳与轴之间无滑动，所以
+\[
+a=r\alpha.
+\]
+消去 $T,\alpha$，得到麦克斯韦滚摆的一般加速度公式
+\[
+a=\frac{g}{1+I/[(M+m)r^2]}.
+\]
+按本题轮轴的质量分配，转动惯量为
+\[
+I=\frac12\left[MR^2+(M+m)r^2\right].
+\]
+代入即得
+\[
+\boxed{a=\frac{2g}{3+\dfrac{MR^2}{(M+m)r^2}}}.
+\]
+下降时该加速度向下；上升时速度向上而加速度仍向下，因此大小相同、起减速作用。
+
+若轴伸出轮面的部分很短，其质量可以忽略，轮轴的主要转动惯量可写成 $I=MR^2/2$，总质量亦可取为 $M$。于是
+\[
+\boxed{a=\frac{2g}{2+R^2/r^2}}.
+\]
+两个结果都满足 $r$ 越小则转动惯量效应越强、平动加速度越小这一极限检查。
+\end{solution}
+\begin{exercise}\label{ex:6.17}梯子从光滑地面和墙面滑下，求上端离开墙面的位置。\end{exercise}\begin{solution}
+设均质梯长为 $l$、质量为 $m$，与地面的夹角为 $\theta$，初始角为 $\theta_0$。在上下两端都保持接触时
+\[
+x_C=\frac l2\cos\theta,
+\qquad
+y_C=\frac l2\sin\theta.
+\]
+质心平动与绕质心转动的动能相加为
+\[
+T=\frac12m\frac{l^2}{4}\dot\theta^2
+ +\frac12\frac{ml^2}{12}\dot\theta^2
+ =\frac{ml^2}{6}\dot\theta^2.
+\]
+由机械能守恒
+\[
+\frac{ml^2}{6}\dot\theta^2+mg\frac l2\sin\theta
+=mg\frac l2\sin\theta_0,
+\]
+即
+\[
+\dot\theta^2=\frac{3g}{l}(\sin\theta_0-\sin\theta).
+\]
+拉格朗日方程给出
+\[
+\ddot\theta=-\frac{3g}{2l}\cos\theta.
+\]
+墙面对上端的支持力 $N_w$ 是系统唯一的水平外力，因此
+\[
+N_w=m\ddot x_C
+=m\left[-\frac l2\cos\theta\,\dot\theta^2
+       -\frac l2\sin\theta\,\ddot\theta\right].
+\]
+上端刚离开墙面时 $N_w=0$，故
+\[
+\dot\theta^2=\frac{3g}{2l}\sin\theta.
+\]
+与能量式联立：
+\[
+\frac{3g}{l}(\sin\theta_0-\sin\theta)
+=\frac{3g}{2l}\sin\theta,
+\]
+从而
+\[
+\boxed{\sin\theta=\frac23\sin\theta_0},
+\qquad
+\boxed{\theta=\arcsin\left(\frac23\sin\theta_0\right)}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.18}粗糙半球形碗内小球从碗边滚下，求经过碗底的速度。\end{exercise}\begin{solution}
+设碗的半径为 $R$，均质实心小球的半径、质量分别为 $r,m$。小球从碗边由静止开始无滑动滚下时，球心沿半径 $R-r$ 的圆弧运动；从碗边到碗底，球心下降的高度为
+\[
+h=R-r.
+\]
+静摩擦在无滑动滚动中不做功，所以机械能守恒。实心球
+\[
+I_C=\frac25mr^2,
+\qquad v=r\omega.
+\]
+故到达碗底时
+\[
+mg(R-r)=\frac12mv^2+\frac12I_C\omega^2
+=\frac12mv^2+\frac15mv^2
+=\frac7{10}mv^2.
+\]
+因此
+\[
+\boxed{v=\sqrt{\frac{10g(R-r)}7}}.
+\]
+当 $r\to R$ 时球心几乎没有下降，所得速度趋于零；当 $r\ll R$ 时退化为常见的实心球滚下高度 $R$ 的结果。
+\end{solution}
 \begin{exercise}\label{ex:6.19}粗糙半圆柱上小球从最高点滚下，求脱离圆柱的位置。
 \begin{figure}[ht]
 \centering
@@ -148,7 +432,99 @@
 \end{tikzpicture}
 \caption{习题 6.19 的半圆柱滚动小球示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设小球质量为 $m$、半径为 $r$，半圆柱半径为 $R$，并记球心轨道半径
+\[
+\rho=R+r.
+\]
+令 $\theta$ 为球心与圆柱轴连线相对竖直向上的夹角，从最高点起向下滚动时 $\theta$ 增大。小球为均质实心球，
+\[
+I_C=\frac25mr^2.
+\]
+
+\textbf{第一阶段：无滑滚动。}
+滚动约束为 $v=r\omega$。从最高点由静止出发，静摩擦不做功，故
+\[
+mg\rho(1-\cos\theta)
+=\frac12mv^2+\frac12I_C\omega^2
+=\frac7{10}mv^2,
+\]
+所以
+\[
+v^2=\frac{10}{7}g\rho(1-\cos\theta).
+\]
+沿径向列方程，圆柱支持力为
+\[
+N=mg\cos\theta-\frac{mv^2}{\rho}
+=\frac{mg}{7}(17\cos\theta-10).
+\]
+沿切向设静摩擦力 $f$ 指向上坡方向。由
+\[
+mg\sin\theta-f=m\dot v,
+\qquad
+fr=I_C\dot\omega,
+\qquad
+\dot v=r\dot\omega,
+\]
+得到
+\[
+\dot v=\frac57g\sin\theta,
+\qquad
+f=\frac27mg\sin\theta.
+\]
+因此随着 $\theta$ 增大，维持无滑滚动所需的 $f/N$ 不断增大。设在 $\theta=\theta_1$ 处达到极限静摩擦，则
+\[
+\frac27mg\sin\theta_1
+=\mu\frac{mg}{7}(17\cos\theta_1-10),
+\]
+即
+\[
+\boxed{2\sin\theta_1+\mu(10-17\cos\theta_1)=0}.
+\]
+此后接触点开始滑动，而球仍继续转动。
+
+\textbf{第二阶段：既滑又滚。}
+滑动后摩擦力大小为 $\mu N$，方向仍沿切线向上。令
+\[
+u(\theta)=v^2.
+\]
+径向方程仍给出
+\[
+N=mg\cos\theta-\frac{m u}{\rho}.
+\]
+切向方程为
+\[
+m\frac{dv}{dt}=mg\sin\theta-\mu N.
+\]
+又因 $v=\rho\dot\theta$，有
+\[
+\frac{dv}{dt}=\frac1{2\rho}\frac{du}{d\theta}.
+\]
+于是 $u$ 满足一阶线性方程
+\[
+\frac{du}{d\theta}-2\mu u
+=2g\rho(\sin\theta-\mu\cos\theta).
+\]
+在 $\theta_1$ 处速度由第一阶段连续，故
+\[
+u_1=\frac{10}{7}g\rho(1-\cos\theta_1).
+\]
+用积分因子 $e^{-2\mu\theta}$ 积分，并在脱离点 $\theta_2$ 使用 $N=0$，即
+\[
+u(\theta_2)=g\rho\cos\theta_2,
+\]
+再利用上面的 $\theta_1$ 条件化简，得到
+\[
+\boxed{
+\cos\theta_2+2\mu\sin\theta_2
+=\left[
+\cos\theta_1+
+\frac{2(17\mu^2-1)}{21\mu}\sin\theta_1
+\right]
+ e^{2\mu(\theta_2-\theta_1)} }.
+\]
+因此小球先在 $0\le\theta\le\theta_1$ 内无滑滚动，随后在 $\theta_1<\theta<\theta_2$ 内既滑又滚，并在满足上式的 $\theta_2$ 处与圆柱脱离。两阶段方程与原书附录答案一致，且 $R,r$ 只通过 $\rho$ 出现在中间量中，最终角度关系不含尺度。
+\end{solution}
 \begin{exercise}\label{ex:6.20}按拉格朗日方式求解教材 §6.3 中例 2、例 3，并求例 3 的小振动解。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.21}轮船飞轮绕水平轴转动，轮船沿曲率半径为 $R$ 的航线运动，求两轴承上的动反作用力。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.22}证明对称刚体无外力矩定点运动中角动量和角速度的进动关系。\end{exercise}\begin{solution}\end{solution}
