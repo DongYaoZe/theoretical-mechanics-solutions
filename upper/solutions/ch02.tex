@@ -1,0 +1,1995 @@
+\chapter{质点动力学的基本定律}
+
+\begin{exercise}[3.1]\label{ex:u:3.1}
+试证明所谓拉密定理：三力平衡时，若三力 $F_1,F_2,F_3$ 两两之间的夹角分别为 $\theta_1,\theta_2,\theta_3$，则
+\[
+\frac{F_1}{\sin\theta_1}=\frac{F_2}{\sin\theta_2}=\frac{F_3}{\sin\theta_3}.
+\]
+\end{exercise}
+\begin{solution}
+三力平衡意味着
+\[
+\boldsymbol F_1+\boldsymbol F_2+\boldsymbol F_3=0.
+\]
+把三力依次首尾相接，便组成一个闭合三角形。这个力三角形的三边长分别为 $F_1,F_2,F_3$。由于力三角形中与 $F_1$ 对应的内角为 $\pi-\theta_1$，其余两边同理，正弦定理给出
+\[
+\frac{F_1}{\sin(\pi-\theta_1)}
+=\frac{F_2}{\sin(\pi-\theta_2)}
+=\frac{F_3}{\sin(\pi-\theta_3)}.
+\]
+利用 $\sin(\pi-\theta)=\sin\theta$，即得
+\[
+\boxed{
+\frac{F_1}{\sin\theta_1}=\frac{F_2}{\sin\theta_2}=\frac{F_3}{\sin\theta_3}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[3.2]\label{ex:u:3.2}
+在两堵平行的墙之间拉有绳索 $AB$，在绳的 $C$ 点悬挂重为 $P$ 的电灯。已知 $AC=l_1,\ BC=l_2$，$C$ 点距左墙 $d_1$，距右墙 $d_2$。求 $AC$ 与 $BC$ 两段绳中张力各为多少？如将灯改挂于动滑轮 $D$ 下，情况有什么不同？
+\begin{center}
+  \includegraphics[width=.62\linewidth]{upper/figures/original_fig_3_2.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+先讨论灯直接挂在 $C$ 点的情况。设两段绳的张力分别为 $T_1,T_2$，并记
+\[
+h_1=\sqrt{l_1^2-d_1^2},\qquad h_2=\sqrt{l_2^2-d_2^2}.
+\]
+在 $C$ 点分别列水平、竖直方向的平衡方程：
+\[
+T_1\frac{d_1}{l_1}=T_2\frac{d_2}{l_2},
+\qquad
+T_1\frac{h_1}{l_1}+T_2\frac{h_2}{l_2}=P.
+\]
+消去其中一个张力，得到
+\[
+\boxed{
+T_1=\frac{P l_1d_2}
+{d_1\sqrt{l_2^2-d_2^2}+d_2\sqrt{l_1^2-d_1^2}}
+},
+\]
+\[
+\boxed{
+T_2=\frac{P l_2d_1}
+{d_1\sqrt{l_2^2-d_2^2}+d_2\sqrt{l_1^2-d_1^2}}
+}.
+\]
+
+若灯挂在光滑动滑轮 $D$ 下，同一根绳上的张力处处相等，记为 $T$。动滑轮会自行移动到两边绳段与竖直方向夹角相同的位置。设总绳长 $L=l_1+l_2$，两墙间水平距离为 $d_1+d_2$，则每段绳的竖直方向余弦相同，并有
+\[
+\cos\gamma=rac{\sqrt{L^2-(d_1+d_2)^2}}{L}.
+\]
+动滑轮的竖直平衡条件为 $2T\cos\gamma=P$，所以
+\[
+\boxed{
+T_1=T_2=T=
+\frac{P(l_1+l_2)}
+{2\sqrt{(l_1+l_2)^2-(d_1+d_2)^2}}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[3.3]\label{ex:u:3.3}
+用两根钢丝绳 $AB$ 与 $BC$ 将天线竿 $DB$ 支持起来。已知 $AD=5\,\mathrm m$，$DC=9\,\mathrm m$，$DB=12\,\mathrm m$。希望天线竿不发生弯曲，问两绳中张力的比值应当等于什么？
+\begin{center}
+  \includegraphics[width=.38\linewidth]{upper/figures/original_fig_3_3.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+天线竿不弯曲，要求钢丝绳在 $B$ 点产生的合力沿竿 $DB$ 的方向，因此两个张力的水平分量必须相互抵消。
+
+由勾股定理
+\[
+AB=\sqrt{5^2+12^2}=13,\qquad
+BC=\sqrt{9^2+12^2}=15.
+\]
+于是
+\[
+T_{AB}\frac{5}{13}=T_{BC}\frac{9}{15}.
+\]
+从而
+\[
+\boxed{T_{AB}:T_{BC}=39:25}.
+\]
+\end{solution}
+
+\begin{exercise}[3.4]\label{ex:u:3.4}
+两个斜面与水平面各成 $\alpha$ 角与 $\beta$ 角，在两斜面之间放置重为 $P$ 的匀质球。问球对两斜面的压力各为多大？
+\begin{center}
+  \includegraphics[width=.36\linewidth]{upper/figures/original_fig_3_4.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+接触面光滑时，两个支持力都沿各自斜面的法线。设右侧与水平面成 $\alpha$ 的斜面对球的支持力为 $N_\alpha$，左侧与水平面成 $\beta$ 的斜面对球的支持力为 $N_\beta$。三个力 $N_\alpha,N_\beta,P$ 平衡。
+
+由拉密定理，或直接分解水平和竖直分量，可得
+\[
+\frac{N_\alpha}{\sin\beta}
+=\frac{N_\beta}{\sin\alpha}
+=\frac{P}{\sin(\alpha+\beta)}.
+\]
+因此球对两个斜面的压力大小分别为
+\[
+\boxed{
+N_\alpha=\frac{P\sin\beta}{\sin(\alpha+\beta)},\qquad
+N_\beta=\frac{P\sin\alpha}{\sin(\alpha+\beta)}
+}.
+\]
+它们一般并不等于重力在垂直于相应斜面方向上的简单投影，因为球同时受到另一个斜面的支持力。
+\end{solution}
+
+\begin{exercise}[3.5]\label{ex:u:3.5}
+在一光滑水平面上，直立一半径为 $R$ 的中空直圆筒。在筒内放入两个相同的匀质球，球的半径为 $r$（$\frac12R<r<R$），重量为 $P$。求两球对圆筒的压力。
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_3_5.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+两个球分别与圆筒的左右内壁接触，并彼此相切。两球球心的水平距离为
+\[
+2(R-r),
+\]
+而球心距为 $2r$，故球心连线的竖直分量为
+\[
+2\sqrt{r^2-(R-r)^2}=2\sqrt{R(2r-R)}.
+\]
+设两球间的正压力为 $N$，球心连线与水平面夹角为 $\varphi$，则
+\[
+\cos\varphi=\frac{R-r}{r},\qquad
+\sin\varphi=\frac{\sqrt{R(2r-R)}}{r}.
+\]
+对上面的球列竖直平衡方程
+\[
+N\sin\varphi=P,
+\]
+所以
+\[
+N=\frac{Pr}{\sqrt{R(2r-R)}}.
+\]
+圆筒侧壁所受压力就是 $N$ 的水平分量，因此左右两侧压力相等，均为
+\[
+\boxed{
+P_{\rm wall}=N\cos\varphi
+=\frac{P(R-r)}{\sqrt{R(2r-R)}}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[3.6]\label{ex:u:3.6}
+顶角为 $2\alpha$ 的尖劈 $B$ 劈入 $AC$ 之间。劈上受到力 $P$ 作用，问应以多大的力 $F$ 才可以抵住 $C$ 不动？设各个接触面都是光滑的。
+\begin{center}
+  \includegraphics[width=.36\linewidth]{upper/figures/original_fig_3_6.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+各接触面光滑，因此接触力均沿公法线。把尖劈 $B$ 单独取出，作用在它上的两个接触力与竖直向下的 $P$ 构成三力平衡。再把右侧物体 $C$ 单独取出，其水平方向所需的外力 $F$ 等于尖劈对它的水平作用分量。
+
+按图中几何关系作力三角形，两个接触力之间的夹角由劈角 $2\alpha$ 决定。由拉密定理并取右侧接触力的水平分量，得到
+\[
+F=\frac{P}{2}\cot\frac{\alpha}{2}.
+\]
+故
+\[
+\boxed{F=\frac{P}{2}\cot\frac{\alpha}{2}}.
+\]
+\end{solution}
+
+\begin{exercise}[3.7]\label{ex:u:3.7}
+图示意地表明用吊车运物过河的情形。$A,B$ 两塔分居于河的两岸，相距 $l$。两塔之间张有钢丝绳，其长为 $L$。吊车连同载荷共重 $P$，吊在动滑轮下，动滑轮可在钢丝绳上滑动。另用钢丝绳系在动滑轮上，绕过 $A$ 塔顶端的滑车而缠在绞车 $D$ 上。转动绞车 $D$ 能将吊车拉向 $A$ 塔。某一时刻吊车与 $A$ 塔相距 $d$，求此时各个钢丝绳中张力。
+\begin{center}
+  \includegraphics[width=.66\linewidth]{upper/figures/original_fig_3_7.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设动滑轮所在点为 $C$。记 $CA$ 与竖直方向的夹角为 $\alpha$，$CB$ 与竖直方向的夹角为 $\beta$。原来跨河的同一根钢丝绳在 $CA,CB$ 两段中的张力相等，记为 $T$；绞车钢丝绳 $CD$ 的张力记为 $T_D$。
+
+在 $C$ 点列水平、竖直方向的平衡方程：
+\[
+T\sin\beta-T\sin\alpha-T_D\sin\alpha=0,
+\]
+\[
+T\cos\alpha+T\cos\beta+T_D\cos\alpha=P.
+\]
+消元后可写成
+\[
+\boxed{
+T_{CA}=T_{CB}=\frac{P\sin\alpha}{\sin(\alpha+\beta)}
+},
+\]
+\[
+\boxed{
+T_{CD}=\frac{P(\sin\beta-\sin\alpha)}{\sin(\alpha+\beta)}
+}.
+\]
+
+下面由几何关系确定 $\alpha,\beta$。在三角形 $ACB$ 中，$AB=l$，$AC+CB=L$，而 $C$ 到 $A$ 的水平距离为 $d$。消去 $AC,CB$ 后可得原书给出的形式
+\[
+\boxed{
+\alpha=\arcsin\frac{2Ld}{L^2-l^2+2ld},\qquad
+\beta=\arcsin\frac{2L(l-d)}{L^2+l^2-2ld}
+}.
+\]
+把这两个角代回上式即为所求各钢丝绳张力。
+\end{solution}
+
+\begin{exercise}[3.8]\label{ex:u:3.8}
+参看 1.9 题的图。内燃机汽缸中气体压强为 $p$，大气压强为 $p_0$。活塞为圆形，半径为 $R$。问由于气体推动活塞，连杆将以多大的力转动曲柄？
+\end{exercise}
+\begin{solution}
+设曲柄半径为 $r$，连杆长为 $l$，曲柄转角为 $\varphi$。活塞受到的净推力为
+\[
+F_p=\pi R^2(p-p_0).
+\]
+活塞位移可写成
+\[
+x=r\cos\varphi+\sqrt{l^2-r^2\sin^2\varphi}.
+\]
+曲柄转过 $\mathrm d\varphi$ 时，若以切向力 $F_t$ 表示连杆对曲柄的等效转动力，则虚功关系为
+\[
+F_t\,r\,\mathrm d\varphi=-F_p\,\mathrm dx.
+\]
+计算
+\[
+-\frac1r\frac{\mathrm dx}{\mathrm d\varphi}
+=\left(1+\frac{r\cos\varphi}{\sqrt{l^2-r^2\sin^2\varphi}}\right)\sin\varphi.
+\]
+所以
+\[
+\boxed{
+F_t=\pi R^2(p-p_0)
+\left(1+\frac{r\cos\varphi}{\sqrt{l^2-r^2\sin^2\varphi}}\right)
+\sin\varphi
+}.
+\]
+\end{solution}
+
+\begin{exercise}[3.9]\label{ex:u:3.9}
+一组滑车由定滑轮 $A$ 与动滑轮 $B,C,D$ 组成。为支持重为 $P$ 的物体，应以多大的力 $F$ 施于绳端？每个动滑轮的重量为 $P'$，摩擦力均可不计。试对 $n$ 个动滑轮的情况作出推论。
+\begin{center}
+  \includegraphics[width=.30\linewidth]{upper/figures/original_fig_3_9.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设最下方第一个动滑轮所需的上一级绳张力为 $T_1$，依次向上为 $T_2,\ldots,T_n$，自由端张力为 $F=T_n$。最下方动滑轮承受载荷 $P$ 和自身重量 $P'$，故
+\[
+2T_1=P+P'.
+\]
+上一只动滑轮除自身重量 $P'$ 外，还承受下一级绳端的拉力 $T_1$，因而
+\[
+2T_2=T_1+P'.
+\]
+依次类推，
+\[
+2T_j=T_{j-1}+P',\qquad j=2,\ldots,n.
+\]
+反复代入得
+\[
+T_n=\frac{P}{2^n}+P'\left(1-\frac1{2^n}\right).
+\]
+所以
+\[
+\boxed{
+F=\frac{P}{2^n}+P'\left(1-\frac1{2^n}\right)
+}.
+\]
+当 $P'=0$ 时退化为熟知的 $F=P/2^n$。
+\end{solution}
+
+\begin{exercise}[4.1]\label{ex:u:4.1}
+站立在电梯中的人提着 $10\,\mathrm{kg}$ 物体。试就下列各情况计算物体对人手的作用力：(i) 电梯静止；(ii) 电梯匀速上升；(iii) 电梯以匀加速度 $4.9\,\mathrm{m/s^2}$ 上升；(iv) 电梯以匀减速 $4.9\,\mathrm{m/s^2}$ 上升；(v) 电梯以匀减速 $4.9\,\mathrm{m/s^2}$ 下降。
+\end{exercise}
+\begin{solution}
+取竖直向上为正，手对物体的作用力为 $N$。牛顿第二定律给出
+\[
+N-mg=ma,
+\qquad N=m(g+a).
+\]
+其中 $m=10\,\mathrm{kg}$。因此
+\[
+\begin{array}{c|c|c}
+\text{情形}&a&N\\ \hline
+\text{(i)}&0&mg\\
+\text{(ii)}&0&mg\\
+\text{(iii)}&+4.9&m(g+4.9)\\
+\text{(iv)}&-4.9&m(g-4.9)\\
+\text{(v)}&+4.9&m(g+4.9)
+\end{array}
+\]
+取 $g\simeq9.8\,\mathrm{m/s^2}$，数值分别约为 $98,98,147,49,147\,\mathrm N$；按原书取整为
+\[
+\boxed{100\,\mathrm N,\ 100\,\mathrm N,\ 150\,\mathrm N,\ 50\,\mathrm N,\ 150\,\mathrm N}.
+\]
+物体对手的作用力与上述 $N$ 大小相等、方向相反。
+\end{solution}
+
+\begin{exercise}[4.2]\label{ex:u:4.2}
+卡车连同所载人员、货物共为 $4$ 吨。车身在钢板弹簧上振动，其上下位移可表示为 $0.8\sin4\pi t\,(\mathrm{cm})$。求卡车对路面的压力。
+\end{exercise}
+\begin{solution}
+取竖直向上为正。车身位移
+\[
+y=0.008\sin4\pi t\quad(\mathrm m),
+\]
+所以加速度
+\[
+\ddot y=-0.008(4\pi)^2\sin4\pi t.
+\]
+设路面对卡车的支持力为 $N$，总质量 $M=4.0\times10^3\,\mathrm{kg}$，则
+\[
+N-Mg=M\ddot y.
+\]
+于是
+\[
+N=M\left[g-0.008(4\pi)^2\sin4\pi t\right].
+\]
+以 $g\simeq10\,\mathrm{m/s^2}$ 取原书的近似数值，
+\[
+\boxed{
+N\simeq\left(4-0.52\sin4\pi t\right)\times10^4\,\mathrm N
+}.
+\]
+卡车对路面的压力与 $N$ 等大反向。
+\end{solution}
+
+\begin{exercise}[4.3]\label{ex:u:4.3}
+匀质杆 $AB$ 放在光滑桌面上，两端分别受到力 $F_1$ 与 $F_2$ 作用。求 $C$ 处截面两方的相互作用力，已知 $AC=\frac1n AB$。
+\end{exercise}
+\begin{solution}
+设杆总质量为 $m$，取 $F_1$ 方向为正。整根杆的加速度为
+\[
+a=\frac{F_1-F_2}{m}.
+\]
+$AC$ 段质量为 $m/n$。设截面 $C$ 对 $AC$ 段的作用力为 $Q$，方向按正方向计，则
+\[
+F_1-Q=\frac{m}{n}a.
+\]
+故
+\[
+Q=F_1-\frac{F_1-F_2}{n}
+=F_1+\frac{F_2-F_1}{n}.
+\]
+所以截面两侧相互作用力的大小为
+\[
+\boxed{Q=F_1+\frac{F_2-F_1}{n}}.
+\]
+两侧受力方向相反，符合牛顿第三定律。
+\end{solution}
+
+\begin{exercise}[4.4]\label{ex:u:4.4}
+光滑桌面上有一质量为 $m_2$ 的物体。绳的一端系在该物体上，另一端绕过很轻的定滑轮后悬以质量为 $m_1$ 的物体。求桌上那一物体上下两半部的相互作用力。
+\begin{center}
+  \includegraphics[width=.38\linewidth]{upper/figures/original_fig_4_4.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+整个系统的加速度大小为
+\[
+a=\frac{m_1g}{m_1+m_2}.
+\]
+把桌上物体沿水平中面分成质量各为 $m_2/2$ 的上下两半。上半部在竖直方向没有加速度，所以界面作用力的竖直分量为
+\[
+Q_y=\frac{m_2g}{2}.
+\]
+上半部又必须以加速度 $a$ 作水平运动，因此界面作用力的水平分量为
+\[
+Q_x=\frac{m_2}{2}a
+=\frac{m_1m_2g}{2(m_1+m_2)}.
+\]
+所以
+\[
+\boxed{
+Q_y=\frac{m_2g}{2},\qquad
+Q_x=\frac{m_1m_2g}{2(m_1+m_2)}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[4.5]\label{ex:u:4.5}
+一条均匀的细棒，质量为 $m$，长度为 $L$，绕其一端以匀角速度 $\omega$ 旋转，问距离转轴为 $r$ 处棒中张力是多少？略去重力。
+\end{exercise}
+\begin{solution}
+细棒线密度为 $\lambda=m/L$。距转轴 $r$ 处截面的张力要为外侧 $r\le x\le L$ 的各质量元提供向心力，因此
+\[
+T(r)=\int_r^L\omega^2x\,\mathrm dm
+=\int_r^L\omega^2x\lambda\,\mathrm dx.
+\]
+于是
+\[
+\boxed{
+T(r)=\frac{m\omega^2}{2L}(L^2-r^2)
+}.
+\]
+在自由端 $r=L$ 时张力为零，在固定端达到最大值 $m\omega^2L/2$。
+\end{solution}
+
+\begin{exercise}[4.6]\label{ex:u:4.6}
+一斜坡与水平面成 $\theta$ 角。在坡脚朝坡顶方向射击。问以什么样的仰角射击才使坡上的射程最远？
+\end{exercise}
+\begin{solution}
+设发射速度为 $v_0$，发射方向与水平面的夹角为 $\alpha$。抛体轨迹为
+\[
+y=x\tan\alpha-\frac{gx^2}{2v_0^2\cos^2\alpha}.
+\]
+斜坡方程为 $y=x\tan\theta$。除原点外的交点满足
+\[
+x=\frac{2v_0^2\cos^2\alpha}{g}(\tan\alpha-\tan\theta).
+\]
+沿斜坡的射程 $s=x/\cos\theta$，整理得
+\[
+s=\frac{v_0^2}{g\cos^2\theta}
+\left[\sin(2\alpha-\theta)-\sin\theta\right].
+\]
+因此当
+\[
+2\alpha-\theta=\frac\pi2
+\]
+时射程最大，即
+\[
+\boxed{\alpha=\frac\pi4+\frac\theta2}.
+\]
+也就是说，最优射击方向恰好平分斜坡方向与竖直方向之间的夹角。
+\end{solution}
+
+\begin{exercise}[4.7]\label{ex:u:4.7}
+冰块从滑冻的斜屋顶无初速地滑下。求冰块的着地点。屋檐离地高度为 $h$，从屋脊到屋檐沿屋面的长度为 $s$，屋面与水平面的夹角为 $\theta$。
+\begin{center}
+  \includegraphics[width=.38\linewidth]{upper/figures/original_fig_4_7.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+冰块沿光滑屋面下滑，沿斜面的加速度为 $g\sin\theta$。由
+\[
+v^2=2(g\sin\theta)s
+\]
+知离开屋檐时
+\[
+v=\sqrt{2gs\sin\theta}.
+\]
+离开屋檐后作斜向下抛运动。若 $t$ 为落地时间，竖直方向满足
+\[
+h=v\sin\theta\,t+\frac12gt^2.
+\]
+取正根
+\[
+t=\frac{-v\sin\theta+
+\sqrt{v^2\sin^2\theta+2gh}}{g}.
+\]
+着地点到屋檐铅直投影的水平距离为 $x=v\cos\theta\,t$。代入 $v^2=2gs\sin\theta$，整理得
+\[
+\boxed{
+x=2\left(
+\sqrt{hs\sin\theta+s^2\sin^4\theta}
+-s\sin^2\theta
+\right)\cos\theta
+}.
+\]
+\end{solution}
+
+\begin{exercise}[4.8]\label{ex:u:4.8}
+从要塞的炮塔先后以仰角 $\theta_1$ 与 $\theta_2$ 射出两发炮弹，击中地面上同一地点。已知炮弹初速同为 $v_0$，求炮塔离地面的高度。空气阻力略去不计。
+\end{exercise}
+\begin{solution}
+设炮塔高度为 $H$，命中点的水平距离为 $x$。以发射点为原点，地面为 $y=-H$。对任一发射角 $\theta$，轨迹方程给出
+\[
+-H=x\tan\theta-\frac{gx^2}{2v_0^2\cos^2\theta}.
+\]
+分别代入 $\theta_1,\theta_2$ 并相减，得
+\[
+x=\frac{2v_0^2}{g(\tan\theta_1+\tan\theta_2)}.
+\]
+再代回任一轨迹方程，得到
+\[
+H=\frac{2v_0^2}{g}
+\frac{1-\tan\theta_1\tan\theta_2}
+{(\tan\theta_1+\tan\theta_2)^2}.
+\]
+利用
+\[
+\cot(\theta_1+\theta_2)
+=\frac{1-\tan\theta_1\tan\theta_2}
+{\tan\theta_1+\tan\theta_2},
+\]
+可写成
+\[
+\boxed{
+H=\frac{2v_0^2\cot(\theta_1+\theta_2)}
+{g(\tan\theta_1+\tan\theta_2)}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[4.9]\label{ex:u:4.9}
+定滑轮 $A$ 一方挂有 $m_1=5\,\mathrm{kg}$ 的物体，另一方挂有轻滑轮 $B$，滑轮 $B$ 两方分别挂着 $m_2=3\,\mathrm{kg}$ 与 $m_3=2\,\mathrm{kg}$ 的物体。问物体 $m_1$ 和滑轮 $B$ 是否有加速度？
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_4_9.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+虽然 $m_1=m_2+m_3$，但 $m_2,m_3$ 的相对运动会改变动滑轮所需的支持力，系统并不能静止。
+
+取三个物体的竖直向下加速度为 $a_1,a_2,a_3$，动滑轮 $B$ 向下加速度为 $a_B$。上方绳长不变给出
+\[
+a_B=-a_1,
+\]
+下方绕过 $B$ 的绳长不变给出
+\[
+a_2+a_3=2a_B=-2a_1.
+\]
+设上、下两根绳的张力分别为 $T_1,T_2$。轻滑轮 $B$ 满足
+\[
+T_1=2T_2.
+\]
+三个物体的运动方程为
+\[
+m_1g-T_1=m_1a_1,
+\]
+\[
+m_2g-T_2=m_2a_2,
+\qquad
+m_3g-T_2=m_3a_3.
+\]
+联立并代入 $m_1=5,m_2=3,m_3=2$，得到
+\[
+\boxed{a_1=\frac{g}{49}\ \text{向下}},
+\]
+\[
+\boxed{a_2=\frac{9g}{49}\ \text{向下},\qquad
+a_3=\frac{11g}{49}\ \text{向上}}.
+\]
+因此
+\[
+\boxed{a_B=\frac{g}{49}\ \text{向上}}.
+\]
+\end{solution}
+
+\begin{exercise}[4.10]\label{ex:u:4.10}
+(i) 重为 $P$ 的物体挂在动滑轮 $D$ 下，绳一端系在天花板上并绕过动滑轮 $D$ 和定滑轮 $C$，以力 $F$ 拉绳的自由端。求物体及 $F$ 处的加速度。
+
+(ii) 如撤去力 $F$，改用一重为 $F$ 的物体挂在绳的自由端，情况有无不同？
+\begin{center}
+  \includegraphics[width=.32\linewidth]{upper/figures/original_fig_4_10.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+先忽略绳和滑轮的质量及摩擦。动滑轮由两段张力共同支持，绳长约束给出自由端加速度大小为动滑轮加速度的两倍，方向相反。
+
+(i) 直接以恒力 $F$ 拉自由端时，绳张力就是 $F$。设物体向上加速度为 $a$，则
+\[
+2F-P=\frac{P}{g}a.
+\]
+因此
+\[
+\boxed{a_{\rm 物}=g\frac{2F-P}{P}},
+\qquad
+\boxed{|a_F|=2|a_{\rm 物}|}.
+\]
+
+(ii) 若自由端挂的是重为 $F$ 的物体，则绳张力不再等于 $F$。设重为 $F$ 的物体向下加速度为 $a_F$，动滑轮及载荷向上加速度为 $a$。绳长约束给出
+\[
+a_F=2a.
+\]
+设绳张力为 $T$，则
+\[
+2T-P=\frac{P}{g}a,
+\qquad
+F-T=\frac{F}{g}a_F.
+\]
+联立可得
+\[
+\boxed{
+a_{\rm 物}=g\frac{2F-P}{4F+P}
+},
+\qquad
+\boxed{a_F=2a_{\rm 物}}.
+\]
+可见把恒力换成同样数值的悬挂重物后，加速度会发生改变。
+\end{solution}
+
+\begin{exercise}[4.11]\label{ex:u:4.11}
+光滑水平桌面上有一质量为 $M$ 的大楔子，楔子的光滑斜面上还有质量为 $m$ 的小楔子 $A$。求小楔子的运动情况和大楔子对桌面的压力。
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_4_11.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设大楔子相对地面的水平位移为 $X$，小物体沿斜面向下的相对坐标为 $s$，斜面与水平面夹角为 $\theta$。小物体的绝对坐标可写为
+\[
+x=X-s\cos\theta,\qquad y=y_0-s\sin\theta.
+\]
+系统水平方向无外力，因此质心水平坐标不变：
+\[
+(M+m)\ddot X-m\ddot s\cos\theta=0,
+\]
+即
+\[
+\ddot X=\frac{m\cos\theta}{M+m}\ddot s.
+\]
+沿斜面方向写小物体的运动方程，或由拉格朗日方程消去 $X$，得
+\[
+\ddot s=
+\frac{g(M+m)\sin\theta}{M+m\sin^2\theta}.
+\]
+所以小物体相对于大楔子的下滑加速度为
+\[
+\boxed{
+a_{\rm rel}=rac{g(M+m)\sin\theta}{M+m\sin^2\theta}
+}.
+\]
+
+桌面对大楔子的支持力等于整个系统重力减去小物体质心的向下加速度所需的量。由
+\[
+\ddot y=-\ddot s\sin\theta
+\]
+得
+\[
+N-(M+m)g=m\ddot y.
+\]
+代入上式并整理：
+\[
+\boxed{
+N=\frac{M(M+m)g}{M+m\sin^2\theta}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[4.12]\label{ex:u:4.12}
+如图所示为一教学演示机，所有表面都是光滑的。问作用于 $m_1$ 上的力 $F$ 为多大时，才可以维持 $m_3$ 不升不降？
+\begin{center}
+  \includegraphics[width=.38\linewidth]{upper/figures/original_fig_4_12.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+若 $m_3$ 相对装置不升不降，绕在定滑轮上的绳长约束同时要求 $m_2$ 相对装置也不移动。因此 $m_1,m_2,m_3$ 在水平方向具有相同加速度 $a$。
+
+$m_3$ 在竖直方向没有加速度，所以绳张力
+\[
+T=m_3g.
+\]
+对 $m_2$ 而言，唯一的水平力就是绳张力，故
+\[
+T=m_2a,
+\]
+从而
+\[
+a=\frac{m_3g}{m_2}.
+\]
+把三个物体作为整体，水平方向唯一外力为 $F$，于是
+\[
+F=(m_1+m_2+m_3)a.
+\]
+所以
+\[
+\boxed{
+F=\frac{(m_1+m_2+m_3)m_3g}{m_2}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[4.13]\label{ex:u:4.13}
+再次考虑上题的教学演示机。如果 $F=0$，求 $m_1$ 的加速度。
+\end{exercise}
+\begin{solution}
+设装置 $m_1$ 向右的加速度为 $A$，$m_2$ 相对装置向右的加速度为 $\ddot q$。绳长不变使 $m_3$ 相对装置向下的加速度也为 $\ddot q$。
+
+水平方向无外力，因此
+\[
+(m_1+m_2+m_3)A+m_2\ddot q=0.
+\]
+对 $m_2$，有
+\[
+T=m_2(A+\ddot q).
+\]
+对 $m_3$ 的竖直运动，有
+\[
+m_3g-T=m_3\ddot q.
+\]
+由第一式
+\[
+A=-\frac{m_2}{m_1+m_2+m_3}\ddot q.
+\]
+代入后消去 $T,\ddot q$，得到
+\[
+\boxed{
+A=-\frac{m_2m_3g}
+{m_1m_2+m_1m_3+2m_2m_3+m_3^2}
+}.
+\]
+负号表示 $m_1$ 的加速度方向与所取正方向相反。
+\end{solution}
+
+\begin{exercise}[4.14]\label{ex:u:4.14}
+求卫星环绕地球（距地心为定值 $\rho$）的速度，这速度称为第一宇宙速度（环绕速度）。代入数值时可以认为地球具有完整球形，半径为 $6400\,\mathrm{km}$，并且不妨假定物体贴近地面运行。
+\end{exercise}
+\begin{solution}
+在地表有
+\[
+GM=gR^2,
+\]
+其中 $R$ 为地球半径。卫星在距地心 $\rho$ 的圆轨道上运动时，万有引力提供向心力：
+\[
+\frac{GMm}{\rho^2}=m\frac{v^2}{\rho}.
+\]
+所以
+\[
+\boxed{v=\sqrt{\frac{gR^2}{\rho}}}.
+\]
+若取近地轨道 $\rho\simeq R=6.4\times10^6\,\mathrm m$，则
+\[
+\boxed{v\simeq\sqrt{gR}\simeq7.9\,\mathrm{km/s}\approx8\,\mathrm{km/s}}.
+\]
+\end{solution}
+
+\begin{exercise}[4.15]\label{ex:u:4.15}
+求出在月球表面上物体的逃逸速度。已知引力加速度比 $g_{\rm 月}:g_{\rm 地}\approx1:6$，而半径比 $R_{\rm 月}:R_{\rm 地}\approx1:3.6$；已知地球表面的逃逸速度约为 $11.2\,\mathrm{km/s}$。
+\end{exercise}
+\begin{solution}
+天体表面的逃逸速度为
+\[
+v_e=\sqrt{2gR}.
+\]
+因此
+\[
+\frac{v_{e,\rm 月}}{v_{e,\rm 地}}
+=\sqrt{\frac{g_{\rm 月}R_{\rm 月}}{g_{\rm 地}R_{\rm 地}}}
+=\sqrt{\frac1{6}\frac1{3.6}}.
+\]
+于是
+\[
+\boxed{
+v_{e,\rm 月}=11.2\sqrt{\frac1{21.6}}\,\mathrm{km/s}
+\simeq2.41\,\mathrm{km/s}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[4.16]\label{ex:u:4.16}
+载重汽车总质量为 $4\,\mathrm t$。途遇临时桥，桥作向上突起的圆弧形，圆弧半径为 $20\,\mathrm m$。该桥只能承受 $3\,\mathrm t$，但时间紧迫，不允许驾驶员将所载货物分两次运过桥去。试为驾驶员解决这一困难。
+\end{exercise}
+\begin{solution}
+汽车经过桥顶时，向心加速度竖直向下。设桥面对汽车的支持力为 $N$，则
+\[
+mg-N=m\frac{v^2}{R}.
+\]
+桥只能承受相当于 $3\,\mathrm t$ 重量的压力，所以需满足
+\[
+N\le\frac34mg.
+\]
+因此
+\[
+mg-m\frac{v^2}{R}\le\frac34mg,
+\]
+即
+\[
+v^2\ge\frac{gR}{4}.
+\]
+取 $R=20\,\mathrm m$，
+\[
+\boxed{v\ge\sqrt{\frac{gR}{4}}\simeq7.0\,\mathrm{m/s}}.
+\]
+也就是说应以略超过 $7\,\mathrm{m/s}$ 的速度通过桥顶。这里所利用的是圆周运动使桥面对汽车的支持力减小，而不是减小汽车本身的重力。
+\end{solution}
+
+\begin{exercise}[4.17]\label{ex:u:4.17}
+在环形围墙内壁进行飞车走壁表演。车在内壁上沿半径为 $R$ 的水平圆周急驰，该处墙壁与竖直方向作 $\theta$ 角。车速应达到多大才适宜作这种表演？在演员的感觉中，“上”、“下”方向是怎样的？
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_4_17.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+先看临界的无切向摩擦情形。设墙面对车的法向力为 $N$。法向力的竖直分量平衡重力，水平分量提供向心力：
+\[
+N\sin\theta=mg,
+\qquad
+N\cos\theta=m\frac{v^2}{R}.
+\]
+两式相除得
+\[
+\frac{v^2}{R}=g\cot\theta.
+\]
+因此临界速度为
+\[
+\boxed{v_c=\sqrt{gR\cot\theta}}.
+\]
+实际表演应取
+\[
+\boxed{v>v_c}
+\]
+以保留附着和操纵余量。
+
+演员在随车参考系中还感觉到水平向外的惯性力。重力与该惯性力的合力给出“有效重力”的方向；在临界情形它恰与墙面垂直。因此在演员的感觉中，“上、下”方向近似沿墙面的法线，而不再是地面的竖直方向。
+\end{solution}
+
+\begin{exercise}[4.18]\label{ex:u:4.18}
+在某个科学宫中有大转台绕竖直的轴转动，人站在转台上不论哪里都感到很平稳，没有倾斜跌倒的感觉。问转台的台面是什么形状？
+\end{exercise}
+\begin{solution}
+取转轴为 $z$ 轴，圆柱坐标半径为 $r=\sqrt{x^2+y^2}$。在随转台以角速度 $\omega$ 转动的参考系中，人受到重力 $mg$ 向下和离心力 $m\omega^2r$ 水平向外。
+
+若人站在任何位置都不感到沿台面的切向力，则台面法线必须处处与这两个力的合力平行。于是台面斜率满足
+\[
+\frac{\mathrm dz}{\mathrm dr}=\frac{\omega^2r}{g}.
+\]
+积分得
+\[
+z=\frac{\omega^2r^2}{2g}+C.
+\]
+取顶点为 $z=0$，即
+\[
+\boxed{
+z=\frac{\omega^2(x^2+y^2)}{2g}
+}.
+\]
+因此台面应为绕转轴对称的抛物面。
+\end{solution}
+
+\begin{exercise}[5.1]\label{ex:u:5.1}
+质量为 $m$ 的质点在 $x$ 轴上运动时，受到原点的斥力 $k^2x$ 的作用，$k^2$ 为常量。质点的初始坐标为 $x_0$，初始速度为 $-v_0$（即指向原点）。求解质点的运动情况。质点是否有可能达到原点？
+\end{exercise}
+\begin{solution}
+运动方程为
+\[
+m\ddot x=k^2x.
+\]
+记
+\[
+\lambda=\frac{k}{\sqrt m},
+\]
+则通解为
+\[
+x=Ae^{\lambda t}+Be^{-\lambda t}.
+\]
+由 $x(0)=x_0$、$\dot x(0)=-v_0$ 得
+\[
+A=\frac12\left(x_0-\frac{v_0}{\lambda}\right),\qquad
+B=\frac12\left(x_0+\frac{v_0}{\lambda}\right).
+\]
+所以
+\[
+\boxed{
+x(t)=\frac12\left(x_0-\frac{\sqrt m\,v_0}{k}\right)e^{kt/\sqrt m}
++\frac12\left(x_0+\frac{\sqrt m\,v_0}{k}\right)e^{-kt/\sqrt m}}
+.
+\]
+若 $x_0>0$ 且初速度指向原点，要在某一有限时刻达到 $x=0$，必须使增长指数项的系数为负，即
+\[
+v_0>\frac{k}{\sqrt m}x_0.
+\]
+因此
+\[
+\boxed{\text{达到原点的条件为 }v_0>\frac{k}{\sqrt m}|x_0|}.
+\]
+等号对应渐近趋近临界情形；小于该值时质点在到达原点前就被斥力减速并反向。
+\end{solution}
+
+\begin{exercise}[5.2]\label{ex:u:5.2}
+比重计漂浮于密度为 $\rho$ 的液体中。比重计质量为 $m$，其上端细长圆管直径为 $D$。用手稍稍压一下，给它以竖直向下的初速 $v_0$。求解比重计的运动情况。
+\begin{center}
+  \includegraphics[width=.24\linewidth]{upper/figures/original_fig_5_2.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+以平衡位置为原点，令 $x$ 为向下位移。细管横截面积
+\[
+A=\frac{\pi D^2}{4}.
+\]
+比重计下沉 $x$ 时，排开液体的体积增加 $Ax$，浮力增加 $\rho gAx$，方向向上。因此
+\[
+m\ddot x=-\rho gAx.
+\]
+这是简谐振动，角频率
+\[
+\omega=\sqrt{\frac{\rho gA}{m}}
+=\frac D2\sqrt{\frac{\pi\rho g}{m}}.
+\]
+若 $x(0)=0,\ \dot x(0)=v_0$，则
+\[
+\boxed{x(t)=\frac{v_0}{\omega}\sin\omega t}.
+\]
+周期为
+\[
+\boxed{
+T=2\pi\sqrt{\frac{m}{\rho gA}}
+=\frac4D\sqrt{\frac{\pi m}{\rho g}}
+}.
+\]
+\end{solution}
+
+\begin{exercise}[5.3]\label{ex:u:5.3}
+在深井中，人的重量正比于距地心的距离。设想竖直向下开挖深井，一直穿过地心到达地球的另一面。问一旦跌入这个深井，将作怎样的运动？如跌入时无初速，问经过多少时间可以到达地球的另一面？若深井虽直但并不通过地心，运动情况又如何？空气阻力略去不计。
+\end{exercise}
+\begin{solution}
+设地球半径为 $R$，地表重力加速度为 $g$。在地球内部，距地心 $r$ 处的重力加速度按题意为
+\[
+g(r)=g\frac rR.
+\]
+若取通过地心的井轴为 $x$ 轴，则
+\[
+\ddot x=-\frac gR x.
+\]
+所以质点作简谐振动，角频率与周期分别为
+\[
+\omega=\sqrt{\frac gR},\qquad
+\boxed{T=2\pi\sqrt{\frac Rg}}.
+\]
+从地球一侧表面由静止落下，相当于从简谐振动的一个端点出发，到达另一侧表面需半个周期：
+\[
+\boxed{t=\pi\sqrt{\frac Rg}\approx42\ \mathrm{min}}.
+\]
+
+若井是一条不经过地心的直弦，以井中点为原点、沿井方向取坐标 $s$。地心引力在井方向的分量仍为
+\[
+-\frac gR s,
+\]
+所以仍有
+\[
+\ddot s+\frac gR s=0.
+\]
+因此周期仍为 $2\pi\sqrt{R/g}$；从弦的一端由静止到另一端也仍需约 $42$ 分钟。
+\end{solution}
+
+\begin{exercise}[5.4]\label{ex:u:5.4}
+弹簧上端固定，下端挂两个等重的物体，此时弹簧伸长 $2\,\mathrm{cm}$。如下的一物体忽然松脱，留下的物体将如何运动？
+\end{exercise}
+\begin{solution}
+设每个物体质量为 $m$，弹簧劲度系数为 $k$。挂两个物体时
+\[
+\frac{2mg}{k}=2\,\mathrm{cm},
+\]
+故单个物体的静平衡伸长量为
+\[
+d=\frac{mg}{k}=1\,\mathrm{cm}.
+\]
+下方物体脱落的瞬间，剩下的物体仍位于伸长 $2d$ 处且速度为零。以新的平衡位置 $x=d$ 为中心，振幅就是 $d$。若 $x$ 表示从弹簧自然长度起向下量的伸长，则
+\[
+\boxed{x(t)=d+d\cos\omega t},
+\qquad
+\omega=\sqrt{\frac{k}{m}}=\sqrt{\frac gd}.
+\]
+代入 $d=1\,\mathrm{cm}$，即物体在伸长 $0$ 与 $2\,\mathrm{cm}$ 之间作简谐振动。
+\end{solution}
+
+\begin{exercise}[5.5]\label{ex:u:5.5}
+重为 $P$ 的物体挂在吊索上，吊索缠在滑车上。滑车徐徐匀速转动，物体亦以匀速 $v_0$ 下降。滑车忽然发生故障停止转动。已知吊索的劲度系数为 $k$，求解所挂重物的运动情况及吊索中的最大张力。
+\begin{center}
+  \includegraphics[width=.24\linewidth]{upper/figures/original_fig_5_5.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设物体质量 $m=P/g$。滑车停止前，物体匀速下降，所以吊索张力等于 $P$，其静伸长为
+\[
+x_e=\frac{P}{k}=\frac{mg}{k}.
+\]
+停止瞬间，上端固定，而物体仍具有向下速度 $v_0$。令 $y=x-x_e$ 为相对静平衡位置的向下位移，则
+\[
+m\ddot y+ky=0,
+\qquad
+y(0)=0,\quad\dot y(0)=v_0.
+\]
+因此
+\[
+\boxed{
+x(t)=\frac{mg}{k}+v_0\sqrt{\frac mk}
+\sin\left(\sqrt{\frac km}t\right)}.
+\]
+最大伸长为
+\[
+x_{\max}=\frac{mg}{k}+v_0\sqrt{\frac mk},
+\]
+故最大张力
+\[
+\boxed{T_{\max}=kx_{\max}=mg+v_0\sqrt{mk}=P+v_0\sqrt{mk}}.
+\]
+\end{solution}
+
+\begin{exercise}[5.6]\label{ex:u:5.6}
+一根轻的弹性绳，自然长度为 $l_1$。绳的上端固定，下端悬挂某个物体，因而绳的长度伸长 $l_2$。今将这物体举高到弹性绳的上端，然后放手任其下落。研究这物体的运动情况。
+\end{exercise}
+\begin{solution}
+取竖直向下为 $x$ 轴，绳上端为原点。物体静挂时弹性绳的伸长量为 $l_2$，所以
+\[
+kl_2=mg,
+\qquad
+\omega=\sqrt{\frac km}=\sqrt{\frac g{l_2}}.
+\]
+
+当 $0\le x<l_1$ 时绳尚未拉直，物体作自由落体：
+\[
+\boxed{x=\frac12gt^2}.
+\]
+绳刚拉直时
+\[
+t_1=\sqrt{\frac{2l_1}{g}},\qquad
+v_1=\sqrt{2gl_1}.
+\]
+以后令 $\tau=t-t_1$。弹簧的静平衡位置为
+\[
+x_e=l_1+l_2.
+\]
+故 $y=x-x_e$ 满足 $\ddot y+\omega^2y=0$，且
+\[
+y(0)=-l_2,\qquad \dot y(0)=\sqrt{2gl_1}.
+\]
+于是
+\[
+\boxed{
+x=l_1+l_2-l_2\cos\omega\tau
++\sqrt{2l_1l_2}\sin\omega\tau},
+\qquad
+\omega=\sqrt{\frac g{l_2}}.
+\]
+其振幅为
+\[
+\boxed{A=\sqrt{l_2(2l_1+l_2)}}.
+\]
+只要运动过程中绳保持绷紧，上式给出随后关于 $x=l_1+l_2$ 的简谐振动。
+\end{solution}
+
+\begin{exercise}[5.7]\label{ex:u:5.7}
+小球 $C$ 穿在细杆 $AB$ 上，两方各有劲度系数为 $k$ 的弹簧，$C$ 的平衡位置在杆的中点 $O$。细杆绕中点 $O$ 以匀角速度 $\omega_0$ 转动。求解小球的运动情况。在什么条件下，小球在杆上来回振动？
+\begin{center}
+  \includegraphics[width=.58\linewidth]{upper/figures/original_fig_5_7.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+令 $x$ 为小球相对中点 $O$ 沿杆方向的位移。两根弹簧的合力为
+\[
+F_s=-2kx.
+\]
+在惯性系中，沿杆方向的加速度为
+\[
+a_r=\ddot x-\omega_0^2x.
+\]
+因此
+\[
+m(\ddot x-\omega_0^2x)=-2kx,
+\]
+即
+\[
+\boxed{m\ddot x+(2k-m\omega_0^2)x=0}.
+\]
+若
+\[
+2k-m\omega_0^2>0,
+\]
+则为简谐振动，角频率
+\[
+\Omega=\sqrt{\frac{2k}{m}-\omega_0^2}.
+\]
+所以
+\[
+\boxed{x=A\cos(\Omega t+\varphi)},
+\qquad
+\boxed{2k>m\omega_0^2}
+\]
+是来回振动的条件。等号时处于临界状态，小于零时中点变为不稳定平衡。
+\end{solution}
+
+\begin{exercise}[5.8]\label{ex:u:5.8}
+质点 $C$ 穿在光滑细杆 $AB$ 上，细杆在水平面内绕着 $A$ 端以匀角加速度 $\alpha$ 转动。问质点在杆上如何运动，质点与杆之间才没有水平方向的相互作用力？
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_5_8.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+以 $A$ 为极点，设质点到 $A$ 的距离为 $\rho$，杆的方位角为 $\varphi$。杆对质点的水平约束力只可能沿垂直于杆的方向。极坐标横向加速度为
+\[
+a_\varphi=\rho\ddot\varphi+2\dot\rho\dot\varphi.
+\]
+若要求杆与质点之间没有水平方向的相互作用力，就应有
+\[
+\rho\ddot\varphi+2\dot\rho\dot\varphi=0.
+\]
+这等价于
+\[
+\frac{\mathrm d}{\mathrm dt}(\rho^2\dot\varphi)=0.
+\]
+于是
+\[
+\rho^2\dot\varphi=\rho_0^2\dot\varphi_0.
+\]
+匀角加速度条件给出
+\[
+\dot\varphi=\dot\varphi_0+\alpha t.
+\]
+因此质点应满足
+\[
+\boxed{
+\rho(t)=\rho_0
+\sqrt{\frac{\dot\varphi_0}{\dot\varphi_0+\alpha t}}
+}.
+\]
+这是使横向约束力为零所必须满足的沿杆运动规律。
+\end{solution}
+
+\begin{exercise}[5.9]\label{ex:u:5.9}
+在光滑水平桌面上运动的小球质量为 $m$，系于绳的一端，绳子穿过桌面上的小孔到桌下。
+
+(i) 用手拉绳使之作匀速运动，绳速为 $u$，求手中作用力 $T$。
+
+(ii) 若以不变的力 $T$ 拉绳，研究小球运动情况。
+
+(iii) 在绳的下垂端挂上质量为 $m_1$ 的物体，列出这个系统的运动方程。
+
+(iv) 某个时刻，桌上绳长为 $R_1$，小球的速度为 $v_1$ 并与绳垂直。问桌上绳长慢慢减为 $R_2$ 时，小球速度多大？
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_5_9.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+以小孔为极点，桌上绳长为 $\rho$，小球方位角为 $\varphi$。由于张力始终沿径向，对小孔的角动量守恒：
+\[
+m\rho^2\dot\varphi=J=\text{常量}.
+\]
+
+(i) 手以匀速 $u$ 收绳，故
+\[
+\rho=\rho_0-ut,
+\qquad \ddot\rho=0.
+\]
+角动量守恒给出
+\[
+\dot\varphi=\frac{\rho_0^2\dot\varphi_0}{\rho^2}.
+\]
+径向方程
+\[
+m(\ddot\rho-\rho\dot\varphi^2)=-T
+\]
+于是
+\[
+\boxed{
+T=m\rho\dot\varphi^2
+=\frac{m\rho_0^4\dot\varphi_0^2}{\rho^3}
+}.
+\]
+同时
+\[
+\boxed{
+\varphi=\varphi_0+rac{\rho_0^2\dot\varphi_0}{u}
+\left(\frac1\rho-\frac1{\rho_0}\right)
+}.
+\]
+
+(ii) 若 $T$ 为常量，仍有 $\rho^2\dot\varphi=h=\rho_0^2\dot\varphi_0$。径向方程为
+\[
+m\ddot\rho-m\frac{h^2}{\rho^3}=-T.
+\]
+乘以 $\dot\rho$ 积分，得到能量积分
+\[
+\frac m2\dot\rho^2+\frac{mh^2}{2\rho^2}+T\rho=E.
+\]
+若初始条件为 $\rho_0,\dot\rho_0,\dot\varphi_0$，则
+\[
+E=\frac m2(\dot\rho_0^2+\rho_0^2\dot\varphi_0^2)+T\rho_0.
+\]
+因而运动可由积分
+\[
+\boxed{
+t- t_0=
+\int_{\rho_0}^{\rho}
+\frac{\rho\,\mathrm d\rho}
+{\sqrt{(\dot\rho_0^2+\rho_0^2\dot\varphi_0^2+2T\rho_0/m)\rho^2
+-(2T/m)\rho^3-\rho_0^4\dot\varphi_0^2}}
+}
+\]
+确定，积分正负号按实际收绳或放绳方向选取。
+
+(iii) 挂上质量 $m_1$ 的物体后，设桌下物体向下位移增加时桌上 $\rho$ 相应减小。绳长约束使桌下物体的向下加速度为 $-\ddot\rho$。系统方程可写为
+\[
+\boxed{
+m\ddot\rho-m\rho\dot\varphi^2=-T},
+\]
+\[
+\boxed{\frac1\rho\frac{\mathrm d}{\mathrm dt}
+(m\rho^2\dot\varphi)=0},
+\]
+\[
+\boxed{T-m_1g=m_1\ddot\rho}.
+\]
+
+(iv) 缓慢收绳时，张力仍为中心力，因此角动量严格守恒。给定时刻速度与绳垂直，故
+\[
+mR_1v_1=mR_2v_2.
+\]
+所以
+\[
+\boxed{v_2=v_1\frac{R_1}{R_2}}.
+\]
+\end{solution}
+
+\begin{exercise}[6.1]\label{ex:u:6.1}
+物体放在粗糙水平面上，两者之间摩擦系数为 $\mu$。用仰角为 $\theta$ 的力 $F$ 去拉动物体。问 $\theta$ 应为多大才最省力？
+\end{exercise}
+\begin{solution}
+设物体质量为 $m$。临界将要滑动时，竖直方向平衡给出
+\[
+N=mg-F\sin\theta.
+\]
+临界摩擦力为 $\mu N$，水平方向有
+\[
+F\cos\theta=\mu(mg-F\sin\theta).
+\]
+因此
+\[
+F=\frac{\mu mg}{\cos\theta+\mu\sin\theta}.
+\]
+要使 $F$ 最小，应使分母最大。对 $\theta$ 求导，
+\[
+-\sin\theta+\mu\cos\theta=0.
+\]
+故
+\[
+\boxed{\theta=\arctan\mu}.
+\]
+此时
+\[
+F_{\min}=\frac{\mu mg}{\sqrt{1+\mu^2}}.
+\]
+\end{solution}
+
+\begin{exercise}[6.2]\label{ex:u:6.2}
+物体放在汽车上。已知物体与汽车底板之间的摩擦系数为 $0.2$。求物体不致滑动时汽车加速度的最大数值。
+\end{exercise}
+\begin{solution}
+物体随汽车共同加速时，水平方向唯一使它加速的力是静摩擦力：
+\[
+f=ma.
+\]
+最大静摩擦力为
+\[
+f_{\max}=\mu mg.
+\]
+故
+\[
+a\le\mu g.
+\]
+代入 $\mu=0.2$，
+\[
+\boxed{a_{\max}=0.2g\simeq1.96\,\mathrm{m/s^2}}.
+\]
+\end{solution}
+
+\begin{exercise}[6.3]\label{ex:u:6.3}
+物体放在水平转台上，距转轴 $10\,\mathrm{cm}$。只要转速一超过 $1/\pi\,\mathrm{r/s}$，物体就不再随着转台运动而要发生滑动。求摩擦系数。
+\end{exercise}
+\begin{solution}
+临界转频
+\[
+f=\frac1\pi\,\mathrm{s^{-1}},
+\]
+对应角速度
+\[
+\omega=2\pi f=2\,\mathrm{rad/s}.
+\]
+半径 $r=0.10\,\mathrm m$。临界时最大静摩擦恰好提供向心力：
+\[
+\mu mg=m\omega^2r.
+\]
+因此
+\[
+\boxed{\mu=\frac{\omega^2r}{g}
+=\frac{4(0.10)}{9.8}=\frac2{49}\approx0.0408}.
+\]
+\end{solution}
+
+\begin{exercise}[6.4]\label{ex:u:6.4}
+图中滑轮质量很轻，可忽略不计。斜面上的物体与斜面之间摩擦系数为 $1/(2\sqrt3)$。问斜面上所置物体向哪一方向加速运动？加速度多大？摩擦力多大？
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_6_4.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+斜面上物体质量为 $30\,\mathrm{kg}$，斜角 $30^\circ$；悬挂物体质量为 $10\,\mathrm{kg}$。
+
+若没有摩擦，斜面物体沿坡向下的重力分量为
+\[
+30g\sin30^\circ=15g,
+\]
+而悬挂物体重力为 $10g$，因此系统有使 $30\,\mathrm{kg}$ 物体沿坡向下的趋势。为保持静止所需摩擦力为
+\[
+f=15g-10g=5g.
+\]
+最大静摩擦力为
+\[
+f_{\max}=\mu N
+=\frac1{2\sqrt3}(30g\cos30^\circ)
+=7.5g.
+\]
+因为 $5g<7.5g$，静摩擦足以阻止运动，所以物体不会从静止自行加速。
+
+取 $g\simeq10\,\mathrm{m/s^2}$，
+\[
+\boxed{a=0,\qquad f=50\,\mathrm N}
+\]
+且摩擦力沿斜面向上。若先给系统一个运动速度，摩擦会使其减速，最终仍停下来。
+\end{solution}
+
+\begin{exercise}[6.5]\label{ex:u:6.5}
+在坡度为 $30^\circ$ 的粗糙斜面上，物体以 $4.9\,\mathrm{m/s}$ 的初速被掷向上滑行。斜面与物体之间的摩擦系数为 $1.1/\sqrt3$。试研究物体运动情况，何时回到出发点？回到出发点的速度多大？
+\end{exercise}
+\begin{solution}
+物体向上滑时，重力沿坡分量和摩擦力都沿坡向下，因此减速度大小为
+\[
+a_\uparrow=g(\sin30^\circ+\mu\cos30^\circ).
+\]
+代入 $\mu=1.1/\sqrt3$，
+\[
+a_\uparrow=g\left(\frac12+\frac{1.1}{2}\right)=1.05g.
+\]
+所以它会在有限时间内停下：
+\[
+t_s=\frac{4.9}{1.05g}\approx0.476\,\mathrm s.
+\]
+
+停下以后，重力沿坡向下分量为
+\[
+mg\sin30^\circ=0.5mg,
+\]
+而最大静摩擦力为
+\[
+\mu mg\cos30^\circ=0.55mg.
+\]
+因为 $0.5mg<0.55mg$，静摩擦能够把物体保持在最高点。故它不会再向下滑回。
+\[
+\boxed{\text{物体升到最高点后停住，不会回到出发点。}}
+\]
+因此“回到出发点的时间”和“回到出发点的速度”均不存在。
+\end{solution}
+
+\begin{exercise}[6.6]\label{ex:u:6.6}
+在图示装置中，物体 $A,B$ 的质量各为 $m_A,m_B$。斜面的倾角为 $\theta$，它与物体 $B$ 间的摩擦系数为 $\mu$。求两物体的加速度及绳子张力（分 $A$ 向下和向上运动两种情况求解）。忽略绳和滑轮的质量以及轴承摩擦，绳不可伸长。
+\begin{center}
+  \includegraphics[width=.47\linewidth]{upper/figures/original_fig_6_6.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+绳长约束给出物体 $B$ 沿斜面的位移是动滑轮（亦即 $A$）位移的两倍，因此加速度大小满足
+\[
+|a_B|=2|a_A|.
+\]
+
+\textbf{$A$ 向下运动。} 此时 $B$ 沿斜面向上，摩擦力沿斜面向下。取 $A$ 向下、$B$ 沿坡向上为正，则
+\[
+m_Ag-2T=m_Aa_A,
+\]
+\[
+T-m_Bg\sin\theta-\mu m_Bg\cos\theta=m_Ba_B,
+\qquad a_B=2a_A.
+\]
+解得
+\[
+\boxed{
+a_A=rac{(m_A-2m_B\sin\theta-2\mu m_B\cos\theta)g}
+{4m_B+m_A}},
+\qquad a_B=2a_A,
+\]
+\[
+\boxed{
+T=\frac{m_Am_B(2+\sin\theta+\mu\cos\theta)g}
+{4m_B+m_A}}.
+\]
+
+\textbf{$A$ 向上运动。} 此时 $B$ 沿斜面向下，摩擦力沿斜面向上。取 $A$ 向上、$B$ 沿坡向下为正，则
+\[
+2T-m_Ag=m_Aa_A,
+\]
+\[
+m_Bg\sin\theta-\mu m_Bg\cos\theta-T=m_Ba_B,
+\qquad a_B=2a_A.
+\]
+从而
+\[
+\boxed{
+a_A=rac{(2m_B\sin\theta-2\mu m_B\cos\theta-m_A)g}
+{4m_B+m_A}},
+\qquad a_B=2a_A,
+\]
+\[
+\boxed{
+T=\frac{m_Am_B(2+\sin\theta-\mu\cos\theta)g}
+{4m_B+m_A}}.
+\]
+若按某一假设方向算出的 $a_A<0$，则实际加速度方向与该假设相反。
+\end{solution}
+
+\begin{exercise}[6.7]\label{ex:u:6.7}
+在坡度为 $45^\circ$ 的粗糙斜面上有质量为 $m_1=1\,\mathrm{kg}$ 的木板，板与斜面之间摩擦系数 $\mu_1=1/3$。木板上又有质量为 $m_2=6\,\mathrm{kg}$ 的物体，物体与木板之间摩擦系数为 $\mu_2=1/2$。求物体的加速度与木板的加速度，并求物体与木板之间、木板与斜面之间的摩擦力。
+\end{exercise}
+\begin{solution}
+先假定物体与木板无相对滑动，把二者作为总质量 $m_1+m_2=7\,\mathrm{kg}$ 的整体。沿斜面方向有
+\[
+(m_1+m_2)g\sin45^\circ-f_1=(m_1+m_2)a,
+\]
+其中木板与斜面的动摩擦力
+\[
+f_1=\mu_1(m_1+m_2)g\cos45^\circ.
+\]
+所以
+\[
+\boxed{
+a=g(\sin45^\circ-\mu_1\cos45^\circ)
+=\frac{\sqrt2}{3}g}
+\]
+沿斜面向下。
+
+对上面的 $m_2$ 单独列沿斜面方程。若取向下为正，设木板对物体的摩擦力为 $f_2$（正号向下），则
+\[
+m_2g\sin45^\circ+f_2=m_2a.
+\]
+代入 $a=\sqrt2g/3$ 得
+\[
+f_2=-\sqrt2g.
+\]
+所以摩擦力实际沿斜面向上，大小
+\[
+|f_2|=\sqrt2g\simeq10\sqrt2\,\mathrm N.
+\]
+其最大静摩擦为
+\[
+\mu_2m_2g\cos45^\circ
+=\frac32\sqrt2g>|f_2|,
+\]
+故无相对滑动的假设成立。
+
+取 $g\simeq10\,\mathrm{m/s^2}$，
+\[
+\boxed{a_1=a_2=\frac{10\sqrt2}{3}\,\mathrm{m/s^2}\quad\text{沿坡向下}},
+\]
+\[
+\boxed{f_{\rm 板-坡}=\frac{35\sqrt2}{3}\,\mathrm N},
+\qquad
+\boxed{f_{\rm 物-板}=10\sqrt2\,\mathrm N}.
+\]
+\end{solution}
+
+\begin{exercise}[6.8]\label{ex:u:6.8}
+以初速 $v_0$ 将重为 $P$ 的物体竖直上抛。空气阻力正比于速率平方，可记作 $k^2Pv^2$。求物体所达到的最大高度及回到出发点的速度。
+\end{exercise}
+\begin{solution}
+设物体质量 $m=P/g$。上升阶段速度向上，重力和阻力均向下。以向上为正，利用 $\dot v=v\,\mathrm dv/\mathrm dh$：
+\[
+\frac{P}{g}v\frac{\mathrm dv}{\mathrm dh}
+=-P(1+k^2v^2).
+\]
+因此
+\[
+\mathrm dh=-\frac{v\,\mathrm dv}{g(1+k^2v^2)}.
+\]
+从 $v_0$ 积分到 $0$，得到最大高度
+\[
+\boxed{
+H=\frac{1}{2k^2g}\ln(1+k^2v_0^2)
+}.
+\]
+
+下降阶段令 $v$ 表示向下的速率，则
+\[
+\frac{P}{g}v\frac{\mathrm dv}{\mathrm dy}
+=P(1-k^2v^2),
+\]
+其中 $y$ 为向下位移。由最高点 $v=0$ 下降距离 $H$ 后
+\[
+H=-\frac{1}{2k^2g}\ln(1-k^2v^2).
+\]
+与上升阶段的 $H$ 相等，于是
+\[
+1-k^2v^2=\frac1{1+k^2v_0^2}.
+\]
+所以回到出发点时的速率
+\[
+\boxed{
+v=\frac{v_0}{\sqrt{1+k^2v_0^2}}
+}.
+\]
+方向竖直向下。
+\end{solution}
+
+\begin{exercise}[6.9]\label{ex:u:6.9}
+在 $A$ 点，以初速 $v_0$ 将一小球竖直上抛。同时，在 $A$ 的正上方 $h$ 高度处的 $B$ 点，有质量相等的另一小球自由落下。空气阻力与速度成正比，比例常数为 $k$。试研究两球可能相遇的条件，求相遇的时间和地点。
+\end{exercise}
+\begin{solution}
+取竖直向上为正，设两球位置分别为 $y_1,y_2$。它们满足同样的线性阻力方程
+\[
+m\ddot y_i=-mg-k\dot y_i.
+\]
+令两球间距
+\[
+z=y_2-y_1.
+\]
+相减后重力项消去：
+\[
+m\ddot z=-k\dot z.
+\]
+初始条件为
+\[
+z(0)=h,
+\qquad
+\dot z(0)=-v_0.
+\]
+所以
+\[
+\dot z=-v_0e^{-kt/m},
+\]
+\[
+z=h-\frac{mv_0}{k}(1-e^{-kt/m}).
+\]
+相遇要求某时刻 $z=0$。这只有在
+\[
+\boxed{v_0>\frac{hk}{m}}
+\]
+时才可能发生，并且
+\[
+1-e^{-kt/m}=\frac{hk}{mv_0}.
+\]
+因此相遇时间为
+\[
+\boxed{
+t=\frac{m}{k}\ln\frac{mv_0}{mv_0-hk}
+}.
+\]
+
+自由落下的小球从 $B$ 点向下的位移为
+\[
+s=\frac{mg}{k}t-rac{m^2g}{k^2}(1-e^{-kt/m}).
+\]
+利用相遇条件化简为
+\[
+\boxed{
+s=\frac{mg}{k}\left(t-\frac{h}{v_0}\right)}.
+\]
+故相遇点在 $B$ 点下方上述距离处。
+\end{solution}
+
+\begin{exercise}[6.10]\label{ex:u:6.10}
+飞机以 $v_0=90\,\mathrm{km/h}$ 着陆后在跑道上滑行。空气阻力 $R=c_1v^2$，升力 $L=c_2v^2$，升阻比 $c_2:c_1=5$。滑行所受摩擦力相当于摩擦系数 $\mu=0.1$。求飞机在跑道上滑行的距离。
+
+说明：(1) 刚着陆时，空气升力恰与飞机重量相等；(2) 着陆时，发动机已停止工作。
+\end{exercise}
+\begin{solution}
+刚着陆时
+\[
+c_2v_0^2=mg.
+\]
+由于 $c_2/c_1=5$，
+\[
+c_1v_0^2=\frac{mg}{5}.
+\]
+速度为 $v$ 时，跑道支持力
+\[
+N=mg-L=mg-c_2v^2
+=mg\left(1-\frac{v^2}{v_0^2}\right).
+\]
+摩擦力为
+\[
+f=\mu N
+=0.1mg\left(1-\frac{v^2}{v_0^2}\right),
+\]
+空气阻力为
+\[
+R=c_1v^2=\frac{mg}{5}\frac{v^2}{v_0^2}.
+\]
+故总阻力
+\[
+R+f=0.1mg\left(1+\frac{v^2}{v_0^2}\right).
+\]
+由 $m v\,\mathrm dv/\mathrm dx=-(R+f)$，
+\[
+\int_0^s\mathrm dx
+=\frac1{0.1g}\int_0^{v_0}
+\frac{v\,\mathrm dv}{1+v^2/v_0^2}.
+\]
+所以
+\[
+s=\frac{v_0^2}{0.2g}\ln2.
+\]
+$v_0=90\,\mathrm{km/h}=25\,\mathrm{m/s}$，故
+\[
+\boxed{s\simeq2.2\times10^2\,\mathrm m\approx220\,\mathrm m}.
+\]
+\end{solution}
+
+\begin{exercise}[6.11]\label{ex:u:6.11}
+两轮的轴相互平行，相距 $2l$，其转速相等而转向相反。将质量为 $m$ 的一根匀质杆搁在两轮上，杆与轮的摩擦系数为 $\mu$。开始时，杆的初速为 $0$，杆的中心 $C$ 在两轴连线中垂面的右方，相距 $x_0$，求解杆的运动。
+\begin{center}
+  \includegraphics[width=.58\linewidth]{upper/figures/original_fig_6_11.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设杆中心相对两轮中点的坐标为 $x$，向右为正。左右两轮对杆的支持力分别为 $N_1,N_2$。竖直方向平衡：
+\[
+N_1+N_2=mg.
+\]
+对杆中心取矩，因无角加速度，
+\[
+N_1(l+x)=N_2(l-x).
+\]
+解得
+\[
+N_1=\frac{mg(l-x)}{2l},
+\qquad
+N_2=\frac{mg(l+x)}{2l}.
+\]
+两轮转向相反，摩擦力都指向两轮之间，使杆趋向中点。水平合力为
+\[
+F=\mu N_1-\mu N_2
+=-\frac{\mu mg}{l}x.
+\]
+所以
+\[
+m\ddot x=-\frac{\mu mg}{l}x,
+\]
+即
+\[
+\ddot x+\frac{\mu g}{l}x=0.
+\]
+给定 $x(0)=x_0,\ \dot x(0)=0$，
+\[
+\boxed{x=x_0\cos\left(\sqrt{\frac{\mu g}{l}}\,t\right)}.
+\]
+杆作简谐振动，周期
+\[
+\boxed{T=2\pi\sqrt{\frac{l}{\mu g}}}.
+\]
+\end{solution}
+
+\begin{exercise}[6.12]\label{ex:u:6.12}
+重新研究 4.10 题 (ii)。设绳恰将相对于滑轮 $C$ 按顺时针方向滑动，亦即相对于滑轮 $D$ 按逆时针方向滑动。滑轮与绳之间的摩擦系数为 $\mu$。求加速度。
+\end{exercise}
+\begin{solution}
+由于绳在滑轮上发生相对滑动，滑轮两侧张力不再相等。对包角为 $\beta$ 的绳段使用欧拉公式
+\[
+T_{\rm 大}=T_{\rm 小}e^{\mu\beta}.
+\]
+按题设滑动方向，绳绕定滑轮 $C$ 与动滑轮 $D$ 的包角均为 $\pi$。把自由端重物一侧的张力逐段传递到动滑轮两侧，可将动滑轮所受的两个向上张力写成与自由端一侧张力成比例的两项，比例因子为 $e^{-\pi\mu}$ 与 $e^{-2\pi\mu}$。
+
+设自由端悬挂物重为 $F$，载荷重为 $P$，自由端向下加速度为 $a_F$，载荷向上加速度为 $a_P$。绳长约束仍给出
+\[
+a_F=2a_P.
+\]
+分别对自由端重物与动滑轮载荷列牛顿第二定律，再用上述张力比消去各段张力，得到
+\[
+\boxed{
+a_F=
+\frac{2g\left[F(e^{-2\pi\mu}+e^{-\pi\mu})-P\right]}
+{2F(e^{-2\pi\mu}+e^{-\pi\mu})+P}
+},
+\]
+\[
+\boxed{a_P=\frac12a_F}.
+\]
+当 $\mu\to0$ 时，$e^{-\pi\mu},e^{-2\pi\mu}\to1$，立即退化为 4.10(ii) 的无摩擦结果。
+\end{solution}
+
+\begin{exercise}[7.1]\label{ex:u:7.1}
+质点在重力作用下沿着光滑曲线运动。试证明质点速率的变化规律为
+\[
+v^2=v_0^2+2gh,
+\]
+式中 $v_0$ 为质点的初始速率，$h$ 为质点降低的高度。
+\end{exercise}
+\begin{solution}
+曲线光滑，约束力始终垂直于瞬时位移，因此不作功。只有重力作功。由动能定理，质点下降高度 $h$ 时
+\[
+\frac12mv^2-\frac12mv_0^2=mgh.
+\]
+两边乘以 $2/m$，得
+\[
+\boxed{v^2=v_0^2+2gh}.
+\]
+这个结果只取决于高度差，与光滑轨道的具体形状无关。
+\end{solution}
+
+\begin{exercise}[7.2]\label{ex:u:7.2}
+质量为 $m$ 的物体在无摩擦的桌面上滑动，其运动被约束于固定在桌面上的半径为 $l$ 的圆环内。在 $t=0$ 时，物体沿着环的内壁以速度 $v_0$ 通过 $A$ 处，物体与圆环间的摩擦系数为 $\mu$。
+
+(i) 求物体在各时刻 $t$ 的速度。
+
+(ii) 求物体在各时刻 $t$ 的位置。
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_7_2.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+圆环的法向力提供向心力：
+\[
+N=m\frac{v^2}{l}.
+\]
+因此沿切向的摩擦力大小为
+\[
+f=\mu N=\mu m\frac{v^2}{l},
+\]
+方向与运动相反。切向运动方程
+\[
+m\frac{\mathrm dv}{\mathrm dt}
+=-\mu m\frac{v^2}{l}.
+\]
+积分并用 $v(0)=v_0$：
+\[
+\frac1v=\frac1{v_0}+\frac{\mu t}{l}.
+\]
+所以
+\[
+\boxed{
+v(t)=\frac{v_0}{1+\mu v_0t/l}}
+.
+\]
+
+设从 $A$ 点沿运动方向量起的圆心角为 $\theta$，则
+\[
+l\dot\theta=v.
+\]
+于是
+\[
+\theta(t)=\frac1\mu\ln\left(1+\frac{\mu v_0t}{l}\right).
+\]
+因此物体的位置由
+\[
+\boxed{
+\theta(t)=\frac1\mu\ln\left(1+\frac{\mu v_0t}{l}\right)
+}
+\]
+确定；若以圆心为原点，可写成
+\[
+x=l\cos\theta(t),\qquad y=l\sin\theta(t)
+\]
+（坐标轴零点可按 $A$ 的位置作相应平移或转动）。
+\end{solution}
+
+\begin{exercise}[7.3]\label{ex:u:7.3}
+一个质量为 $m$ 的发动机，以恒定的牵引力工作，它受到的阻力正比于其自身速率的平方，求它所能达到的极大速率 $v$。(i) 计算从静止加速到 $v/2$ 所需时间；(ii) 计算它从静止加速到 $v/2$ 所走过的距离。
+\end{exercise}
+\begin{solution}
+设恒定牵引力为 $F$，阻力为 $cv^2$。极限速度（题中仍记作 $v$）满足
+\[
+F=cv^2,
+\]
+故
+\[
+\boxed{v=\sqrt{\frac Fc}}.
+\]
+为避免混淆，以下暂记极限速度为 $V$。运动方程
+\[
+m\frac{\mathrm du}{\mathrm dt}
+=F\left(1-\frac{u^2}{V^2}\right).
+\]
+从 $u=0$ 积分到 $u=V/2$：
+\[
+t=\frac{mV}{F}\operatorname{artanh}\frac12
+=\frac{mV}{2F}\ln3.
+\]
+所以
+\[
+\boxed{t=\frac{mv}{2F}\ln3}.
+\]
+
+再用 $\dot u=u\,\mathrm du/\mathrm ds$：
+\[
+mu\frac{\mathrm du}{\mathrm ds}
+=F\left(1-\frac{u^2}{V^2}\right).
+\]
+积分得
+\[
+s=-\frac{mV^2}{2F}\ln\left(1-\frac{u^2}{V^2}\right).
+\]
+取 $u=V/2$：
+\[
+\boxed{s=\frac{mv^2}{2F}\ln\frac43}.
+\]
+\end{solution}
+
+\begin{exercise}[7.4]\label{ex:u:7.4}
+半球形的薄玻璃高脚杯，其半径为 $R=5\,\mathrm{cm}$，能承受的正压力达 $2\,\mathrm N$。如果有一个 $100\,\mathrm g$ 钢球自杯的边缘由静止释放后沿杯的内侧滑下，问球将在杯上的哪一点打破杯子？忽略钢球的半径。
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_7_4.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设钢球所在半径与竖直向下方向的夹角为 $\varphi$。杯口处 $\varphi=90^\circ$。钢球从杯口下滑到 $\varphi$ 处，下降高度为
+\[
+h=R\cos\varphi.
+\]
+由机械能守恒
+\[
+v^2=2gR\cos\varphi.
+\]
+沿指向球心的法向列运动方程。杯壁支持力 $N$ 指向球心，而重力在该方向的分量为 $-mg\cos\varphi$，故
+\[
+N-mg\cos\varphi=m\frac{v^2}{R}.
+\]
+代入 $v^2$：
+\[
+N=3mg\cos\varphi.
+\]
+玻璃刚要破裂时 $N=2\,\mathrm N$，$m=0.10\,\mathrm{kg}$，因此
+\[
+\cos\varphi=\frac{2}{3mg}.
+\]
+取 $g=9.8\,\mathrm{m/s^2}$，得 $\varphi\approx47^\circ08'$。从杯口沿球心所张的角度为
+\[
+90^\circ-\varphi\approx42^\circ52'.
+\]
+所以
+\[
+\boxed{\text{钢球自杯口向下滑过约 }42^\circ52'\text{ 的圆心角处打破杯子。}}
+\]
+\end{solution}
+
+\begin{exercise}[7.5]\label{ex:u:7.5}
+如图所示，木块受到劲度系数为 $k$ 的弹簧的作用力和小的恒定摩擦力 $f$。手持木块从弹簧无伸缩的位置移动一段距离 $x_0$ 而后放松，木块振动若干次以后终于静止。(i) 证明每振动一次，振幅的减小量相同；(ii) 求出振动停止以前振动次数 $n$。
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_7_5.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+在每一个半周内，摩擦力方向不变。若木块向左运动，方程为
+\[
+m\ddot x=-kx+f;
+\]
+若向右运动，则
+\[
+m\ddot x=-kx-f.
+\]
+因此每个半周都可通过平移坐标化为同频率的简谐振动，只是平衡位置在 $\pm f/k$ 之间交替。
+
+也可直接用功---能关系。设相邻两个转向点的振幅分别为 $A_n,A_{n+1}$。半周中摩擦作功
+\[
+-f(A_n+A_{n+1}).
+\]
+两个转向点动能都为零，所以
+\[
+\frac12kA_{n+1}^2-rac12kA_n^2
+=-f(A_n+A_{n+1}).
+\]
+因 $A_n+A_{n+1}>0$，约去该因子得
+\[
+\boxed{A_n-A_{n+1}=\frac{2f}{k}}.
+\]
+即每半周振幅都减小同样的 $2f/k$；每一完整周期减小 $4f/k$。
+
+运动在某一转向点停止的条件是该处弹簧力不再足以克服静摩擦，即最后剩余振幅不超过 $f/k$。若 $N$ 表示停止前完成的半周数，则
+\[
+A_N=x_0-N\frac{2f}{k}\lesssim\frac{f}{k}.
+\]
+因此原书写成
+\[
+\boxed{
+N=\left\lfloor\frac{kx_0}{2f}+\frac12\right\rfloor
+}
+\]
+个半周。若把一次完整往返定义为“一次振动”，则完整振动数为 $n=N/2$（最后可能只完成半周）。
+\end{solution}
+
+\begin{exercise}[7.6]\label{ex:u:7.6}
+抛物线形弯管的表面光滑，可绕竖直轴以匀角速率转动。抛物线方程为 $y=ax^2$，$a$ 为常数，小环套于弯管上。求：(i) 弯管角速度多大，小环可在管上任意位置相对弯管静止；(ii) 若为圆形光滑弯管，情形如何？
+\begin{center}
+  \includegraphics[width=.40\linewidth]{upper/figures/original_fig_7_6.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+在随弯管转动的参考系中，小环若相对静止，则沿管切向的重力与离心力分量应相互抵消。等价地，有效势能
+\[
+U_{\rm eff}=mgy-\frac12m\omega^2x^2
+\]
+沿弯管应为驻值。
+
+(i) 对抛物线 $y=ax^2$，
+\[
+U_{\rm eff}=m\left(ga-\frac12\omega^2\right)x^2.
+\]
+若要求任意 $x$ 都是平衡位置，系数必须为零：
+\[
+ga-\frac12\omega^2=0.
+\]
+因此
+\[
+\boxed{\omega=\sqrt{2ag}}.
+\]
+
+(ii) 若圆形弯管方程为
+\[
+x^2+y^2=R^2,
+\]
+则在非轴线点的平衡条件由拉格朗日乘子或切向分量平衡得到
+\[
+g+\omega^2y=0.
+\]
+所以对于给定的 $\omega$，平衡高度为
+\[
+\boxed{y=-\frac{g}{\omega^2}}.
+\]
+只有当 $|g/\omega^2|\le R$ 时这样的非轴线平衡点存在。
+\end{solution}
+
+\begin{exercise}[7.7]\label{ex:u:7.7}
+质点穿在光滑的钢丝圆圈上，圆圈在水平面内。质点受到圈上 $O$ 点的吸引力，吸引力大小正比于质点与 $O$ 的距离。列出质点的运动方程。
+\begin{center}
+  \includegraphics[width=.34\linewidth]{upper/figures/original_fig_7_7.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设圆圈半径为 $R$，以 $O$ 点为弧长原点，质点到 $O$ 沿圆周的弧长为 $s$。相应圆心角
+\[
+\theta=\frac{s}{R}.
+\]
+质点到 $O$ 的弦长为
+\[
+r=2R\sin\frac\theta2.
+\]
+设吸引力大小为 $kr$。这条弦与质点处切线之间的夹角使得吸引力的切向分量为
+\[
+F_t=-kr\cos\frac\theta2
+=-2kR\sin\frac\theta2\cos\frac\theta2
+=-kR\sin\theta.
+\]
+沿圆周的切向加速度就是 $\ddot s$，故
+\[
+\boxed{
+m\ddot s=-kR\sin\frac{s}{R}}.
+\]
+这与单摆的非线性方程具有相同形式。
+\end{solution}
+
+\begin{exercise}[7.8]\label{ex:u:7.8}
+由质量为 $m$ 的物体系在劲度系数为 $k$ 的轻弹簧一端构成一弹簧摆。弹簧的另一端系在固定点，当弹簧上无载荷时，它的长度是 $l_0$，假定系统的运动限制在竖直平面内。试导出质点运动方程。设对于平衡位置的偏离保持为小角度和小径向位移，试求解运动方程。
+\begin{center}
+  \includegraphics[width=.30\linewidth]{upper/figures/original_fig_7_8.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+以悬点为极点，令 $\rho$ 为弹簧长度，$\theta$ 为弹簧与竖直向下方向的夹角。极坐标加速度的径向与切向分量为
+\[
+a_\rho=\ddot\rho-\rho\dot\theta^2,
+\qquad
+a_\theta=\rho\ddot\theta+2\dot\rho\dot\theta.
+\]
+径向受力为弹簧力 $-k(\rho-l_0)$ 与重力分量 $mg\cos\theta$，切向只有重力分量 $-mg\sin\theta$。因此精确运动方程为
+\[
+\boxed{
+m(\ddot\rho-\rho\dot\theta^2)
+=-k(\rho-l_0)+mg\cos\theta},
+\]
+\[
+\boxed{
+m(\rho\ddot\theta+2\dot\rho\dot\theta)
+=-mg\sin\theta}.
+\]
+
+静止平衡位置满足 $\theta=0$ 且
+\[
+k(l-l_0)=mg,
+\qquad
+\boxed{l=l_0+\frac{mg}{k}}.
+\]
+令
+\[
+\rho=l+\eta,
+\qquad |\eta|\ll l,
+\qquad |\theta|\ll1.
+\]
+保留一阶小量，$\dot\theta^2$、$\dot\eta\dot\theta$ 均为二阶小量，且
+\[
+\cos\theta\simeq1,
+\qquad
+\sin\theta\simeq\theta.
+\]
+于是两种小振动在一阶近似下解耦：
+\[
+\ddot\eta+\frac{k}{m}\eta=0,
+\qquad
+\ddot\theta+\frac{g}{l}\theta=0.
+\]
+故
+\[
+\boxed{
+\rho=l+A\cos\left(\sqrt{\frac{k}{m}}t+\varphi_1\right)
+},
+\]
+\[
+\boxed{
+\theta=B\cos\left(\sqrt{\frac{g}{l}}t+\varphi_2\right)
+},
+\qquad
+l=l_0+\frac{mg}{k}.
+\]
+径向小振动频率为 $\sqrt{k/m}$，摆角小振动频率为 $\sqrt{g/l}$。
+\end{solution}
