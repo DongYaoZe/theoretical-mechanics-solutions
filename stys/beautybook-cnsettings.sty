@@ -47,26 +47,19 @@
 }
 \newtheorem*{remark}{\textbf{注意}}
 
-% 大学物理习题专用环境。直接使用 keytheorems 原生接口，避免兼容层在
-% TeX Live 2025 上生成未初始化的 QED-prefoot 内部变量。
-\newkeytheoremstyle{physics-exercise-style}{
-  headfont=\normalfont\sffamily\bfseries,
-  bodyfont=\normalfont,
-  headpunct={},
-  spaceabove=0pt,
-  spacebelow=0pt
-}
-\newkeytheorem{exercise}[
-  name=习题,
-  numberwithin=chapter,
-  style=physics-exercise-style
-]
-\tcolorboxenvironment{exercise}{
-  enhanced jigsaw,breakable,frame hidden,boxrule=0pt,
-  left=2.5mm,right=2.5mm,top=2.5pt,bottom=2.5pt,
-  colback=DarkGreen!5!white,
-  borderline west={1.2mm}{0mm}{DarkGreen!85!black},
-  before skip=5pt,after skip=5pt
+% 习题环境刻意不使用 keytheorems/tcolorbox：TeX Live 2026 的
+% keytheorems 内部 QED-prefoot 接口发生变化，而题面中又包含 figure 浮动体；
+% 纯段落环境既保持稳定编号和 \label/\ref，又允许题图正常浮动。
+\newcounter{exercise}[chapter]
+\renewcommand{\theexercise}{\thechapter.\arabic{exercise}}
+\providecommand*{\exerciseautorefname}{习题}
+\newenvironment{exercise}{%
+  \par\addvspace{5pt}%
+  \refstepcounter{exercise}%
+  \noindent\textcolor{DarkGreen!85!black}{\rule{1.2mm}{1.15em}}\hspace{2mm}%
+  {\sffamily\bfseries 习题\ \theexercise}\quad\ignorespaces
+}{%
+  \par\addvspace{5pt}%
 }
 % 每章开头保留原书书末的奇数题简答，作为核对索引而不是本书的详细解答。
 % 单独成框可避免这些裸题号被误读为正文残片，也便于在出现原书勘误时区分两个层级。
