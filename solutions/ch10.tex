@@ -1,1 +1,28 @@
-\placeholderchapter{非线性力学初步}{10.1--10.7}{solutions/ch10.tex}
+\chapter{非线性力学初步}
+\begin{oddanswers}
+\textbf{答案 10.1：} 运动方程为
+\[
+m\left(1+\frac{x^2}{4a^2}\right)\ddot x+\frac{mx\dot x^2}{4a^2}-m\omega^2x+\frac{mgx}{2a}=0.
+\]
+原点在 $\omega<\sqrt{g/(2a)}$ 时为椭圆点，反之为双曲点。
+
+\textbf{答案 10.2：} 平衡点为 $(0,0)$；$\varepsilon>0$ 时该平衡点不稳定。
+
+\textbf{答案 10.3：} 按教材 §5.1 初始条件作数值积分，得到两摆角的相图。
+
+\textbf{答案 10.4：} 不动点为 $x=0$ 以及三个二重不动点 $x\approx0.1599,0.5144,0.9563$，稳定性按线性化判定。
+
+\textbf{答案 10.5：} 由变换 $u=-(v^2+v_x)$ 将 KdV 方程化为修正的 KdV 方程。
+
+\textbf{答案 10.6：} 修正 KdV 方程的两个守恒流和守恒密度见原书答案页 468。
+
+\textbf{答案 10.7：} 代入 $u(x,t)=2\alpha\,\mathrm{sech}[2\alpha(x-4\beta t)]\exp\{2i[\beta x+(\alpha^2-\beta^2)t]\}$ 可直接验证非线性薛定谔方程。
+\end{oddanswers}
+
+\begin{exercise}\label{ex:10.1}轴为竖直面、顶点在下的抛物线形金属丝以角速度 $\omega$ 绕轴转动，光滑小环在金属丝上滑动。求运动方程及平衡点稳定性。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:10.2}范德波摄子的动力学微分方程为 $m\ddot x-\varepsilon(1-x^2)\dot x+m\omega_0^2x=f\cos\omega_Dt$，讨论平衡点及数值轨线。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:10.3}分别给出双摆在指定初始条件下的庞加莱截面。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:10.4}用数值计算确定逻辑斯谛映射 $F_3(x)=F(F(F(x)))$ 在 $\mu=1+\sqrt8$ 时的不动点及稳定性。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:10.5}证明由变换 $u=-(v^2+v_x)$ 从 KdV 方程可得到修正的 KdV 方程。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:10.6}试写出修正 KdV 方程的两个守恒流和密度。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:10.7}验证非线性薛定谔方程的单孤子解。\end{exercise}\begin{solution}\end{solution}
