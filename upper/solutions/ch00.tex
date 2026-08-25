@@ -1,0 +1,796 @@
+\chapter*{微积分初步}
+\addcontentsline{toc}{chapter}{微积分初步}
+
+\begin{exercise}[0.1]\label{ex:u:0.1}
+求下列函数的导数：
+\begin{enumerate}
+\item $y=x^2+3x-1$；
+\item $y=5\sin(3x+1)$；
+\item $y=\dfrac{x}{1+x^2}$；
+\item $y=\dfrac{(x^2+a^2)^2}{\sqrt{x}}$；
+\item $y=\tan\dfrac{x}{2}$；
+\item $y=\dfrac{\sin x}{x^2}$；
+\item $y=\dfrac{x}{\sqrt{x^2+1}}$；
+\item $y=[\ln(1-x)]^2$；
+\item $y=\ln\cos\dfrac{1}{x}$；
+\item $y=\sqrt{x+\sqrt{x}}$；
+\item $y=x\sin x\ln x$；
+\item $y=\dfrac{\sin t}{1+\cos t}$；
+\item $y=\ln\tan x$；
+\item $y=\ln\dfrac{a+x}{a-x}$；
+\item $y=\ln\!\left(x+\sqrt{1+x^2}\right)$；
+\item $y=\ln\!\sin\dfrac{x}{a}+\arcsin\sqrt{x}$；
+\item $y=\arccos\dfrac{2}{x}$；
+\item $y=e^{-x}\cos 3x$；
+\item $y=(\arcsin x)^2$；
+\item $y=\sqrt{x+\sqrt{x+\sqrt{x}}}$。
+\end{enumerate}
+\end{exercise}
+\begin{solution}
+逐项应用基本求导公式、乘积法则、商法则和链式法则。
+\begin{enumerate}
+\item
+\[
+y'=2x+3,
+\qquad \boxed{y'=2x+3}.
+\]
+
+\item
+\[
+y'=5\cos(3x+1)\cdot 3,
+\qquad \boxed{y'=15\cos(3x+1)}.
+\]
+
+\item
+\[
+y'=\frac{(1+x^2)-2x^2}{(1+x^2)^2},
+\qquad \boxed{y'=\frac{1-x^2}{(1+x^2)^2}}.
+\]
+
+\item 写成 $y=(x^2+a^2)^2x^{-1/2}$，则
+\[
+\begin{aligned}
+y'&=4x(x^2+a^2)x^{-1/2}
+-\frac12(x^2+a^2)^2x^{-3/2}\\
+&=\frac{(7x^2-a^2)(x^2+a^2)}{2x\sqrt{x}}.
+\end{aligned}
+\]
+故
+\[
+\boxed{y'=\frac{(7x^2-a^2)(x^2+a^2)}{2x\sqrt{x}}}.
+\]
+
+\item
+\[
+y'=\frac12\sec^2\frac{x}{2},
+\qquad \boxed{y'=\frac{1}{2\cos^2(x/2)}}.
+\]
+
+\item
+\[
+y'=\frac{x\cos x-2\sin x}{x^3},
+\qquad \boxed{y'=\frac{x\cos x-2\sin x}{x^3}}.
+\]
+
+\item
+\[
+y'=(x^2+1)^{-1/2}-x^2(x^2+1)^{-3/2},
+\qquad \boxed{y'=\frac{1}{(x^2+1)^{3/2}}}.
+\]
+
+\item
+\[
+y'=2\ln(1-x)\frac{-1}{1-x},
+\qquad \boxed{y'=\frac{2\ln(1-x)}{x-1}}.
+\]
+
+\item
+\[
+y'=\frac{-\sin(1/x)}{\cos(1/x)}\left(-\frac1{x^2}\right),
+\qquad \boxed{y'=\frac{1}{x^2}\tan\frac1x}.
+\]
+
+\item
+\[
+y'=\frac{1+\dfrac{1}{2\sqrt{x}}}{2\sqrt{x+\sqrt{x}}},
+\qquad
+\boxed{y'=\frac{2\sqrt{x}+1}{4\sqrt{x}\sqrt{x+\sqrt{x}}}}.
+\]
+
+\item
+\[
+\begin{aligned}
+y'&=(\sin x+x\cos x)\ln x+x\sin x\frac1x\\
+&=\sin x\ln x+x\cos x\ln x+\sin x.
+\end{aligned}
+\]
+故
+\[
+\boxed{y'=\sin x\ln x+x\cos x\ln x+\sin x}.
+\]
+
+\item 对 $t$ 求导，
+\[
+\frac{\mathrm dy}{\mathrm dt}
+=\frac{\cos t(1+\cos t)+\sin^2t}{(1+\cos t)^2}
+=\frac1{1+\cos t},
+\]
+所以
+\[
+\boxed{\frac{\mathrm dy}{\mathrm dt}=\frac1{1+\cos t}}.
+\]
+
+\item
+\[
+y'=\frac{\sec^2x}{\tan x}
+=\frac1{\sin x\cos x},
+\qquad \boxed{y'=\frac{2}{\sin2x}}.
+\]
+
+\item
+\[
+y'=\frac1{a+x}+\frac1{a-x},
+\qquad \boxed{y'=\frac{2a}{a^2-x^2}}.
+\]
+
+\item
+\[
+\begin{aligned}
+y'&=\frac{1+x/\sqrt{1+x^2}}{x+\sqrt{1+x^2}}\\
+&=\frac1{\sqrt{1+x^2}}.
+\end{aligned}
+\]
+故
+\[
+\boxed{y'=\frac1{\sqrt{1+x^2}}}.
+\]
+
+\item
+\[
+\frac{\mathrm d}{\mathrm dx}\ln\!\sin\frac{x}{a}
+=\frac1a\cot\frac{x}{a},
+\qquad
+\frac{\mathrm d}{\mathrm dx}\arcsin\sqrt{x}
+=\frac1{2\sqrt{x(1-x)}}.
+\]
+因此
+\[
+\boxed{y'=\frac1a\cot\frac{x}{a}+\frac1{2\sqrt{x-x^2}}}.
+\]
+
+\item 令 $u=2/x$，则
+\[
+y'=-\frac{u'}{\sqrt{1-u^2}}
+=\frac{2}{x^2\sqrt{1-4/x^2}},
+\]
+所以
+\[
+\boxed{y'=\frac{2}{x^2\sqrt{1-4/x^2}}}.
+\]
+在 $x>2$ 时也可写为 $2/[x\sqrt{x^2-4}]$。
+
+\item
+\[
+y'=-e^{-x}\cos3x-3e^{-x}\sin3x,
+\qquad
+\boxed{y'=-e^{-x}(\cos3x+3\sin3x)}.
+\]
+
+\item
+\[
+y'=2\arcsin x\cdot\frac1{\sqrt{1-x^2}},
+\qquad
+\boxed{y'=\frac{2\arcsin x}{\sqrt{1-x^2}}}.
+\]
+
+\item 令
+\[
+u=\sqrt{x},\qquad v=\sqrt{x+u},\qquad y=\sqrt{x+v}.
+\]
+则
+\[
+u'=\frac1{2\sqrt{x}},\qquad
+v'=\frac{1+u'}{2v},\qquad
+y'=\frac{1+v'}{2y}.
+\]
+代回得
+\[
+\boxed{
+y'=\frac{1}{2\sqrt{x+\sqrt{x+\sqrt{x}}}}
+\left[
+1+\frac{1+\dfrac1{2\sqrt{x}}}{2\sqrt{x+\sqrt{x}}}
+\right]}.
+\]
+\end{enumerate}
+\end{solution}
+
+\begin{exercise}[0.2]\label{ex:u:0.2}
+微分下列方程，并求出 $\mathrm dy/\mathrm dx$：
+\begin{enumerate}
+\item $x^2+y^2=a^2$；
+\item $x=a\cos\varphi,\ y=b\sin\varphi$；
+\item $x=a(\varphi-\sin\varphi),\ y=a(1-\cos\varphi)$；
+\item $x^3+y^3-3axy=0$；
+\item $x=at^2,\ y=bt^3$；
+\item $\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$；
+\item $x=a\cos^3\varphi,\ y=a\sin^3\varphi$；
+\item $x=\sqrt{1+t},\ y=\sqrt{1-t}$。
+\end{enumerate}
+\end{exercise}
+\begin{solution}
+\begin{enumerate}
+\item 对 $x$ 求导：
+\[
+2x+2y\frac{\mathrm dy}{\mathrm dx}=0,
+\qquad
+\boxed{\frac{\mathrm dy}{\mathrm dx}=-\frac{x}{y}}.
+\]
+
+\item 对参数 $\varphi$ 求导，
+\[
+\frac{\mathrm dx}{\mathrm d\varphi}=-a\sin\varphi,
+\qquad
+\frac{\mathrm dy}{\mathrm d\varphi}=b\cos\varphi.
+\]
+因此
+\[
+\boxed{\frac{\mathrm dy}{\mathrm dx}
+=-\frac ba\cot\varphi}.
+\]
+
+\item
+\[
+\frac{\mathrm dx}{\mathrm d\varphi}=a(1-\cos\varphi),
+\qquad
+\frac{\mathrm dy}{\mathrm d\varphi}=a\sin\varphi.
+\]
+所以
+\[
+\frac{\mathrm dy}{\mathrm dx}
+=\frac{\sin\varphi}{1-\cos\varphi}
+=\boxed{\cot\frac\varphi2}.
+\]
+
+\item 对 $x$ 求导：
+\[
+3x^2+3y^2y'-3a(y+xy')=0.
+\]
+整理得
+\[
+(y^2-ax)y'=ay-x^2,
+\qquad
+\boxed{y'=\frac{ay-x^2}{y^2-ax}}.
+\]
+
+\item
+\[
+\frac{\mathrm dx}{\mathrm dt}=2at,
+\qquad
+\frac{\mathrm dy}{\mathrm dt}=3bt^2,
+\]
+故
+\[
+\boxed{\frac{\mathrm dy}{\mathrm dx}=\frac{3b}{2a}t}.
+\]
+
+\item 隐式求导得
+\[
+\frac{2x}{a^2}+\frac{2y}{b^2}y'=0,
+\]
+从而
+\[
+\boxed{y'=-\frac{b^2x}{a^2y}}.
+\]
+在上半椭圆 $y=(b/a)\sqrt{a^2-x^2}$ 上，等价地
+\[
+y'=-\frac{bx}{a\sqrt{a^2-x^2}}.
+\]
+
+\item
+\[
+\frac{\mathrm dx}{\mathrm d\varphi}=-3a\cos^2\varphi\sin\varphi,
+\qquad
+\frac{\mathrm dy}{\mathrm d\varphi}=3a\sin^2\varphi\cos\varphi.
+\]
+所以
+\[
+\boxed{\frac{\mathrm dy}{\mathrm dx}=-\tan\varphi}.
+\]
+
+\item 因 $x=\sqrt{1+t},\ y=\sqrt{1-t}$，
+\[
+\frac{\mathrm dx}{\mathrm dt}=\frac1{2x},
+\qquad
+\frac{\mathrm dy}{\mathrm dt}=-\frac1{2y}.
+\]
+故
+\[
+\boxed{\frac{\mathrm dy}{\mathrm dx}=-\frac{x}{y}}.
+\]
+\end{enumerate}
+\end{solution}
+
+\begin{exercise}[0.3]\label{ex:u:0.3}
+求下列函数的二阶导数 $y''$：
+\begin{enumerate}
+\item $x=a\cos\varphi,\ y=b\sin\varphi$；
+\item $y=\dfrac{1}{x^3+1}$；
+\item $y=\tan x$；
+\item $y=\sin x\sin2x\sin3x$；
+\item $y=3x^4-4x^3+1$；
+\item $y=\sqrt{a^2-x^2}$；
+\item $y=\sin(x+y)$；
+\item 已知简谐运动中坐标 $x$ 与时间 $t$ 的关系为 $x=A\cos\omega t$，式中 $A,\omega$ 是常量，试求加速度与时间 $t$ 的关系，并验证
+\[
+\frac{\mathrm d^2x}{\mathrm dt^2}+\omega^2x=0.
+\]
+\end{enumerate}
+\end{exercise}
+\begin{solution}
+\begin{enumerate}
+\item 先求一阶导数：
+\[
+\frac{\mathrm dy}{\mathrm dx}
+=\frac{b\cos\varphi}{-a\sin\varphi}
+=-\frac ba\cot\varphi.
+\]
+再利用 $\mathrm d/\mathrm dx=(\mathrm d\varphi/\mathrm dx)\mathrm d/\mathrm d\varphi$，其中
+\[
+\frac{\mathrm d\varphi}{\mathrm dx}=-\frac1{a\sin\varphi},
+\]
+得到
+\[
+\boxed{y''=-\frac{b}{a^2\sin^3\varphi}}.
+\]
+
+\item
+\[
+y'=-\frac{3x^2}{(x^3+1)^2},
+\]
+故
+\[
+\begin{aligned}
+y''&=-\frac{6x}{(x^3+1)^2}
++\frac{18x^4}{(x^3+1)^3}\\
+&=\boxed{\frac{6x(2x^3-1)}{(x^3+1)^3}}.
+\end{aligned}
+\]
+
+\item
+\[
+y'=\sec^2x,
+\qquad
+y''=2\sec^2x\tan x,
+\]
+所以
+\[
+\boxed{y''=2\sin x\,\sec^3x}.
+\]
+
+\item 先化积为和：
+\[
+y=\frac14(\sin2x+\sin4x-\sin6x).
+\]
+连续求导两次，得
+\[
+\boxed{y''=-\sin2x-4\sin4x+9\sin6x}.
+\]
+
+\item
+\[
+y'=12x^3-12x^2,
+\qquad
+\boxed{y''=36x^2-24x}.
+\]
+
+\item
+\[
+y'=-x(a^2-x^2)^{-1/2},
+\]
+故
+\[
+\boxed{y''=-\frac{a^2}{(a^2-x^2)^{3/2}}}.
+\]
+
+\item 令 $u=x+y$。由 $y=\sin u$，
+\[
+y'=\cos u(1+y'),
+\]
+从而
+\[
+y'=\frac{\cos u}{1-\cos u},
+\qquad
+u'=1+y'=\frac1{1-\cos u}.
+\]
+于是
+\[
+y''=-\frac{\sin u}{(1-\cos u)^3}
+=\boxed{\frac{\sin(x+y)}{[\cos(x+y)-1]^3}}.
+\]
+
+\item
+\[
+\frac{\mathrm dx}{\mathrm dt}=-A\omega\sin\omega t,
+\qquad
+\frac{\mathrm d^2x}{\mathrm dt^2}=-A\omega^2\cos\omega t.
+\]
+因此加速度为
+\[
+\boxed{a(t)=-A\omega^2\cos\omega t=-\omega^2x}.
+\]
+代回立即有
+\[
+\boxed{\frac{\mathrm d^2x}{\mathrm dt^2}+\omega^2x=0}.
+\]
+\end{enumerate}
+\end{solution}
+
+\begin{exercise}[0.4]\label{ex:u:0.4}
+计算下列不定积分：
+\begin{enumerate}
+\item $\displaystyle \int(3-4x+3x^2)\,\mathrm dx$；
+\item $\displaystyle \int(a-bx^2)^3\,\mathrm dx$；
+\item $\displaystyle \int\frac{1}{x^3}\,\mathrm dx$；
+\item $\displaystyle \int x\sqrt{x}\,\mathrm dx$；
+\item $\displaystyle \int\frac{3x^2}{1+x^2}\,\mathrm dx$；
+\item $\displaystyle \int\frac{x^3-27}{x-3}\,\mathrm dx$；
+\item $\displaystyle \int\frac{3}{(1-2x)^2}\,\mathrm dx$；
+\item $\displaystyle \int\frac{1}{3x-5}\,\mathrm dx$；
+\item $\displaystyle \int\sin3x\,\mathrm dx$；
+\item $\displaystyle \int e^{-3x}\,\mathrm dx$；
+\item $\displaystyle \int\frac{1}{1+9x^2}\,\mathrm dx$；
+\item $\displaystyle \int\frac{x^2}{x^3+1}\,\mathrm dx$；
+\item $\displaystyle \int\sin3x\sin5x\,\mathrm dx$；
+\item $\displaystyle \int\cos^2x\,\mathrm dx$；
+\item $\displaystyle \int\cos^3x\,\mathrm dx$；
+\item $\displaystyle \int x\sin2x\,\mathrm dx$；
+\item $\displaystyle \int\ln^2x\,\mathrm dx$；
+\item $\displaystyle \int x^2(1+x)\,\mathrm dx$；
+\item $\displaystyle \int\ln x\,\mathrm dx$；
+\item $\displaystyle \int\arccos x\,\mathrm dx$；
+\item $\displaystyle \int xe^x\,\mathrm dx$；
+\item $\displaystyle \int x^2e^x\,\mathrm dx$；
+\item $\displaystyle \int x\ln x\,\mathrm dx$；
+\item $\displaystyle \int e^x\sin x\,\mathrm dx$。
+\end{enumerate}
+\end{exercise}
+\begin{solution}
+\begin{enumerate}
+\item 逐项积分：
+\[
+\boxed{3x-2x^2+x^3+C}.
+\]
+
+\item 展开
+\[
+(a-bx^2)^3=a^3-3a^2bx^2+3ab^2x^4-b^3x^6,
+\]
+故
+\[
+\boxed{a^3x-a^2bx^3+\frac35ab^2x^5-\frac17b^3x^7+C}.
+\]
+
+\item
+\[
+\int x^{-3}\,\mathrm dx
+=\boxed{-\frac1{2x^2}+C}.
+\]
+
+\item
+\[
+\int x^{3/2}\,\mathrm dx
+=\boxed{\frac25x^{5/2}+C}.
+\]
+
+\item 利用
+\[
+\frac{3x^2}{1+x^2}=3-\frac3{1+x^2},
+\]
+得
+\[
+\boxed{3x-3\arctan x+C}.
+\]
+
+\item 因
+\[
+x^3-27=(x-3)(x^2+3x+9),
+\]
+所以
+\[
+\boxed{\frac13x^3+\frac32x^2+9x+C}.
+\]
+
+\item 令 $u=1-2x$，则
+\[
+\int3u^{-2}\left(-\frac12\right)\mathrm du
+=\boxed{\frac{3}{2(1-2x)}+C}.
+\]
+
+\item
+\[
+\boxed{\frac13\ln|3x-5|+C}.
+\]
+
+\item
+\[
+\boxed{-\frac13\cos3x+C}.
+\]
+
+\item
+\[
+\boxed{-\frac13e^{-3x}+C}.
+\]
+
+\item 令 $u=3x$，则
+\[
+\boxed{\frac13\arctan3x+C}.
+\]
+
+\item 令 $u=x^3+1$，$\mathrm du=3x^2\,\mathrm dx$，得
+\[
+\boxed{\frac13\ln|x^3+1|+C}.
+\]
+
+\item 由
+\[
+\sin3x\sin5x=\frac12(\cos2x-\cos8x),
+\]
+得
+\[
+\boxed{\frac14\sin2x-\frac1{16}\sin8x+C}.
+\]
+
+\item 用 $\cos^2x=(1+\cos2x)/2$：
+\[
+\boxed{\frac x2+\frac14\sin2x+C}.
+\]
+
+\item 写成 $\cos^3x=(1-\sin^2x)\cos x$，令 $u=\sin x$，得
+\[
+\boxed{\sin x-\frac13\sin^3x+C}.
+\]
+
+\item 分部积分，取 $u=x$、$\mathrm dv=\sin2x\,\mathrm dx$：
+\[
+\boxed{-\frac12x\cos2x+\frac14\sin2x+C}.
+\]
+
+\item 分部积分：
+\[
+\int\ln^2x\,\mathrm dx=x\ln^2x-2\int\ln x\,\mathrm dx.
+\]
+再用 $\int\ln x\,\mathrm dx=x\ln x-x$，得
+\[
+\boxed{x\ln^2x-2x(\ln x-1)+C}.
+\]
+
+\item
+\[
+\int(x^2+x^3)\,\mathrm dx
+=\boxed{\frac13x^3+\frac14x^4+C}.
+\]
+
+\item 分部积分，取 $u=\ln x$、$\mathrm dv=\mathrm dx$：
+\[
+\boxed{x\ln x-x+C}.
+\]
+
+\item 分部积分，取 $u=\arccos x$、$\mathrm dv=\mathrm dx$：
+\[
+\int\arccos x\,\mathrm dx
+=x\arccos x+\int\frac{x}{\sqrt{1-x^2}}\,\mathrm dx,
+\]
+所以
+\[
+\boxed{x\arccos x-\sqrt{1-x^2}+C}.
+\]
+
+\item 分部积分得
+\[
+\int xe^x\,\mathrm dx=xe^x-e^x+C,
+\]
+故
+\[
+\boxed{e^x(x-1)+C}.
+\]
+
+\item 连续分部积分两次：
+\[
+\begin{aligned}
+\int x^2e^x\,\mathrm dx
+&=x^2e^x-2\int xe^x\,\mathrm dx\\
+&=e^x(x^2-2x+2)+C.
+\end{aligned}
+\]
+所以
+\[
+\boxed{e^x(x^2-2x+2)+C}.
+\]
+
+\item 分部积分，取 $u=\ln x$、$\mathrm dv=x\,\mathrm dx$：
+\[
+\boxed{\frac{x^2}{2}\ln x-\frac{x^2}{4}+C}.
+\]
+
+\item 设
+\[
+I=\int e^x\sin x\,\mathrm dx.
+\]
+两次分部积分得
+\[
+I=e^x\sin x-e^x\cos x-I,
+\]
+因此
+\[
+\boxed{I=\frac12e^x(\sin x-\cos x)+C}.
+\]
+\end{enumerate}
+\end{solution}
+
+\begin{exercise}[0.5]\label{ex:u:0.5}
+计算下列定积分：
+\begin{enumerate}
+\item $\displaystyle \int_0^1(3x^2-4x+1)\,\mathrm dx$；
+\item $\displaystyle \int_{-b}^{b}\frac{1}{x+a}\,\mathrm dx$；
+\item $\displaystyle \int_0^1\arccos x\,\mathrm dx$；
+\item $\displaystyle \int_{-2}^{1}\frac{\mathrm dx}{(11+5x)^3}$；
+\item $\displaystyle \int_{\pi/6}^{\pi/2}\cos^2u\,\mathrm du$；
+\item $\displaystyle \int_0^{\sqrt2}\sqrt{2-x^2}\,\mathrm dx$；
+\item $\displaystyle \int_0^\pi x\sin x\,\mathrm dx$；
+\item $\displaystyle \int_1^e x\ln x\,\mathrm dx$；
+\item $\displaystyle \int_0^1te^t\,\mathrm dt$；
+\item $\displaystyle \int_0^\pi x^3\sin x\,\mathrm dx$；
+\item 用定积分求圆 $x^2+y^2=R^2$ 的面积的 $1/4$，并和已知的圆面积结果对比；
+\item 求抛物线 $y^2=2px$ 和直线 $x=2p$ 所围的面积。
+\end{enumerate}
+\end{exercise}
+\begin{solution}
+\begin{enumerate}
+\item
+\[
+\int_0^1(3x^2-4x+1)\,\mathrm dx
+=[x^3-2x^2+x]_0^1=0,
+\]
+故
+\[
+\boxed{0}.
+\]
+
+\item
+\[
+\int_{-b}^{b}\frac{\mathrm dx}{x+a}
+=[\ln|x+a|]_{-b}^{b}
+=\boxed{\ln\left|\frac{a+b}{a-b}\right|}.
+\]
+若 $a>b>0$，绝对值可省去。
+
+\item 由上一题型中的原函数
+\[
+\int\arccos x\,\mathrm dx=x\arccos x-\sqrt{1-x^2},
+\]
+所以
+\[
+\int_0^1\arccos x\,\mathrm dx
+=[x\arccos x-\sqrt{1-x^2}]_0^1
+=\boxed{1}.
+\]
+
+\item
+\[
+\int\frac{\mathrm dx}{(11+5x)^3}
+=-\frac1{10(11+5x)^2}.
+\]
+于是
+\[
+\begin{aligned}
+\int_{-2}^{1}\frac{\mathrm dx}{(11+5x)^3}
+&=\left[-\frac1{10(11+5x)^2}\right]_{-2}^{1}\\
+&=\frac1{10}-\frac1{2560}
+=\boxed{\frac{51}{512}}.
+\end{aligned}
+\]
+
+\item 用 $\cos^2u=(1+\cos2u)/2$：
+\[
+\begin{aligned}
+\int_{\pi/6}^{\pi/2}\cos^2u\,\mathrm du
+&=\left[\frac u2+\frac14\sin2u\right]_{\pi/6}^{\pi/2}\\
+&=\boxed{\frac\pi6-\frac{\sqrt3}{8}}.
+\end{aligned}
+\]
+
+\item 曲线 $y=\sqrt{2-x^2}$ 是半径 $\sqrt2$ 的上半圆。积分区间 $0\le x\le\sqrt2$ 对应四分之一圆，因此
+\[
+\boxed{\int_0^{\sqrt2}\sqrt{2-x^2}\,\mathrm dx
+=\frac14\pi(\sqrt2)^2=\frac\pi2}.
+\]
+
+\item 分部积分：
+\[
+\begin{aligned}
+\int_0^\pi x\sin x\,\mathrm dx
+&=[-x\cos x]_0^\pi+\int_0^\pi\cos x\,\mathrm dx\\
+&=\pi.
+\end{aligned}
+\]
+故
+\[
+\boxed{\pi}.
+\]
+
+\item 原函数为
+\[
+\int x\ln x\,\mathrm dx
+=\frac{x^2}{2}\ln x-\frac{x^2}{4}.
+\]
+所以
+\[
+\begin{aligned}
+\int_1^e x\ln x\,\mathrm dx
+&=\left[\frac{x^2}{2}\ln x-\frac{x^2}{4}\right]_1^e\\
+&=\boxed{\frac{e^2+1}{4}}.
+\end{aligned}
+\]
+
+\item
+\[
+\int te^t\,\mathrm dt=e^t(t-1),
+\]
+故
+\[
+\int_0^1te^t\,\mathrm dt
+=[e^t(t-1)]_0^1
+=\boxed{1}.
+\]
+
+\item 分部积分两次：
+\[
+\begin{aligned}
+\int_0^\pi x^3\sin x\,\mathrm dx
+&=[-x^3\cos x]_0^\pi+3\int_0^\pi x^2\cos x\,\mathrm dx\\
+&=\pi^3-6\int_0^\pi x\sin x\,\mathrm dx\\
+&=\pi^3-6\pi.
+\end{aligned}
+\]
+因此
+\[
+\boxed{\int_0^\pi x^3\sin x\,\mathrm dx=\pi(\pi^2-6)}.
+\]
+
+\item 第一象限内 $y=\sqrt{R^2-x^2}$，故四分之一圆面积
+\[
+S_{1/4}=\int_0^R\sqrt{R^2-x^2}\,\mathrm dx.
+\]
+令 $x=R\sin\theta$，$\mathrm dx=R\cos\theta\,\mathrm d\theta$，则
+\[
+\begin{aligned}
+S_{1/4}
+&=R^2\int_0^{\pi/2}\cos^2\theta\,\mathrm d\theta\\
+&=R^2\frac\pi4.
+\end{aligned}
+\]
+所以
+\[
+\boxed{S_{1/4}=\frac\pi4R^2}.
+\]
+乘以 $4$ 得 $S=\pi R^2$，与圆面积公式相同。
+
+\item 抛物线的上下两支为
+\[
+y=\pm\sqrt{2px}.
+\]
+所围面积为
+\[
+\begin{aligned}
+S&=\int_0^{2p}\left(\sqrt{2px}-(-\sqrt{2px})\right)\,\mathrm dx\\
+&=2\sqrt{2p}\int_0^{2p}x^{1/2}\,\mathrm dx\\
+&=2\sqrt{2p}\cdot\frac23(2p)^{3/2}
+=\frac{16}{3}p^2.
+\end{aligned}
+\]
+因此
+\[
+\boxed{S=\frac{16}{3}p^2}.
+\]
+\end{enumerate}
+\end{solution}
