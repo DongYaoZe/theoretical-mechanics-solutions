@@ -42,7 +42,23 @@
 \begin{exercise}\label{ex:13.6}气压公式的推导中假定气体温度均匀，试改为多方指数关系并修订公式。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:13.7}圆柱形光滑玻璃筒内有顶棒，求顶棒所受压力。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:13.8}风正对一堵墙吹来，风速为 $20\,\mathrm{m/s}$，求风对墙的压强。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:13.9}图示沸腾水中使液速保持一定的装置，改变阀门高度可改变流速，说明其原理。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:13.9}图示沸腾水中使液速保持一定的装置，改变阀门高度可改变流速，说明其原理。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.68,>=Stealth]
+  \draw[thick] (-1.2,0)--(-1.2,2.3)--(1.2,2.3)--(1.2,0)--cycle;
+  \draw[blue!60!black,thick] (-1.15,0.35)--(1.15,0.35);
+  \draw[thick] (0,2.3)--(0,3.0);
+  \draw[thick] (0,3.0)..controls (0.8,3.35) and (1.2,3.35)..(1.2,3.0)--(1.2,1.15);
+  \draw[fill=gray!25] (1.05,1.05) rectangle (1.35,1.25);
+  \draw[->] (1.2,1.05)--(1.2,0.35) node[right] {$v$};
+  \draw[<->] (1.65,0.35)--(1.65,1.15) node[midway,right] {$h$};
+  \node at (0,1.15) {沸腾水};
+  \node[right] at (1.4,1.15) {阀门};
+\end{tikzpicture}
+\caption{习题 13.9 的恒速出流装置示意图}
+\end{figure}
+\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:13.10}灭火喷筒向上喷水，给定喷口截面和流量，求水柱在指定高度的截面。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:13.11}大水槽侧壁有一系列小孔，证明各孔射出的水到达地面的速率相等。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:13.12}大水槽截面积为 $S$，水面高度为 $H$，槽底有小孔，求全部漏光所需时间及漏去一半所需时间。\end{exercise}\begin{solution}\end{solution}
