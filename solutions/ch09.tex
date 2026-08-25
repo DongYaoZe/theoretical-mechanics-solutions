@@ -44,12 +44,423 @@
 \begin{exercise}\label{ex:9.7}验证正则变换的泊松括号关系。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:9.8}验证另一组正则变换和泊松括号关系。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:9.9}对谐振子作随时间旋转的正则变换，求变换后的哈密顿函数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.10}求给定正则变换的母函数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.11}运用哈密顿--雅可比方程研究重力场中的抛体问题。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.12}运用哈密顿--雅可比方程研究对称刚体的定点运动。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.13}三维谐振子三个方向的动量系数各不相同，求其频率。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.14}各向同性三维谐振子用作用量变量--角变量法求频率。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.15}证明单摆振幅不大时能量 $E=Jf$。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.16}试推导教材 §9.3 末尾的作用量表达式。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.17}质量为 $m$ 的质点在势场 $V(x,y,z)$ 中运动，写出哈密顿--雅可比方程并求作用量。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.18}质点在 $V=a/r-bz/r^3$ 中运动，求哈密顿主函数和特征函数。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:9.10}求给定正则变换的母函数。\end{exercise}\begin{solution}
+按原书题设，
+\[
+H=\frac12\left(Xq^2+2Yqp+Zp^2\right),\qquad XZ>Y^2.
+\]
+哈密顿方程为
+\[
+\dot q=Yq+Zp,\qquad \dot p=-Xq-Yp.
+\]
+再对第一式求导并代入第二式，得到
+\[
+\ddot q=Y\dot q+Z\dot p=-(XZ-Y^2)q.
+\]
+因此令
+\[
+\omega=\sqrt{XZ-Y^2},
+\]
+系统就是角频率为 $\omega$ 的简谐振动。
+
+在能量曲线 $H=E$ 上配方：
+\[
+2E=Z\left(p+\frac{Y}{Z}q\right)^2+\frac{\omega^2}{Z}q^2.
+\]
+作用量 $J=\oint p\,dq$ 等于闭合能量椭圆在 $(q,p)$ 平面围成的面积。平移剪切
+$p\mapsto p+Yq/Z$ 不改变面积，故
+\[
+J=\pi\sqrt{\frac{2EZ}{\omega^2}}\sqrt{\frac{2E}{Z}}
+ =\boxed{\frac{2\pi E}{\omega}}.
+\]
+
+最后按原书作变换 $q=\sqrt Z\,Q$。要使新哈密顿量成为
+\[
+K=\frac12P^2+\frac12\omega^2Q^2,
+\]
+必须取
+\[
+\boxed{P=\sqrt Z\,p+YQ
+      =\sqrt Z\,p+\frac{Y}{\sqrt Z}q}.
+\]
+于是
+\[
+Xq^2+2Yqp+Zp^2=P^2+(XZ-Y^2)Q^2,
+\]
+确实得到上述 $K$。依教材第二类记号的符号约定
+$q=-\partial U_2/\partial p$、$P=-\partial U_2/\partial Q$，积分得
+\[
+\boxed{U_2(p,Q)=-\sqrt Z\,pQ-\frac12YQ^2},
+\]
+与原书附录答案一致。
+\end{solution}
+\begin{exercise}\label{ex:9.11}运用哈密顿--雅可比方程研究重力场中的抛体问题。\end{exercise}\begin{solution}
+取 $z$ 轴竖直向上，忽略空气阻力，则
+\[
+H=\frac{p_x^2+p_y^2+p_z^2}{2m}+mgz.
+\]
+哈密顿--雅可比方程为
+\[
+\frac1{2m}\left[
+\left(\frac{\partial S}{\partial x}\right)^2+
+\left(\frac{\partial S}{\partial y}\right)^2+
+\left(\frac{\partial S}{\partial z}\right)^2\right]
++mgz+\frac{\partial S}{\partial t}=0.
+\]
+由于 $x,y,t$ 均可分离，令
+\[
+S=\alpha x+\beta y-Et+W(z),
+\]
+便有
+\[
+\left(W'\right)^2=2mE-\alpha^2-\beta^2-2m^2gz.
+\]
+取一支平方根并积分，可写成完整积分
+\[
+S=\alpha x+\beta y-Et
+-\frac{\left(2mE-\alpha^2-\beta^2-2m^2gz\right)^{3/2}}
+{3m^2g}.
+\]
+其中另一平方根分支只对应 $p_z$ 的相反方向。
+
+由 $p_i=\partial S/\partial q_i$，有
+\[
+p_x=\alpha,\qquad p_y=\beta,
+\qquad p_z=\sqrt{2mE-\alpha^2-\beta^2-2m^2gz}.
+\]
+再令对积分常数的偏导为新的常数。特别是
+\[
+\frac{\partial S}{\partial E}=-t-\frac{p_z}{mg}=\text{常数},
+\]
+所以
+\[
+p_z=p_{z0}-mgt.
+\]
+同理由 $\partial S/\partial\alpha$、$\partial S/\partial\beta$ 得
+\[
+x=x_0+\frac{p_{x0}}m t,\qquad
+y=y_0+\frac{p_{y0}}m t.
+\]
+最后由 $\dot z=p_z/m$ 积分，
+\[
+\boxed{z=z_0+\frac{p_{z0}}m t-\frac12gt^2}.
+\]
+因此哈密顿--雅可比法直接给出熟悉的抛物运动；消去 $t$ 后，任一竖直平面内的轨迹都是抛物线。
+\end{solution}
+\begin{exercise}\label{ex:9.12}运用哈密顿--雅可比方程研究对称刚体的定点运动。\end{exercise}\begin{solution}
+原书题面为“对称重刚体的定点运动”。设固定点到质心的距离为 $l$，质量为 $M$，主惯量
+$I_1=I_2=A$、$I_3=C$。取欧拉角 $(\varphi,\theta,\psi)$，并取势能
+$V=Mgl\cos\theta$；若把 $\theta$ 从相反的竖直方向量起，只需把该势能项反号，以下分离结构不变。
+
+哈密顿量可写成
+\[
+H=\frac{p_\theta^2}{2A}
+ +\frac{(p_\varphi-p_\psi\cos\theta)^2}{2A\sin^2\theta}
+ +\frac{p_\psi^2}{2C}+Mgl\cos\theta.
+\]
+$\varphi$、$\psi$ 都是循环坐标，因此取
+\[
+S=-Et+\alpha\varphi+\beta\psi+W(\theta).
+\]
+代入哈密顿--雅可比方程得到
+\[
+\left(\frac{dW}{d\theta}\right)^2=F(\theta),
+\]
+其中
+\[
+F(\theta)=2A\left(E-Mgl\cos\theta-\frac{\beta^2}{2C}\right)
+-\frac{(\alpha-\beta\cos\theta)^2}{\sin^2\theta}.
+\]
+故特征函数为
+\[
+W=\alpha\varphi+\beta\psi+
+\int^\theta\sqrt{F(u)}\,du,
+\]
+而主函数为 $S=W-Et$。常数 $\alpha=p_\varphi$ 是竖直方向角动量，
+$\beta=p_\psi$ 是刚体对称轴方向角动量。
+
+由完整积分对 $E,\alpha,\beta$ 求偏导即可得到三个运动积分。写成较直观的求积形式为
+\[
+t-t_0=\int_{\theta_0}^{\theta}\frac{A\,du}{\sqrt{F(u)}},
+\]
+\[
+\varphi-\varphi_0=\int_{\theta_0}^{\theta}
+\frac{\alpha-\beta\cos u}{\sin^2u\,\sqrt{F(u)}}\,du,
+\]
+以及
+\[
+\psi-\psi_0=\int_{\theta_0}^{\theta}
+\frac{A\beta/C-\cos u\,(\alpha-\beta\cos u)/\sin^2u}
+{\sqrt{F(u)}}\,du.
+\]
+允许的章动区间由 $F(\theta)\ge0$ 决定，转向点满足 $F(\theta)=0$；给定
+$(E,\alpha,\beta)$ 后，上述三个求积便完全确定章动、进动和自转。这就是哈密顿--雅可比法对对称重刚体定点运动的积分。
+\end{solution}
+\begin{exercise}\label{ex:9.13}三维谐振子三个方向的动量系数各不相同，求其频率。\end{exercise}\begin{solution}
+按原书题面，“各不相同”的是三个方向的劲度系数。设
+\[
+H=\sum_{i=1}^3\left(\frac{p_i^2}{2m}+\frac12k_iq_i^2\right),
+\qquad \omega_i=\sqrt{\frac{k_i}{m}}.
+\]
+三个方向彼此分离。令第 $i$ 个方向的能量为 $E_i$，则其相轨道是椭圆，作用量为
+\[
+J_i=\oint p_i\,dq_i=\frac{2\pi E_i}{\omega_i}.
+\]
+因而
+\[
+H=E=\sum_{i=1}^3\frac{\omega_i}{2\pi}J_i.
+\]
+作用量--角变量中每个角变量的周频率为
+\[
+f_i=\frac{\partial H}{\partial J_i}=\frac{\omega_i}{2\pi},
+\]
+所以相应的角频率为
+\[
+\boxed{\omega_1=\sqrt{\frac{k_1}{m}},\qquad
+\omega_2=\sqrt{\frac{k_2}{m}},\qquad
+\omega_3=\sqrt{\frac{k_3}{m}}}.
+\]
+这与原书附录答案一致。
+\end{solution}
+\begin{exercise}\label{ex:9.14}各向同性三维谐振子用作用量变量--角变量法求频率。\end{exercise}\begin{solution}
+记
+\[
+\omega_0=\sqrt{\frac{k}{m}}.
+\]
+先用直角坐标。三个方向分别有
+\[
+J_i=\oint p_i\,dq_i=\frac{2\pi E_i}{\omega_0},
+\]
+故
+\[
+H=\frac{\omega_0}{2\pi}(J_x+J_y+J_z).
+\]
+于是三个角变量的周频率都为
+\[
+f_x=f_y=f_z=\frac{\omega_0}{2\pi},
+\]
+即物理振动的角频率均为 $\omega_0$。
+
+再用球坐标。哈密顿量为
+\[
+H=\frac{p_r^2}{2m}
+ +\frac1{2mr^2}\left(p_\theta^2+\frac{p_\varphi^2}{\sin^2\theta}\right)
+ +\frac12m\omega_0^2r^2.
+\]
+取总角动量 $L$ 和 $z$ 分量 $L_z$ 为分离常数。对 $L_z\ge0$，三个作用量为
+\[
+J_\varphi=2\pi L_z,\qquad
+J_\theta=2\pi(L-L_z),
+\]
+\[
+J_r=2\int_{r_-}^{r_+}
+\sqrt{2mE-m^2\omega_0^2r^2-\frac{L^2}{r^2}}\,dr
+=\pi\left(\frac{E}{\omega_0}-L\right).
+\]
+若 $L_z<0$，只需把上式中的 $L_z$ 换成 $|L_z|$。消去 $L,L_z$ 得
+\[
+H=E=\frac{\omega_0}{2\pi}
+\left(2J_r+J_\theta+J_\varphi\right).
+\]
+因此
+\[
+f_r=\frac{\omega_0}{\pi}=2f_0,\qquad
+f_\theta=f_\varphi=\frac{\omega_0}{2\pi}=f_0,
+\qquad f_0=\frac{\omega_0}{2\pi}.
+\]
+径向坐标 $r$ 在一个笛卡尔振动周期内重复两次，所以径向角变量出现 $2f_0$ 并不矛盾；质点运动的基本物理角频率仍为
+\[
+\boxed{\omega_0=\sqrt{\frac{k}{m}}},
+\]
+与直角坐标所得结果及原书附录答案相同。
+\end{solution}
+\begin{exercise}\label{ex:9.15}证明单摆振幅不大时能量 $E=Jf$。\end{exercise}\begin{solution}
+摆长为 $l$、摆球质量为 $m$。小振幅时
+$\sin\theta\simeq\theta$，且把最低点势能取为零，则
+\[
+H=\frac{p_\theta^2}{2ml^2}+\frac12mgl\,\theta^2=E,
+\qquad p_\theta=ml^2\dot\theta.
+\]
+这正是一维简谐振子，
+\[
+\omega_0=\sqrt{\frac gl},\qquad
+f=\frac{\omega_0}{2\pi}.
+\]
+能量椭圆的两个半轴为
+\[
+\theta_{\max}=\sqrt{\frac{2E}{mgl}},\qquad
+p_{\max}=\sqrt{2ml^2E}.
+\]
+因此作用量就是椭圆面积
+\[
+J=\oint p_\theta\,d\theta
+=\pi\theta_{\max}p_{\max}
+=\frac{2\pi E}{\omega_0}.
+\]
+于是
+\[
+\boxed{E=J\frac{\omega_0}{2\pi}=Jf}.
+\]
+这里的小振幅条件正是把单摆势能二次化、从而把系统化为简谐振子的条件。
+\end{solution}
+\begin{exercise}\label{ex:9.16}试推导教材 §9.3 末尾的作用量表达式。\end{exercise}\begin{solution}
+教材 §9.3 末尾讨论三维库仑型引力势
+\[
+H=\frac1{2m}\left(p_r^2+\frac{p_\theta^2}{r^2}
++\frac{p_\varphi^2}{r^2\sin^2\theta}\right)-\frac{mk^2}{r},
+\qquad E<0.
+\]
+分离哈密顿--雅可比方程，可取
+\[
+W=C_3\varphi
++\int\sqrt{C_2^2-\frac{C_3^2}{\sin^2\theta}}\,d\theta
++\int\sqrt{2mE+\frac{2m^2k^2}{r}-\frac{C_2^2}{r^2}}\,dr.
+\]
+因此 $p_\varphi=C_3$，立即有
+\[
+\boxed{J_\varphi=\oint p_\varphi\,d\varphi=2\pi C_3}
+\]
+（若允许反向绕转，则写成 $2\pi|C_3|$）。
+
+对 $\theta$ 运动，两个转向点由
+$\sin\theta=|C_3|/C_2$ 决定，故
+\[
+J_\theta
+=2\int_{\theta_-}^{\theta_+}
+\sqrt{C_2^2-\frac{C_3^2}{\sin^2\theta}}\,d\theta.
+\]
+令 $u=\cos\theta$，作一次标准根式积分便得
+\[
+\boxed{J_\theta=2\pi(C_2-|C_3|)}.
+\]
+取教材所用 $C_3\ge0$ 的方向约定，即为
+$J_\theta=2\pi(C_2-C_3)$。
+
+径向作用量为
+\[
+J_r=2\int_{r_-}^{r_+}
+\sqrt{-2m|E|+\frac{2m^2k^2}{r}-\frac{C_2^2}{r^2}}\,dr.
+\]
+将根式写成
+\[
+\frac{\sqrt{2m|E|}}{r}
+\sqrt{(r-r_-)(r_+-r)},
+\]
+其中
+\[
+r_-+r_+=\frac{mk^2}{|E|},\qquad
+r_-r_+=\frac{C_2^2}{2m|E|}.
+\]
+利用
+\[
+\int_{r_-}^{r_+}\frac{\sqrt{(r-r_-)(r_+-r)}}{r}\,dr
+=\pi\left(\frac{r_-+r_+}{2}-\sqrt{r_-r_+}\right),
+\]
+得到
+\[
+\boxed{J_r=-2\pi C_2+\pi mk^2\sqrt{\frac{2m}{|E|}}}.
+\]
+三式正是教材 §9.3 末尾所列结果。进一步相加可消去分离常数：
+\[
+J_r+J_\theta+J_\varphi
+=\pi mk^2\sqrt{\frac{2m}{|E|}},
+\]
+从而
+\[
+E=-\frac{2\pi^2m^3k^4}{(J_r+J_\theta+J_\varphi)^2},
+\]
+也验证了教材随后给出的能量--作用量关系。
+\end{solution}
+\begin{exercise}\label{ex:9.17}质量为 $m$ 的质点在势场 $V(x,y,z)$ 中运动，写出哈密顿--雅可比方程并求作用量。\end{exercise}\begin{solution}
+系统的哈密顿量为
+\[
+H=\frac{p_x^2+p_y^2+p_z^2}{2m}+V(x,y,z),
+\]
+故哈密顿--雅可比方程是
+\[
+\boxed{
+\frac1{2m}\left[
+\left(\frac{\partial S}{\partial x}\right)^2+
+\left(\frac{\partial S}{\partial y}\right)^2+
+\left(\frac{\partial S}{\partial z}\right)^2\right]
++V(x,y,z)+\frac{\partial S}{\partial t}=0}.
+\]
+
+原书本题第二问是用该方程求 $V=0$ 时的运动规律。此时取完整积分
+\[
+S=\alpha x+\beta y+\gamma z
+-\frac{\alpha^2+\beta^2+\gamma^2}{2m}t.
+\]
+于是
+\[
+p_x=\alpha,\qquad p_y=\beta,\qquad p_z=\gamma
+\]
+均为常数。再由
+\[
+\frac{\partial S}{\partial\alpha}=C_x,\qquad
+\frac{\partial S}{\partial\beta}=C_y,\qquad
+\frac{\partial S}{\partial\gamma}=C_z
+\]
+得到
+\[
+x-\frac{\alpha}{m}t=C_x,\qquad
+ y-\frac{\beta}{m}t=C_y,\qquad
+ z-\frac{\gamma}{m}t=C_z.
+\]
+把常数改记为初始位置和速度，便有
+\[
+\boxed{x=x_0+v_xt,\qquad y=y_0+v_yt,\qquad z=z_0+v_zt},
+\]
+其中 $v_x=\alpha/m$、$v_y=\beta/m$、$v_z=\gamma/m$。即自由质点作匀速直线运动，与原书附录答案一致。
+\end{solution}
+\begin{exercise}\label{ex:9.18}质点在 $V=a/r-bz/r^3$ 中运动，求哈密顿主函数和特征函数。\end{exercise}\begin{solution}
+原书扫描题面实际为
+\[
+V=\frac{a}{r^2}-\frac{bz}{r^3},
+\]
+而不是仓库题面中的 $a/r-bz/r^3$。以下按原书求解。用球坐标
+$z=r\cos\theta$，势能成为
+\[
+V=\frac{a-b\cos\theta}{r^2}.
+\]
+哈密顿量为
+\[
+H=\frac1{2m}\left[p_r^2+\frac{p_\theta^2}{r^2}
++\frac{p_\varphi^2}{r^2\sin^2\theta}\right]
++\frac{a-b\cos\theta}{r^2}.
+\]
+势场不显含时间，令
+\[
+S=-Et+W(r,\theta,\varphi).
+\]
+对应的定态哈密顿--雅可比方程为
+\[
+\left(\frac{\partial W}{\partial r}\right)^2
++\frac1{r^2}\left(\frac{\partial W}{\partial\theta}\right)^2
++\frac1{r^2\sin^2\theta}
+\left(\frac{\partial W}{\partial\varphi}\right)^2
++\frac{2m(a-b\cos\theta)}{r^2}=2mE.
+\]
+$\varphi$ 为循环坐标，取
+$\partial W/\partial\varphi=C_3$。两边乘以 $r^2$ 后分离 $r$ 与 $\theta$，引入常数 $C_2$：
+\[
+r^2\left(\frac{dW_r}{dr}\right)^2=2mEr^2-C_2,
+\]
+\[
+\left(\frac{dW_\theta}{d\theta}\right)^2
+=C_2+2mb\cos\theta-\frac{C_3^2}{\sin^2\theta}-2ma.
+\]
+所以特征函数可写成
+\[
+\boxed{
+W=C_3\varphi
++\int\sqrt{2mE-\frac{C_2}{r^2}}\,dr
++\int\sqrt{C_2+2mb\cos\theta
+-\frac{C_3^2}{\sin^2\theta}-2ma}\,d\theta }.
+\]
+因此哈密顿主函数为
+\[
+\boxed{S=-Et+W}.
+\]
+这里 $E$ 为总能量，$C_2,C_3$ 为分离常数；结果与原书附录所列积分形式一致。
+\end{solution}
