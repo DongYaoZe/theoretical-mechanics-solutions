@@ -36,19 +36,6 @@
 \newcommand{\tens}[1]{\bm{\mathsf{#1}}}
 \renewcommand{\dd}{\mathop{}\!\mathrm{d}}
 \renewcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
-\newcommand{\placeholderchapter}[3]{%
-  \chapter{#1}
-  \begin{center}
-    \fbox{\parbox{0.88\textwidth}{\centering
-      本章习题目录已建立，范围为 #2。题面与答案尚未迁移；后续须对照原书附录逐题人工校对。}}
-  \end{center}
-  \section*{迁移状态}
-  \begin{itemize}
-    \item 原书题号范围：#2；
-    \item 模板文件：\texttt{#3}；
-    \item 当前状态：仅目录占位，未录入题面与解答。
-  \end{itemize}
-}
 
 \begin{document}
 \thispagestyle{empty}
