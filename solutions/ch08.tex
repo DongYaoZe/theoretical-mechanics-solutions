@@ -21,12 +21,48 @@ x=C_1(\theta-\sin\theta)+C_2,\qquad y=C_1(1-\cos\theta)-\frac{v_0^2}{2g}.
 \textbf{答案 8.9：} 由最小作用量原理写出匀强重力场中的轨道方程。
 \end{oddanswers}
 
-\begin{exercise}\label{ex:8.1}研究初速为零的捷线问题，并研究初速 $v_0\ne0$ 的捷线问题。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:8.1}研究初速为零的捷线问题，并研究初速 $v_0\ne0$ 的捷线问题。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (-2.1,1.25) .. controls (-1.3,-0.8) and (0.8,-0.8) .. (2.0,1.25);
+  \fill (-2.1,1.25) circle (0.06) (2.0,1.25) circle (0.06);
+  \draw[->] (-1.2,0.45)--(-0.95,-0.1) node[right] {$g$};
+  \node at (0,-1.1) {捷线};
+\end{tikzpicture}
+\caption{习题 8.1 的捷线示意图}
+\end{figure}
+\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:8.2}试求平面上给定两点之间的最短路径。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:8.3}试求球面上给定两点之间的最短路径。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:8.3}试求球面上给定两点之间的最短路径。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (0,0) circle (1.35);
+  \draw[thick] (-1.0,0.9) arc (138:42:1.28 and 0.55);
+  \fill (-0.95,0.72) circle (0.07) node[left] {$A$};
+  \fill (0.95,-0.72) circle (0.07) node[right] {$B$};
+  \draw[red!70!black,thick] (-0.95,0.72) arc (138:-42:1.28 and 0.55);
+  \node at (0,-1.62) {大圆弧};
+\end{tikzpicture}
+\caption{习题 8.3 的球面最短路径示意图}
+\end{figure}
+\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:8.4}应用光学中的费马原理研究光线在 $xy$ 平面上的传播，已知折射率 $n$ 比氏坐标 $y$。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:8.5}在 $xy$ 平面上给定两点，试用曲线把两点相连，使连线绕 $x$ 轴旋转形成的曲面面积最小。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:8.6}试用哈密顿原理研究有心力问题。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:8.7}试由哈密顿原理直接导出复摆的运动微分方程。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:8.8}在给定两点之间挂一段均质重绳，求绳在平衡时的形状。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:8.8}在给定两点之间挂一段均质重绳，求绳在平衡时的形状。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (-1.8,1.25)--(-1.8,0.3) (1.8,1.25)--(1.8,0.3);
+  \fill (-1.8,1.25) circle (0.06) (1.8,1.25) circle (0.06);
+  \draw[red!70!black,thick] (-1.8,1.25) .. controls (-1.0,-0.4) and (1.0,-0.4) .. (1.8,1.25);
+  \draw[->] (0,0.2)--(0,-0.35) node[right] {$g$};
+  \node at (0,-0.85) {悬链线};
+\end{tikzpicture}
+\caption{习题 8.8 的均质重绳示意图}
+\end{figure}
+\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:8.9}根据雅可比最小作用量原理，求质量为 $m$ 的质点在均匀重力场中的运动轨道。\end{exercise}\begin{solution}\end{solution}
