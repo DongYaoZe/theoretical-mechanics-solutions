@@ -223,6 +223,22 @@ h=R(1+\cos\alpha)+\frac R2\cos\alpha,\qquad \alpha=45^\circ.
 \begin{exercise}\label{ex:1.10}
 在半径为 $R$ 的光滑圆槽内放进两个光滑圆柱，两柱的半径都是 $r$，但重量分别为 $P_1$ 和 $P_2$。试求两柱平衡时的角 $\varphi$，并求两柱对槽的压力。
 
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (0,0) circle (2.1);
+  \draw[fill=gray!20] (-0.72,-0.86) circle (0.52);
+  \draw[fill=gray!20] (0.72,-0.86) circle (0.52);
+  \draw[dashed] (0,0)--(-0.72,-0.86) (0,0)--(0.72,-0.86);
+  \draw[<->] (0.12,0.06)--(0.72,-0.86) node[midway,right] {$R-r$};
+  \draw[->] (-0.72,-0.86)--(-0.72,-1.65) node[below] {$P_1$};
+  \draw[->] (0.72,-0.86)--(0.72,-1.65) node[below] {$P_2$};
+  \draw (0.35,-0.45) arc (55:125:0.42);
+  \node at (0,-0.27) {$\varphi$};
+\end{tikzpicture}
+\caption{习题 1.10 的圆槽与两圆柱示意图}
+\end{figure}
+
 \end{exercise}
 \begin{solution}
 \end{solution}
@@ -271,6 +287,22 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \begin{exercise}\label{ex:1.17}
 光滑三棱柱放在光滑水平桌面上。不可伸长的绳绕过棱柱的轻滑轮，两端各系着质量为 $m_1$ 和 $m_2$ 的物体，这两物体分别在棱柱的两个光滑斜面上。求解两物体和棱柱的运动情况。
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.7,>=Stealth]
+  \draw[thick,fill=gray!10] (-2.2,0)--(0,2.0)--(2.2,0)--cycle;
+  \draw[thick] (0,2.0) circle (0.18);
+  \draw[thick] (-1.35,0.78) rectangle (-0.95,1.18);
+  \draw[thick] (0.95,0.78) rectangle (1.35,1.18);
+  \node at (-1.15,0.98) {$m_1$};
+  \node at (1.15,0.98) {$m_2$};
+  \draw[thick] (-1.15,1.18)--(0,2.18)--(1.15,1.18);
+  \draw[->] (-1.15,0.98)--(-1.15,0.25) node[below] {$m_1g$};
+  \draw[->] (1.15,0.98)--(1.15,0.25) node[below] {$m_2g$};
+\end{tikzpicture}
+\caption{习题 1.17 的三棱柱与绳系示意图}
+\end{figure}
 
 \end{exercise}
 \begin{solution}
