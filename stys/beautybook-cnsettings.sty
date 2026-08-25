@@ -53,11 +53,11 @@
 \newcounter{exercise}[chapter]
 \renewcommand{\theexercise}{\thechapter.\arabic{exercise}}
 \providecommand*{\exerciseautorefname}{习题}
-\newenvironment{exercise}{%
+\newenvironment{exercise}[1][]{%
   \par\addvspace{5pt}%
   \refstepcounter{exercise}%
   \noindent\textcolor{DarkGreen!85!black}{\rule{1.2mm}{1.15em}}\hspace{2mm}%
-  {\sffamily\bfseries 习题\ \theexercise}\quad\ignorespaces
+  {\sffamily\bfseries 习题\ \if\relax\detokenize{#1}\relax\theexercise\else#1\fi}\quad\ignorespaces
 }{%
   \par\addvspace{5pt}%
 }
