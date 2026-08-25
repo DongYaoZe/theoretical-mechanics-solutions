@@ -81,7 +81,20 @@
 \caption{习题 6.6 的轴承示意图}
 \end{figure}
 \end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.7}两个匀质圆柱分别绕平行自身轴旋转并互相接触，求达到稳定状态后的最终角速度。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:6.7}两个匀质圆柱分别绕平行自身轴旋转并互相接触，求达到稳定状态后的最终角速度。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick,fill=gray!18] (-0.9,0) circle (0.85);
+  \draw[thick,fill=gray!18] (0.9,0) circle (0.85);
+  \draw[->] (-0.9,0)--(-0.9,0.8) node[left] {$\omega_1$};
+  \draw[->] (0.9,0)--(0.9,-0.8) node[right] {$\omega_2$};
+  \draw[dashed] (-0.05,-1.1)--(-0.05,1.1);
+  \node at (0,-1.35) {接触处无滑动};
+\end{tikzpicture}
+\caption{习题 6.7 的接触圆柱示意图}
+\end{figure}
+\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.8}水平力作用于立方体上表面，求使立方体不滑动所需的最小摩擦系数和力。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.9}矩形匀质薄板绕一边摆动，求摆动周期。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.10}匀质长方形薄板绕对角线转动，求顶点轴承所受作用力。\end{exercise}\begin{solution}\end{solution}
@@ -120,7 +133,22 @@
 \end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.17}梯子从光滑地面和墙面滑下，求上端离开墙面的位置。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.18}粗糙半球形碗内小球从碗边滚下，求经过碗底的速度。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.19}粗糙半圆柱上小球从最高点滚下，求脱离圆柱的位置。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:6.19}粗糙半圆柱上小球从最高点滚下，求脱离圆柱的位置。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (-1.8,0) arc (180:360:1.8 and 1.15);
+  \draw[dashed] (0,0)--(0,-1.15);
+  \fill (0,0.35) circle (0.11);
+  \draw[->] (0,0.35)--(0.75,0.05) node[right] {$v$};
+  \draw[->] (0,0.35)--(0,-0.3) node[left] {$mg$};
+  \draw[<->] (0.2,-1.15)--(1.8,-1.15) node[midway,below] {$R$};
+  \draw (0.3,-0.25) arc (-50:-15:0.38);
+  \node at (0.65,-0.3) {$\theta$};
+\end{tikzpicture}
+\caption{习题 6.19 的半圆柱滚动小球示意图}
+\end{figure}
+\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.20}按拉格朗日方式求解教材 §6.3 中例 2、例 3，并求例 3 的小振动解。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.21}轮船飞轮绕水平轴转动，轮船沿曲率半径为 $R$ 的航线运动，求两轴承上的动反作用力。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:6.22}证明对称刚体无外力矩定点运动中角动量和角速度的进动关系。\end{exercise}\begin{solution}\end{solution}
