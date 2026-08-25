@@ -1,0 +1,1201 @@
+\chapter{质点运动学}
+
+\begin{exercise}[1.1]\label{ex:u:1.1}
+小球从竖直标尺的零点无初速地自由落下，用照相机拍摄小球下落情况。在底片上，小球的路径呈现为从 $n_1$ 毫米刻度到 $n_2$ 毫米刻度的一段直线。求拍摄时的曝光时间。
+\end{exercise}
+\begin{solution}
+自由落体从零点、零初速开始，取向下为正，有
+\[
+x=\frac12gt^2,
+\qquad
+ t=\sqrt{\frac{2x}{g}}.
+\]
+小球到达 $n_1\,\mathrm{mm}$ 与 $n_2\,\mathrm{mm}$ 刻度的时刻分别为
+\[
+t_1=\sqrt{\frac{2n_1\times10^{-3}}{g}},
+\qquad
+t_2=\sqrt{\frac{2n_2\times10^{-3}}{g}}.
+\]
+故曝光时间就是两时刻之差。取 $g=9.8\,\mathrm{m/s^2}$，
+\[
+\boxed{\Delta t
+=\sqrt{\frac{2}{9.8\times10^3}}
+\left(\sqrt{n_2}-\sqrt{n_1}\right)\,\mathrm{s}}.
+\]
+\end{solution}
+
+\begin{exercise}[1.2]\label{ex:u:1.2}
+电车停在十字路口。绿灯一亮，电车立刻以 $2\,\mathrm{m/s^2}$ 的匀加速开动。在其启动时恰有一卡车以 $10\,\mathrm{m/s}$ 的匀速追上并驶过。问电车将在何处追上卡车？
+\end{exercise}
+\begin{solution}
+以绿灯亮时两车所在处为原点，电车的位移为
+\[
+x_1=\frac12(2)t^2=t^2,
+\]
+卡车的位移为
+\[
+x_2=10t.
+\]
+再次相遇时 $x_1=x_2$。除去 $t=0$ 的初始相遇，得
+\[
+t=10\,\mathrm{s},
+\qquad
+x=10t=100\,\mathrm{m}.
+\]
+因此
+\[
+\boxed{x=100\,\mathrm{m}}.
+\]
+\end{solution}
+
+\begin{exercise}[1.3]\label{ex:u:1.3}
+在刹车作用下，汽车通过某段 $10\,\mathrm{m}$ 长度用了 $2.2\,\mathrm{s}$，而通过紧接的 $10\,\mathrm{m}$ 长度所用时间延长为 $3\,\mathrm{s}$。设汽车速度的减慢是均匀的，求汽车的加速度。
+\end{exercise}
+\begin{solution}
+设汽车进入第一段时的速度为 $u$，加速度为常量 $a<0$。第一段满足
+\[
+10=2.2u+\frac12a(2.2)^2.
+\]
+从第一段起点到第二段终点共走 $20\,\mathrm{m}$，历时 $5.2\,\mathrm{s}$，故
+\[
+20=5.2u+\frac12a(5.2)^2.
+\]
+由第一式
+\[
+u=\frac{10}{2.2}-1.1a.
+\]
+代入第二式，得到
+\[
+20=\frac{260}{11}+7.8a,
+\]
+从而
+\[
+a\approx-0.466\,\mathrm{m/s^2}.
+\]
+即
+\[
+\boxed{a\approx-0.47\,\mathrm{m/s^2}}.
+\]
+\end{solution}
+
+\begin{exercise}[1.4]\label{ex:u:1.4}
+雪橇无初速地从 $A$ 点匀加速滑下斜坡 $AB$，随后沿水平面匀减速运动到 $C$ 点停止。已知 $AB$ 长 $s_1$，$BC$ 长 $s_2$，并且已知从 $A$ 到 $C$ 总共用时间 $T$。求雪橇在斜坡上的加速度与在 $BC$ 上的减速度。
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_1_4.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设雪橇到达 $B$ 点的速度为 $v$，在 $AB$ 与 $BC$ 上所用时间分别为 $t_1,t_2$。两段都是匀变速运动，故
+\[
+s_1=\frac12vt_1,
+\qquad
+s_2=\frac12vt_2.
+\]
+于是
+\[
+T=t_1+t_2=\frac{2(s_1+s_2)}{v},
+\qquad
+v=\frac{2(s_1+s_2)}{T}.
+\]
+斜坡上的加速度
+\[
+a_1=\frac{v}{t_1}=\frac{v^2}{2s_1},
+\]
+水平段上的加速度
+\[
+a_2=-\frac{v}{t_2}=-\frac{v^2}{2s_2}.
+\]
+故
+\[
+\boxed{a_1=\frac{2(s_1+s_2)^2}{s_1T^2},
+\qquad
+a_2=-\frac{2(s_1+s_2)^2}{s_2T^2}}.
+\]
+\end{solution}
+
+\begin{exercise}[1.5]\label{ex:u:1.5}
+在高出地面 $14.7\,\mathrm{m}$ 的 $A$ 处以初速 $v_0=9.8\,\mathrm{m/s}$ 向上抛出一物体，物体上升到最高点 $B$ 处然后落到地面 $C$ 处，求物体到达最高点 $B$ 的时间和距离 $AB$，落地时间和落地速度。\quad(i) 取 $C$ 点为坐标原点，$x$ 轴向上为正；\quad(ii) 取 $A$ 点为原点，$x$ 轴向下为正。
+\end{exercise}
+\begin{solution}
+(i) 以 $C$ 为原点、向上为正。初始位置 $x_0=14.7\,\mathrm{m}$，
+\[
+x=14.7+9.8t-4.9t^2,
+\qquad
+v=9.8-9.8t.
+\]
+最高点满足 $v=0$，所以
+\[
+t_B=1\,\mathrm{s},
+\qquad
+x_B=19.6\,\mathrm{m},
+\]
+故
+\[
+AB=x_B-x_0=4.9\,\mathrm{m}.
+\]
+落地时 $x=0$，即
+\[
+14.7+9.8t-4.9t^2=0,
+\]
+取正根得 $t_C=3\,\mathrm{s}$。此时
+\[
+v_C=9.8-9.8\times3=-19.6\,\mathrm{m/s}.
+\]
+
+(ii) 以 $A$ 为原点、向下为正，则
+\[
+x=-9.8t+4.9t^2,
+\qquad
+v=-9.8+9.8t.
+\]
+最高点仍有 $t_B=1\,\mathrm{s}$，此时 $x_B=-4.9\,\mathrm{m}$；地面为 $x=14.7\,\mathrm{m}$，代入同样得到 $t_C=3\,\mathrm{s}$，且 $v_C=19.6\,\mathrm{m/s}$，方向向下。
+
+因此
+\[
+\boxed{t_B=1\,\mathrm{s},\quad AB=4.9\,\mathrm{m},\quad
+t_C=3\,\mathrm{s},\quad |v_C|=19.6\,\mathrm{m/s}}.
+\]
+\end{solution}
+
+\begin{exercise}[1.6]\label{ex:u:1.6}
+一人用绳子拉着小车快速前进。小车位于高出绳端 $h$ 的平台上。人的速度 $v_0$ 不变，求小车的速度与加速度。（可用人走过的路程 $s$ 表出。）
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_1_6.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设人的手到滑轮正下方的水平距离为 $s$，则斜绳段长度为
+\[
+\ell=\sqrt{s^2+h^2}.
+\]
+若小车到滑轮的水平绳长为 $q$，绳长不变给出
+\[
+q+\ell=\mathrm{const}.
+\]
+又因为 $\dot s=v_0$，所以
+\[
+\dot q=-\dot\ell
+=-\frac{s}{\sqrt{s^2+h^2}}v_0.
+\]
+小车速率即 $|\dot q|$，因此
+\[
+v=\frac{s v_0}{\sqrt{s^2+h^2}}.
+\]
+再对时间求导，
+\[
+a=\frac{\mathrm d v}{\mathrm dt}
+=v_0\frac{\mathrm d}{\mathrm ds}
+\left(\frac{s v_0}{\sqrt{s^2+h^2}}\right)
+=\frac{v_0^2h^2}{(s^2+h^2)^{3/2}}.
+\]
+故
+\[
+\boxed{v=\frac{s v_0}{\sqrt{s^2+h^2}},
+\qquad
+a=\frac{v_0^2h^2}{(s^2+h^2)^{3/2}}}.
+\]
+其中小车速度也正好等于人的速度 $v_0$ 在手中那一段绳方向上的投影。
+\end{solution}
+
+\begin{exercise}[1.7]\label{ex:u:1.7}
+路灯距地面高度为 $h$。身高 $l$ 的人以匀速 $v_0$ 在路上行走。求人影中头顶的移动速度，并求影长增长的速率。
+\end{exercise}
+\begin{solution}
+设人离灯柱的水平距离为 $x$，影子顶端离灯柱的距离为 $X$。由相似三角形
+\[
+\frac{X}{h}=\frac{X-x}{l}.
+\]
+解得
+\[
+X=\frac{h}{h-l}x,
+\qquad
+X-x=\frac{l}{h-l}x.
+\]
+由于 $\dot x=v_0$，故影子顶端的速度为
+\[
+\dot X=\frac{h}{h-l}v_0,
+\]
+影长的增长率为
+\[
+\frac{\mathrm d}{\mathrm dt}(X-x)
+=\frac{l}{h-l}v_0.
+\]
+因此
+\[
+\boxed{v_{\rm tip}=\frac{hv_0}{h-l},
+\qquad
+\dot L=\frac{lv_0}{h-l}}.
+\]
+\end{solution}
+
+\begin{exercise}[1.8]\label{ex:u:1.8}
+细杆 $OL$ 绕 $O$ 点以匀角速 $\omega$ 转动，并推动小环 $C$ 在固定的钢丝 $AB$ 上滑动。图中的 $l$ 为已知，试利用 $\varphi$ 或 $s$ 表出小环的速度与加速度。
+\begin{center}
+  \includegraphics[width=.40\linewidth]{upper/figures/original_fig_1_8.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+由几何关系
+\[
+s=l\tan\varphi.
+\]
+杆作匀角速转动，$\dot\varphi=\omega$，于是
+\[
+v=\dot s=l\omega\sec^2\varphi.
+\]
+又由 $\sec^2\varphi=1+\tan^2\varphi=(l^2+s^2)/l^2$，可写为
+\[
+v=\frac{\omega(l^2+s^2)}{l}.
+\]
+再求导，
+\[
+a=2l\omega^2\sec^2\varphi\tan\varphi
+=\frac{2\omega^2s(l^2+s^2)}{l^2}.
+\]
+故
+\[
+\boxed{v=l\omega\sec^2\varphi
+=\frac{\omega(l^2+s^2)}{l},
+\qquad
+a=2l\omega^2\sec^2\varphi\tan\varphi
+=\frac{2\omega^2s(l^2+s^2)}{l^2}}.
+\]
+\end{solution}
+
+\begin{exercise}[1.9]\label{ex:u:1.9}
+内燃机曲柄 $OA$ 以匀角速 $\omega$ 转动，通过连杆 $AB$ 带动活塞在汽缸中往返运动。已知 $OA=r$，$AB=l$，试利用变角 $\varphi$ 求活塞的速度。
+\begin{center}
+  \includegraphics[width=.46\linewidth]{upper/figures/original_fig_1_9.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取活塞运动方向为 $x$ 轴，并以 $\varphi$ 表示曲柄 $OA$ 与该轴的夹角。由几何关系，活塞位置可写成
+\[
+x=r\cos\varphi+\sqrt{l^2-r^2\sin^2\varphi}.
+\]
+曲柄匀速转动，$\dot\varphi=\omega$。因此
+\[
+\begin{aligned}
+v&=\dot x\\
+&=-r\omega\sin\varphi
+-\frac{r^2\omega\sin\varphi\cos\varphi}
+{\sqrt{l^2-r^2\sin^2\varphi}}.
+\end{aligned}
+\]
+整理为
+\[
+\boxed{v=-r\omega
+\left(1+\frac{r\cos\varphi}{\sqrt{l^2-r^2\sin^2\varphi}}\right)
+\sin\varphi}.
+\]
+正负号表示相对于所取 $x$ 正方向的运动方向。
+\end{solution}
+
+\begin{exercise}[1.10]\label{ex:u:1.10}
+物体在很深的矿井中下落时，其加速度正比于物体到地心的距离。求物体无初速下落深度 $s$ 所需时间及当时的速度，若地球半径 $R=6400\,\mathrm{km}$，$s=1000\,\mathrm{m}$。
+\end{exercise}
+\begin{solution}
+设从地面向下量的深度为 $x$，则物体到地心的距离为 $R-x$。在地面处加速度为 $g$，故
+\[
+\ddot x=g\frac{R-x}{R}.
+\]
+令 $y=R-x$，则
+\[
+\ddot y+\frac{g}{R}y=0.
+\]
+初始条件是 $y(0)=R$、$\dot y(0)=0$，因此
+\[
+y=R\cos\left(\sqrt{\frac gR}\,t\right),
+\]
+即
+\[
+x=R\left[1-\cos\left(\sqrt{\frac gR}\,t\right)\right].
+\]
+令 $x=s$，得到
+\[
+t=\sqrt{\frac Rg}\arccos\frac{R-s}{R}.
+\]
+又
+\[
+v=\dot x=\sqrt{Rg}\,
+\sin\left(\sqrt{\frac gR}\,t\right).
+\]
+利用 $\cos=(R-s)/R$，可化为
+\[
+v^2=Rg\left[1-\left(1-\frac{s}{R}\right)^2\right]
+=sg\left(2-\frac{s}{R}\right).
+\]
+故
+\[
+\boxed{t=\sqrt{\frac Rg}\arccos\frac{R-s}{R},
+\qquad
+v=\sqrt{sg\left(2-\frac{s}{R}\right)}}.
+\]
+代入 $R=6.4\times10^6\,\mathrm{m}$、$s=10^3\,\mathrm{m}$，得
+\[
+\boxed{t\approx14.29\,\mathrm{s},\qquad v\approx1.40\times10^2\,\mathrm{m/s}}.
+\]
+\end{solution}
+
+\begin{exercise}[1.11]\label{ex:u:1.11}
+一根不可伸长的绳绕过 $A$、$B$ 两个定滑轮，绳的两端分别悬挂着物体 1 与 2。在绳上 $C$ 点又悬挂物体 3。三个物体都在竖直方向运动，已知物体 1 的速度 $v_1$，利用 $a,b,c$ 求物体 2 与 3 的速度。
+\begin{center}
+  \includegraphics[width=.47\linewidth]{upper/figures/original_fig_1_11.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取竖直向下为正。点 $C$ 到两滑轮的水平距离分别为 $a,b$，竖直距离为 $c$。由于 $C$ 是绳上的固定点，从物体 1 到 $C$ 的绳长不变，因此
+\[
+y_1+\sqrt{a^2+c^2}=\mathrm{const}.
+\]
+对时间求导，
+\[
+v_1+\frac{c}{\sqrt{a^2+c^2}}v_3=0,
+\]
+所以
+\[
+v_3=-\frac{\sqrt{a^2+c^2}}{c}v_1.
+\]
+同理，从 $C$ 到物体 2 的绳长也不变，
+\[
+y_2+\sqrt{b^2+c^2}=\mathrm{const},
+\]
+从而
+\[
+v_2+\frac{c}{\sqrt{b^2+c^2}}v_3=0.
+\]
+代入 $v_3$，得到
+\[
+\boxed{v_2=\sqrt{\frac{a^2+c^2}{b^2+c^2}}\,v_1,
+\qquad
+v_3=-\frac{\sqrt{a^2+c^2}}{c}\,v_1}.
+\]
+负号表示物体 3 与所取向下正方向相反。
+\end{solution}
+
+\begin{exercise}[1.12]\label{ex:u:1.12}
+已知速度 $v$ 与时间 $t$ 的关系如图所示。试作图表明加速度 $a$ 与 $t$ 的关系、坐标 $x$ 与 $t$ 的关系。
+\begin{center}
+  \includegraphics[width=.46\linewidth]{upper/figures/original_fig_1_12.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取 $x(0)=0$。由速度图直接求斜率可得
+\[
+a(t)=
+\begin{cases}
+1,&0<t<1,\\
+0,&1<t<3,\\
+-1,&3<t<4,\\
+0,&4<t<6,\\
+1,&6<t<7,\\
+0,&7<t<9,\\
+-1,&9<t<10,\\
+0,&t>10,
+\end{cases}
+\quad \mathrm{m/s^2}.
+\]
+速度的分段表达式为
+\[
+v(t)=
+\begin{cases}
+t,&0\le t\le1,\\
+1,&1\le t\le3,\\
+4-t,&3\le t\le4,\\
+0,&4\le t\le6,\\
+t-6,&6\le t\le7,\\
+1,&7\le t\le9,\\
+10-t,&9\le t\le10,\\
+0,&t\ge10.
+\end{cases}
+\]
+逐段积分并要求 $x$ 连续，得
+\[
+x(t)=
+\begin{cases}
+\frac12t^2,&0\le t\le1,\\
+t-\frac12,&1\le t\le3,\\
+\frac52+(t-3)-\frac12(t-3)^2,&3\le t\le4,\\
+3,&4\le t\le6,\\
+3+\frac12(t-6)^2,&6\le t\le7,\\
+t-\frac72,&7\le t\le9,\\
+\frac{11}{2}+(t-9)-\frac12(t-9)^2,&9\le t\le10,\\
+6,&t\ge10.
+\end{cases}
+\]
+这两个分段式即给出了所要求的 $a-t$ 图与 $x-t$ 图；其中 $x(t)$ 在 $t=4\sim6$ 与 $t\ge10$ 为水平线。
+\end{solution}
+
+\begin{exercise}[1.13]\label{ex:u:1.13}
+已知加速度 $a$ 与时间 $t$ 的关系如图所示。试作图表明速度 $v$ 与 $t$ 的关系、坐标 $x$ 与 $t$ 的关系。
+\begin{center}
+  \includegraphics[width=.70\linewidth]{upper/figures/original_fig_1_13.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取 $v(0)=0$、$x(0)=0$。
+
+(i) 图中
+\[
+a=
+\begin{cases}
+1,&0<t<2,\\
+0,&2<t<4,\\
+1,&4<t<6,\\
+0,&t>6.
+\end{cases}
+\]
+因此
+\[
+v=
+\begin{cases}
+t,&0\le t\le2,\\
+2,&2\le t\le4,\\
+t-2,&4\le t\le6,\\
+4,&t\ge6,
+\end{cases}
+\]
+并且
+\[
+x=
+\begin{cases}
+\frac12t^2,&0\le t\le2,\\
+2+2(t-2),&2\le t\le4,\\
+6+2(t-4)+\frac12(t-4)^2,&4\le t\le6,\\
+12+4(t-6),&t\ge6.
+\end{cases}
+\]
+
+(ii) 第一段 $0\le t\le1$ 有 $a=t$；以后每个长度为 $2\,\mathrm{s}$ 的区间内，加速度由 $-1$ 线性增至 $1$。于是
+\[
+v(t)=
+\begin{cases}
+\frac12t^2,&0\le t\le1,\\
+\frac12(t-2)^2,&1\le t\le3,\\
+\frac12(t-4)^2,&3\le t\le5,\\
+\frac12(t-6)^2,&5\le t\le7.
+\end{cases}
+\]
+再积分得
+\[
+x(t)=
+\begin{cases}
+\frac16t^3,&0\le t\le1,\\
+\frac13+\frac16(t-2)^3,&1\le t\le3,\\
+\frac23+\frac16(t-4)^3,&3\le t\le5,\\
+1+\frac16(t-6)^3,&5\le t\le7.
+\end{cases}
+\]
+这些表达式给出的曲线与原书答案图一致：速度始终非负，在 $t=2,4,6$ 处降到零，而位移始终单调增加。
+\end{solution}
+
+\begin{exercise}[2.1]\label{ex:u:2.1}
+汽车以速度 $v_1$ 在雨中行驶。雨滴落下的速度 $v_2$ 偏于竖直方向之前 $\theta$ 角。问车后的一卷行李是否被打湿？
+\begin{center}
+  \includegraphics[width=.46\linewidth]{upper/figures/original_fig_2_1.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+在汽车参考系中，雨滴相对于汽车的水平分速度为
+\[
+v_{x,\mathrm{rel}}=v_1-v_2\sin\theta,
+\]
+竖直向下分速度为
+\[
+v_{y,\mathrm{rel}}=v_2\cos\theta.
+\]
+因此雨滴相对汽车轨迹的水平、竖直位移之比为
+\[
+\frac{\Delta x}{\Delta y}
+=\frac{v_1-v_2\sin\theta}{v_2\cos\theta}.
+\]
+图中行李的水平宽度为 $l$、受车顶遮挡的竖直高度为 $h$。若雨滴在下降 $h$ 以前的相对水平位移大于 $l$，就越过行李而不会打湿它。故
+\[
+\boxed{
+\begin{array}{ll}
+\displaystyle \frac lh<\frac{v_1-v_2\sin\theta}{v_2\cos\theta},&\text{行李不会被打湿},\\[1.2ex]
+\displaystyle \frac lh>\frac{v_1-v_2\sin\theta}{v_2\cos\theta},&\text{行李会被打湿}.
+\end{array}}
+\]
+等号对应雨滴恰好掠过临界边缘。
+\end{solution}
+
+\begin{exercise}[2.2]\label{ex:u:2.2}
+在宽广的海面上，舰只可以任意航行。$A$ 舰以全速 $v_0$ 沿既定的直线急驰，$B$ 舰则以全速 $v_1$ 急追 $A$ 舰。试作图表明 $B$ 舰应向什么方向航行，才得以恰恰追及 $A$ 舰。
+\begin{center}
+  \includegraphics[width=.38\linewidth]{upper/figures/original_fig_2_2.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+以 $A$ 舰为参考系。此时 $A$ 静止，而 $B$ 的相对速度为
+\[
+\vec v_{BA}=\vec v_1-\vec v_0.
+\]
+要使两舰相遇，$B$ 在这个参考系中的速度方向必须始终指向 $A$，也就是
+\[
+\boxed{\vec v_1-\vec v_0\parallel\overrightarrow{BA},
+\quad \text{方向由 }B\text{ 指向 }A}.
+\]
+作图时先在 $B$ 点沿 $BA$ 方向画相对速度，再与 $\vec v_0$ 作速度平行四边形；合矢量就是 $B$ 应取的航向 $\vec v_1$。若以 $\hat n$ 表示从 $B$ 指向 $A$ 的单位矢量，则也可写成
+\[
+\vec v_1=\vec v_0+u\hat n,
+\]
+其中 $u>0$ 由 $|\vec v_1|=v_1$ 决定。
+\end{solution}
+
+\begin{exercise}[2.3]\label{ex:u:2.3}
+细长棒 $AB$ 与 $CD$ 分别以垂直于自身的速度 $v_1$ 与 $v_2$ 移动，求交点 $M$ 的速度 $v$。
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_2_3.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设两棒夹角为 $\theta$。取 $x$ 轴沿 $AB$，$y$ 轴垂直 $AB$。交点 $M$ 必须留在棒 $AB$ 上，所以它在 $AB$ 法线方向的速度分量等于棒的法向速度：
+\[
+v_y=v_1.
+\]
+棒 $CD$ 的单位法向量可取
+\[
+\vec n_2=(-\sin\theta,\cos\theta).
+\]
+交点沿此法线方向的速度分量必须等于 $v_2$，故
+\[
+-v_x\sin\theta+v_1\cos\theta=v_2.
+\]
+于是
+\[
+v_x=\frac{v_1\cos\theta-v_2}{\sin\theta}.
+\]
+因此
+\[
+\begin{aligned}
+v^2&=v_x^2+v_y^2\\
+&=\frac{v_1^2+v_2^2-2v_1v_2\cos\theta}{\sin^2\theta}.
+\end{aligned}
+\]
+故
+\[
+\boxed{v=\frac{\sqrt{v_1^2+v_2^2-2v_1v_2\cos\theta}}{|\sin\theta|}}.
+\]
+在图示 $0<\theta<\pi$ 时可直接写分母为 $\sin\theta$。
+\end{solution}
+
+\begin{exercise}[2.4]\label{ex:u:2.4}
+求质点在各瞬时的坐标、速度或加速度，并求质点的轨道。已知
+\[
+\begin{array}{ll}
+\text{(i)}&x=15t^2,\quad y=4-20t^2;\\
+\text{(ii)}&x=a\cos\omega t,\quad y=b\sin\omega t;\\
+\text{(iii)}&x=ae^{kt},\quad \dot y=-bk e^{-kt},\quad y|_{t=0}=b;\\
+\text{(iv)}&\dot x=-a\omega\sin\omega t,\quad x|_{t=0}=a,\quad y=b\sin\omega t;\\
+\text{(v)}&x=2\cos3t,\quad y=2\sin3t,\quad \dot z=4,\quad z|_{t=0}=0.
+\end{array}
+\]
+其中 $a,b,\omega,k$ 均为正值常量。
+\end{exercise}
+\begin{solution}
+(i)
+\[
+\dot x=30t,\quad \dot y=-40t,
+\qquad
+\ddot x=30,\quad \ddot y=-40.
+\]
+由 $t^2=x/15$ 消去 $t$，
+\[
+\boxed{4x+3y-12=0}.
+\]
+
+(ii)
+\[
+\dot x=-a\omega\sin\omega t,
+\qquad
+\dot y=b\omega\cos\omega t,
+\]
+\[
+\ddot x=-a\omega^2\cos\omega t,
+\qquad
+\ddot y=-b\omega^2\sin\omega t.
+\]
+轨道为
+\[
+\boxed{\frac{x^2}{a^2}+\frac{y^2}{b^2}=1}.
+\]
+
+(iii)
+由 $\dot y=-bke^{-kt}$ 与 $y(0)=b$ 积分得
+\[
+y=be^{-kt}.
+\]
+于是
+\[
+\dot x=ak e^{kt},
+\qquad
+\dot y=-bk e^{-kt},
+\]
+\[
+\ddot x=ak^2e^{kt},
+\qquad
+\ddot y=bk^2e^{-kt}.
+\]
+相乘消去 $t$，得
+\[
+\boxed{xy=ab}.
+\]
+
+(iv) 对 $\dot x$ 积分，并利用 $x(0)=a$，
+\[
+x=a\cos\omega t.
+\]
+因此本题的坐标、速度、加速度及轨道与 (ii) 相同：
+\[
+\boxed{\frac{x^2}{a^2}+\frac{y^2}{b^2}=1}.
+\]
+
+(v) 由 $\dot z=4$、$z(0)=0$ 得 $z=4t$。因此
+\[
+\vec v=(-6\sin3t,\ 6\cos3t,\ 4),
+\]
+\[
+\vec a=(-18\cos3t,\ -18\sin3t,\ 0).
+\]
+又有
+\[
+x^2+y^2=4,
+\qquad
+\arg(x+iy)=3t=\frac34z.
+\]
+故轨道是一条绕 $z$ 轴的螺旋线，
+\[
+\boxed{x^2+y^2=4,
+\qquad
+\theta=\frac34z}.
+\]
+\end{solution}
+
+\begin{exercise}[2.5]\label{ex:u:2.5}
+有一栅栏式结构，由长为 $l$ 的杆 $OA_1,OB_1,CA_4,CB_4$ 以及长为 $2l$ 的杆 $A_1B_2,B_1A_2,A_2B_3,B_2A_3,A_3B_4,B_3A_4$ 铰合而成。$C$ 点由 $O$ 出发沿 $x$ 轴运动。求 $A_1,A_2,A_3,A_4$ 的轨迹。
+\begin{center}
+  \includegraphics[width=.58\linewidth]{upper/figures/original_fig_2_5.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+由于各菱形机构全等，设短杆与 $x$ 轴的锐角为 $\theta$。则第 $n$ 个上顶点 $A_n$ 的坐标为
+\[
+x_n=(2n-1)l\cos\theta,
+\qquad
+y_n=l\sin\theta,
+\qquad n=1,2,3,4.
+\]
+消去 $\theta$，
+\[
+\frac{x_n^2}{(2n-1)^2l^2}+\frac{y_n^2}{l^2}
+=\cos^2\theta+\sin^2\theta=1.
+\]
+因此
+\[
+\boxed{\frac{x^2}{(2n-1)^2l^2}+\frac{y^2}{l^2}=1,
+\qquad n=1,2,3,4}.
+\]
+即四个点分别沿长半轴 $(2n-1)l$、短半轴 $l$ 的椭圆弧运动。
+\end{solution}
+
+\begin{exercise}[2.6]\label{ex:u:2.6}
+椭圆规的 $AB$ 杆上 $A,B$ 两点分别沿 $Oy$ 槽、$Ox$ 槽移动。试证明杆上任意一点 $C$ 的轨迹为椭圆。如 $A$ 以匀速 $v_0$ 运动，求 $B,C$ 的速度。
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_2_6.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+先证明轨迹。设 $AB=L$，
+\[
+A=(0,y_A),\qquad B=(x_B,0),
+\]
+则
+\[
+x_B^2+y_A^2=L^2.
+\]
+若杆上某点 $C$ 满足 $C=A+\lambda(B-A)$，则
+\[
+x_C=\lambda x_B,
+\qquad
+y_C=(1-\lambda)y_A.
+\]
+所以
+\[
+\boxed{
+\frac{x_C^2}{(\lambda L)^2}
++\frac{y_C^2}{[(1-\lambda)L]^2}=1},
+\]
+故任意固定于杆上的点都描出椭圆。
+
+按图记 $AB=l_1$、$BC=l_2$，$C$ 位于 $B$ 的延长线上。于是
+\[
+x_C=\frac{l_1+l_2}{l_1}x_B,
+\qquad
+y_C=-\frac{l_2}{l_1}y_A,
+\]
+从而
+\[
+\frac{x_C^2}{(l_1+l_2)^2}+\frac{y_C^2}{l_2^2}=1.
+\]
+
+图示中 $A$ 以速率 $v_0$ 向下运动，即 $\dot y_A=-v_0$。由
+\[
+x_B^2+y_A^2=l_1^2
+\]
+求导得
+\[
+x_B\dot x_B+y_A\dot y_A=0,
+\]
+故
+\[
+\dot x_B=\frac{v_0y_A}{x_B},
+\qquad
+\dot y_B=0.
+\]
+再由 $C$ 的坐标关系，
+\[
+\dot x_C=\frac{l_1+l_2}{l_1}\dot x_B
+=\frac{v_0y_A(l_1+l_2)}{x_Bl_1},
+\]
+\[
+\dot y_C=\frac{v_0l_2}{l_1}.
+\]
+因此
+\[
+\boxed{
+\vec v_B=\left(\frac{v_0y_A}{x_B},0\right),
+\qquad
+\vec v_C=\left(
+\frac{v_0y_A(l_1+l_2)}{x_Bl_1},
+\frac{v_0l_2}{l_1}
+\right)}.
+\]
+\end{solution}
+
+\begin{exercise}[2.7]\label{ex:u:2.7}
+细杆 $AC$ 穿过套管，套管可绕通过 $B$ 点垂直于图面的固定轴转动。杆的一端 $A$ 以匀速 $v_0$ 沿地面运动，$AM=BD=l$，求杆上 $M$ 点的轨迹、速度、加速度。（可用 $\varphi$ 表出。）
+\begin{center}
+  \includegraphics[width=.46\linewidth]{upper/figures/original_fig_2_7.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取 $D$ 为原点，地面为 $x$ 轴，竖直向上为 $y$ 轴。由于固定套管点 $B=(0,l)$，直杆与地面夹角为 $\varphi$，故
+\[
+A=(l\cot\varphi,0).
+\]
+从 $A$ 沿杆向 $B$ 方向取 $AM=l$，有
+\[
+x_M=l\cot\varphi-l\cos\varphi,
+\qquad
+y_M=l\sin\varphi.
+\]
+令 $y=y_M$，由 $\sin\varphi=y/l$ 消去 $\varphi$，可得
+\[
+\boxed{(y-l)^2(y^2-l^2)+x^2y^2=0}.
+\]
+
+又因为 $A$ 沿 $+x$ 方向匀速运动，
+\[
+\frac{\mathrm d}{\mathrm dt}(l\cot\varphi)=v_0,
+\]
+故
+\[
+\dot\varphi=-\frac{v_0}{l}\sin^2\varphi.
+\]
+由 $M$ 的坐标求导，
+\[
+v_x=v_0(1-\sin^3\varphi),
+\qquad
+v_y=-v_0\sin^2\varphi\cos\varphi.
+\]
+因此速率为
+\[
+\boxed{v_M=v_0\sqrt{1-2\sin^3\varphi+\sin^4\varphi}}.
+\]
+
+再求导，得到
+\[
+a_x=\frac{3v_0^2}{l}\sin^4\varphi\cos\varphi,
+\]
+\[
+a_y=\frac{v_0^2}{l}\sin^3\varphi(2-3\sin^2\varphi).
+\]
+于是加速度大小
+\[
+\boxed{a_M=\frac{v_0^2}{l}\sin^3\varphi
+\sqrt{1+3\cos^2\varphi}}.
+\]
+\end{solution}
+
+\begin{exercise}[2.8]\label{ex:u:2.8}
+求质点在各瞬时的坐标、速度、加速度，并求质点的轨道。已知
+\[
+\begin{array}{ll}
+\text{(i)}&\rho=a_1t,\quad \varphi=a_2/t;\\
+\text{(ii)}&\rho=e^{a_1t},\quad \dot\varphi=a_2,\quad \varphi|_{t=0}=0;\\
+\text{(iii)}&\dot\varphi=\text{常量 }\omega_0,\quad \text{速率 }v=\text{常量 }v_0,\quad \rho|_{\varphi=0}=0;\\
+\text{(iv)}&\text{径向速度 }v_\rho=\text{常量 }a_2,\quad \text{掠面速度 }\dot S=\frac12a_1\rho;\\
+\text{(v)}&\text{直角坐标 }y=a_1t,\quad \text{极角 }\varphi=a_2t.
+\end{array}
+\]
+其中 $a_1,a_2$ 均为正值常量。
+\end{exercise}
+\begin{solution}
+极坐标中的速度、加速度分量为
+\[
+v_\rho=\dot\rho,
+\qquad
+v_\varphi=\rho\dot\varphi,
+\]
+\[
+a_\rho=\ddot\rho-\rho\dot\varphi^2,
+\qquad
+a_\varphi=\rho\ddot\varphi+2\dot\rho\dot\varphi.
+\]
+
+(i) 有
+\[
+\dot\rho=a_1,
+\qquad
+\dot\varphi=-\frac{a_2}{t^2}.
+\]
+故
+\[
+v=a_1\frac{\sqrt{t^2+a_2^2}}{t},
+\qquad
+\tan\angle(\vec v,\vec e_\rho)=-\frac{a_2}{t}.
+\]
+加速度只有径向分量，
+\[
+a_\rho=-\frac{a_1a_2^2}{t^3},
+\qquad a_\varphi=0,
+\]
+所以
+\[
+a=\frac{a_1a_2^2}{t^3},
+\qquad
+\angle(\vec a,\vec e_\rho)=\pi.
+\]
+又 $\rho\varphi=a_1a_2$，故轨道为
+\[
+\boxed{\rho=\frac{a_1a_2}{\varphi}}.
+\]
+
+(ii) 由 $\varphi=a_2t$，
+\[
+\dot\rho=a_1\rho,
+\qquad
+v_\varphi=a_2\rho.
+\]
+于是
+\[
+v=\rho\sqrt{a_1^2+a_2^2},
+\qquad
+\tan\angle(\vec v,\vec e_\rho)=\frac{a_2}{a_1}.
+\]
+加速度分量为
+\[
+a_\rho=(a_1^2-a_2^2)\rho,
+\qquad
+a_\varphi=2a_1a_2\rho,
+\]
+故
+\[
+a=(a_1^2+a_2^2)\rho,
+\qquad
+\tan\angle(\vec a,\vec e_\rho)
+=\frac{2a_1a_2}{a_1^2-a_2^2}.
+\]
+轨道为
+\[
+\boxed{\rho=e^{a_1\varphi/a_2}}.
+\]
+
+(iii) 取 $\varphi=\omega_0t$，则恒速条件给出
+\[
+\dot\rho^2+\omega_0^2\rho^2=v_0^2.
+\]
+由 $\rho=0$ 时向外运动的初始条件，
+\[
+\rho=\frac{v_0}{\omega_0}\sin\omega_0t
+=\frac{v_0}{\omega_0}\sin\varphi.
+\]
+因此
+\[
+\boxed{\rho=\frac{v_0}{\omega_0}\sin\varphi}
+\]
+为轨道方程。又
+\[
+\tan\angle(\vec v,\vec e_\rho)=\tan\varphi.
+\]
+加速度分量
+\[
+a_\rho=-2v_0\omega_0\sin\varphi,
+\qquad
+a_\varphi=2v_0\omega_0\cos\varphi,
+\]
+故
+\[
+\boxed{a=2v_0\omega_0},
+\qquad
+\tan\angle(\vec a,\vec e_\rho)=-\cot\varphi.
+\]
+
+(iv) 由 $\dot\rho=a_2$，写成
+\[
+\rho=\rho_0+a_2t.
+\]
+又
+\[
+\dot S=\frac12\rho^2\dot\varphi=\frac12a_1\rho,
+\]
+故
+\[
+\dot\varphi=\frac{a_1}{\rho}.
+\]
+于是
+\[
+\frac{\mathrm d\varphi}{\mathrm d\rho}
+=\frac{a_1}{a_2\rho},
+\]
+取 $\rho=\rho_0$ 时 $\varphi=0$，得
+\[
+\varphi=\frac{a_1}{a_2}\ln\frac{\rho}{\rho_0},
+\qquad
+\boxed{\rho=\rho_0e^{a_2\varphi/a_1}}.
+\]
+速度大小与方向为
+\[
+v=\sqrt{a_1^2+a_2^2},
+\qquad
+\tan\angle(\vec v,\vec e_\rho)=\frac{a_1}{a_2}.
+\]
+加速度分量
+\[
+a_\rho=-\frac{a_1^2}{\rho},
+\qquad
+a_\varphi=\frac{a_1a_2}{\rho},
+\]
+所以
+\[
+a=\frac{a_1\sqrt{a_1^2+a_2^2}}{\rho},
+\qquad
+\tan\angle(\vec a,\vec e_\rho)=-\frac{a_2}{a_1}.
+\]
+
+(v) 因 $y=\rho\sin\varphi=a_1t$、$\varphi=a_2t$，
+\[
+\rho=\frac{a_1t}{\sin a_2t},
+\qquad
+x=\rho\cos\varphi=a_1t\cot a_2t.
+\]
+因此
+\[
+\dot x=a_1\cot a_2t-a_1a_2t\csc^2a_2t,
+\qquad
+\dot y=a_1,
+\]
+\[
+\ddot x=-2a_1a_2\csc^2a_2t
++2a_1a_2^2t\csc^2a_2t\cot a_2t,
+\qquad
+\ddot y=0.
+\]
+消去 $t=y/a_1$，轨道为
+\[
+\boxed{x=y\cot\left(\frac{a_2}{a_1}y\right)}.
+\]
+\end{solution}
+
+\begin{exercise}[2.9]\label{ex:u:2.9}
+细杆以匀角速 $\omega_0$ 绕固定端 $O$ 转动，有一滑块从固定端 $O$ 出发以匀速 $v_0$ 沿杆滑动，求滑块的轨迹、速度、加速度。
+\end{exercise}
+\begin{solution}
+用随杆转动的极坐标表示。滑块沿杆匀速外移，故
+\[
+\rho=v_0t,
+\qquad
+\varphi=\omega_0t+\varphi_0.
+\]
+消去 $t$，轨道为阿基米德螺线
+\[
+\boxed{\rho=\frac{v_0}{\omega_0}(\varphi-\varphi_0)}.
+\]
+速度分量为
+\[
+\boxed{v_\rho=v_0,
+\qquad
+v_\varphi=\rho\omega_0=v_0\omega_0t}.
+\]
+由于 $\ddot\rho=0$、$\ddot\varphi=0$，加速度分量为
+\[
+\boxed{a_\rho=-\rho\omega_0^2=-v_0\omega_0^2t,
+\qquad
+a_\varphi=2v_0\omega_0}.
+\]
+\end{solution}
+
+\begin{exercise}[2.10]\label{ex:u:2.10}
+在岸边固定地点收绳将河中小船拉回岸边，收绳的速率 $u$ 不变。求小船的轨迹。设河中水流均匀，各处流速都是 $v$。
+\end{exercise}
+\begin{solution}
+以岸边固定收绳点为极点，取水流方向为极轴。绳长就是 $\rho$，故
+\[
+\dot\rho=-u.
+\]
+水流速度 $v$ 在垂直绳方向的分量为 $-v\sin\varphi$，而收绳运动本身只有径向分量，所以
+\[
+\rho\dot\varphi=-v\sin\varphi.
+\]
+因此
+\[
+\frac{\mathrm d\rho}{\mathrm d\varphi}
+=\frac{\dot\rho}{\dot\varphi}
+=\frac{u\rho}{v\sin\varphi}.
+\]
+分离变量，
+\[
+\frac{\mathrm d\rho}{\rho}
+=\frac uv\csc\varphi\,\mathrm d\varphi.
+\]
+利用
+\[
+\int\csc\varphi\,\mathrm d\varphi
+=\ln\tan\frac\varphi2+C,
+\]
+并设初始位置为 $(\rho_0,\varphi_0)$，得
+\[
+\boxed{
+\rho=\rho_0
+\left[
+\frac{\tan(\varphi/2)}{\tan(\varphi_0/2)}
+\right]^{u/v}}.
+\]
+\end{solution}
+
+\begin{exercise}[2.11]\label{ex:u:2.11}
+已给椭圆
+\[
+\rho=\frac{p}{1+e\cos\varphi}.
+\]
+在椭圆的平面内，有一直线以匀角速 $\omega_0$ 绕椭圆的焦点转动，求直线与椭圆交点的速度。
+\end{exercise}
+\begin{solution}
+交点的极角随直线一起转动，
+\[
+\dot\varphi=\omega_0.
+\]
+由轨道方程
+\[
+\frac{\mathrm d\rho}{\mathrm d\varphi}
+=\frac{pe\sin\varphi}{(1+e\cos\varphi)^2}
+=\frac{e\rho^2\sin\varphi}{p}.
+\]
+所以
+\[
+v_\rho=\dot\rho
+=\frac{e\omega_0\rho^2\sin\varphi}{p},
+\qquad
+v_\varphi=\rho\dot\varphi=\rho\omega_0.
+\]
+即
+\[
+\boxed{v_\rho=\frac{e\omega_0\rho^2\sin\varphi}{p},
+\qquad
+v_\varphi=\rho\omega_0}.
+\]
+若需速率，则
+\[
+v=\omega_0\rho
+\sqrt{1+\frac{e^2\rho^2\sin^2\varphi}{p^2}}.
+\]
+\end{solution}
+
+\begin{exercise}[2.12]\label{ex:u:2.12}
+将绳子绕在半径为 $R$ 的轮上，绳端挂有物体，物体按 $s=0.6t^2$ 的规律下降并带动轮子转动。求轮缘的某个 $M$ 点在 $t=1\,\mathrm{s}$ 时的加速度。
+\begin{center}
+  \includegraphics[width=.30\linewidth]{upper/figures/original_fig_2_12.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+绳与轮缘无滑动，因此轮缘切向路程等于绳端下降距离 $s$。于是
+\[
+v_t=\dot s=1.2t,
+\qquad
+a_t=\ddot s=1.2\,\mathrm{m/s^2}.
+\]
+在 $t=1\,\mathrm{s}$ 时，轮缘点的速率为
+\[
+v=1.2\,\mathrm{m/s}.
+\]
+故法向加速度
+\[
+a_n=\frac{v^2}{R}=\frac{(1.2)^2}{R}.
+\]
+因此
+\[
+\boxed{a_t=1.2\,\mathrm{m/s^2},
+\qquad
+a_n=\frac{1.44}{R}\,\mathrm{m/s^2}}.
+\]
+两分量相互垂直，故总加速度大小为
+\[
+a=\sqrt{1.2^2+\left(\frac{1.44}{R}\right)^2}.
+\]
+\end{solution}
+
+\begin{exercise}[2.13]\label{ex:u:2.13}
+质点沿着半径为 $R$ 的圆周运动，加速度与速度的夹角保持不变。求质点速度随时间而变化的规律。已知初速为 $v_0$。
+\end{exercise}
+\begin{solution}
+设加速度与速度方向的夹角为常量 $\varphi$。圆周运动的切向加速度为
+\[
+a_t=\frac{\mathrm dv}{\mathrm dt},
+\]
+法向加速度为
+\[
+a_n=\frac{v^2}{R}.
+\]
+由夹角定义
+\[
+\tan\varphi=\frac{a_n}{a_t}
+=\frac{v^2/R}{\mathrm dv/\mathrm dt}.
+\]
+故
+\[
+\frac{\mathrm dv}{\mathrm dt}
+=\frac{v^2}{R\tan\varphi}.
+\]
+分离变量并利用 $v(0)=v_0$，
+\[
+-\frac1v+\frac1{v_0}
+=\frac{t}{R\tan\varphi}.
+\]
+因此
+\[
+\boxed{\frac1v=\frac1{v_0}-\frac{t}{R\tan\varphi}}.
+\]
+这里 $\varphi$ 的象限同时决定切向加速度是加速还是减速。
+\end{solution}
+
+\begin{exercise}[2.14]\label{ex:u:2.14}
+质点在平面内运动，速率不变，而其加速度矢量的延长线总是通过某个定点 $O$。求点的轨迹。
+\end{exercise}
+\begin{solution}
+因为速率不变，
+\[
+\frac{\mathrm d}{\mathrm dt}(v^2)=2\vec v\cdot\vec a=0,
+\]
+所以只要 $\vec a\ne0$，加速度必与速度垂直。题设又说明加速度方向始终通过固定点 $O$，因此速度始终垂直于从 $O$ 指向质点的半径方向。于是
+\[
+\frac{\mathrm d}{\mathrm dt}r^2
+=2\vec r\cdot\vec v=0,
+\]
+即 $r$ 为常量，轨迹是以 $O$ 为圆心的圆。
+
+若 $\vec a\equiv0$，则质点作匀速直线运动。因此全部可能的轨迹为
+\[
+\boxed{\text{以 }O\text{ 为圆心的圆，或在 }\vec a=0\text{ 的退化情形下为直线}}.
+\]
+\end{solution}
