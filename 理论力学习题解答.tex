@@ -14,6 +14,13 @@
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,patterns,positioning}
 
+\makeatletter
+\titleimage{
+  chapteroddimage={c9,c10,c11},
+  chapterevenimage={c11,c10,c9},
+}
+\chapimage{\beautybook@chapterimagename}
+\makeatother
 \hypersetup{
   pdftitle={力学（下册）理论力学习题解答},
   pdfauthor={董耀择},
@@ -50,7 +57,6 @@
 \pressname{KYM Honors School}
 \presslogo{kuangyummy2}
 \coverimage{hummingbird-8013214}
-\chapimage{hummingbird-8013214}
 \copyrightpage{Kuang Yaming Honors School}{Nanjing University}{内部自编讲义}{}{Nanjing}
 \makecover
 
