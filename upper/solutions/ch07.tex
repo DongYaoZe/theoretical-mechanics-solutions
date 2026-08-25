@@ -1,0 +1,1013 @@
+\chapter{振动与波}
+
+\begin{exercise}[15.1]\label{ex:u:15.1}
+一根弹簧，劲度系数为 $k$，上端固定而竖直地悬挂着。轻轻地在弹簧下端挂上质量为 $m$ 的物体，弹簧被拉长，弹性势能增加，重力势能减少。应用能量平衡方程
+\[
+\frac12kx^2=mgx
+\]
+可求得物体的平衡坐标 $x=2mg/k$。这显然是错误的（按照劲度系数 $k$ 的定义可知物体的平衡坐标应为 $mg/k$），试问这个错误是怎样造成的？
+\begin{center}
+  \includegraphics[width=.30\linewidth]{upper/figures/original_fig_15_1.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+物体从弹簧自然长度位置由静止释放后，在到达静平衡位置以前始终有合力向下，因此已经获得动能。把机械能守恒写成
+\[
+mgx=\frac12kx^2+\frac12m\dot x^2.
+\]
+所以 $\frac12kx^2=mgx$ 只可能出现在速度再次为零的最大伸长处，而不是静平衡位置；由该式所得 $x=2mg/k$ 正是第一次最大伸长量。静平衡条件应直接由合力为零得到
+\[
+\boxed{x_{\rm eq}=\frac{mg}{k}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.2]\label{ex:u:15.2}
+求解上题的物体的运动情况。分别用 $x$ 坐标轴和 $X$ 坐标轴写出运动方程，并加以比较。
+\end{exercise}
+\begin{solution}
+取竖直向下为正，以弹簧自然长度位置为 $x=0$，则
+\[
+m\ddot x=mg-kx,
+\qquad
+\ddot x+\frac{k}{m}x=g.
+\]
+设物体在 $t=0$ 时从 $x=0$ 静止释放，令 $\omega_0=\sqrt{k/m}$，则
+\[
+x=\frac{mg}{k}\bigl(1-\cos\omega_0t\bigr)
+ =\frac{mg}{k}+\frac{mg}{k}\cos(\omega_0t-\pi).
+\]
+若改用以静平衡位置为原点的坐标
+\[
+X=x-\frac{mg}{k},
+\]
+则重力项被平衡掉，运动方程成为
+\[
+m\ddot X=-kX,
+\qquad
+X=\frac{mg}{k}\cos(\omega_0t-\pi).
+\]
+因此两种坐标描述的是同一运动，而后者直接显出这是关于静平衡位置的简谐振动：
+\[
+\boxed{\omega_0=\sqrt{\frac{k}{m}},\qquad A=\frac{mg}{k}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.3]\label{ex:u:15.3}
+静止水面上浮着一只质量为 $M$ 的小船。岸边高出水面 $h$，有一个质量为 $m$ 的人无初速地从岸边落入小船。求解小船的上下振动。为计算简便，假定小船是截面积为 $S$ 的柱形。
+\end{exercise}
+\begin{solution}
+设水的密度为 $\rho$，并取人落入船后新的静平衡位置为 $z=0$，竖直向下为正。船相对该位置下沉 $z$ 时，浮力增量为 $\rho gSz$，故
+\[
+(M+m)\ddot z+\rho gS z=0,
+\qquad
+\omega=\sqrt{\frac{\rho gS}{M+m}}.
+\]
+碰撞前人的速度为 $u=\sqrt{2gh}$。碰撞时间很短，竖直方向动量守恒，故碰后船和人的共同速度
+\[
+v_0=\frac{m\sqrt{2gh}}{M+m}.
+\]
+在碰撞瞬间，船仍在原来只有船本身时的平衡位置，而加入质量 $m$ 后平衡位置向下移动
+\[
+\Delta=\frac{m}{\rho S},
+\]
+所以 $z(0)=-\Delta$，$\dot z(0)=v_0$。于是
+\[
+z(t)=-\frac{m}{\rho S}\cos\omega t
++\frac{v_0}{\omega}\sin\omega t.
+\]
+振幅为
+\[
+\boxed{A=m\sqrt{\frac{1}{\rho^2S^2}+\frac{2h}{(M+m)\rho S}}},
+\qquad
+\omega=\sqrt{\frac{\rho gS}{M+m}}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.4]\label{ex:u:15.4}
+悬线式电流计的线圈悬挂在两磁极之间。当线圈转动而离开其平衡位置时，被扭的悬线有复原趋势，对线圈施加恢复力矩。钟表里的摆轮偏转时，游丝也对摆轮施加恢复力矩。设恢复力矩 $M$ 正比于偏转角 $\theta$，即 $M=-G\theta$。又设转动部分的转动惯量为 $I$，求解转动情况。
+\begin{center}
+  \includegraphics[width=.48\linewidth]{upper/figures/original_fig_15_4.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+转动定律给出
+\[
+I\ddot\theta=-G\theta,
+\]
+即
+\[
+\ddot\theta+\frac GI\theta=0.
+\]
+因此
+\[
+\boxed{\theta=A\cos\left(\sqrt{\frac GI}\,t+\varphi_0\right)},
+\qquad
+T=2\pi\sqrt{\frac IG}.
+\]
+\end{solution}
+
+\begin{exercise}[15.5]\label{ex:u:15.5}
+用长为 $L$ 的两根线把长为 $2l$ 的均质棒两端悬挂起来，并使棒身保持水平。令棒绕竖直轴稍稍转过一个小角度，求解棒来回转动的周期。
+\begin{center}
+  \includegraphics[width=.33\linewidth]{upper/figures/original_fig_15_5.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设棒质量为 $m$，绕竖直中心轴的转动惯量为 $I$。棒转过小角 $\theta$ 后，每个端点的水平位移约为 $l\theta$，悬线倾角约为 $l\theta/L$。每根线的张力在平衡时约为 $mg/2$，其水平分量对中心产生恢复力矩，合力矩为
+\[
+M\simeq-2\left(\frac{mg}{2}\frac{l\theta}{L}\right)l
+=-\frac{mgl^2}{L}\theta.
+\]
+故
+\[
+I\ddot\theta+\frac{mgl^2}{L}\theta=0,
+\]
+从而
+\[
+\boxed{\omega^2=\frac{mgl^2}{LI},\qquad
+T=2\pi\sqrt{\frac{LI}{mgl^2}}}.
+\]
+对细均质棒 $I=ml^2/3$，还可写成 $T=2\pi\sqrt{L/(3g)}$。
+\end{solution}
+
+\begin{exercise}[15.6]\label{ex:u:15.6}
+谐振动
+\[
+x=10\cos\frac{\pi}{12}t.
+\]
+试计算 $t_1=0$，$t_2=3$ 和 $t_3=6$ 时的坐标 $x_1,x_2,x_3$。时间间隔 $t_2-t_1$ 和 $t_3-t_2$ 是相等的，在相等的时间间隔里走过的路程是否相等？
+\end{exercise}
+\begin{solution}
+直接代入得
+\[
+x_1=10,\qquad
+x_2=10\cos\frac\pi4=5\sqrt2\simeq7.07,
+\qquad
+x_3=10\cos\frac\pi2=0.
+\]
+在前后两个 $3$ 的时间间隔内，质点均单调向平衡位置运动，路程分别为
+\[
+s_{12}=10-7.07=2.93,
+\qquad
+s_{23}=7.07-0=7.07.
+\]
+故
+\[
+\boxed{x_1=10,\ x_2=7.07,\ x_3=0;\qquad s_{12}\ne s_{23}}.
+\]
+简谐运动的速度随位置变化，所以相等时间内的路程一般不相等。
+\end{solution}
+
+\begin{exercise}[15.7]\label{ex:u:15.7}
+谐振动 $x=A\cos(8t+\varphi_0)$。已知初始位移为 $0.04\,\mathrm m$，初始速度为 $0.24\,\mathrm{m/s}$。试确定振幅 $A$ 和初始相位 $\varphi_0$。
+\end{exercise}
+\begin{solution}
+在 $t=0$，
+\[
+A\cos\varphi_0=0.04,
+\qquad
+-8A\sin\varphi_0=0.24.
+\]
+因此
+\[
+A^2=(0.04)^2+\left(\frac{0.24}{8}\right)^2=(0.05)^2,
+\]
+且 $\cos\varphi_0=4/5$，$\sin\varphi_0=-3/5$。故
+\[
+\boxed{A=0.05\,\mathrm m,\qquad
+\varphi_0=-\arctan\frac34\simeq-36^\circ52'}.
+\]
+\end{solution}
+
+\begin{exercise}[15.8]\label{ex:u:15.8}
+质量为 $100\,\mathrm g$ 的物体作谐振动，其振幅为 $1\,\mathrm{cm}$，最大加速度为 $4\,\mathrm{cm/s^2}$。求机械能以及通过平衡位置时的动能。问物体通过何处时势能和动能相等？
+\end{exercise}
+\begin{solution}
+由 $a_{\max}=\omega^2A$，得
+\[
+\omega^2=\frac{0.04}{0.01}=4\,\mathrm{s^{-2}},
+\qquad
+k=m\omega^2=0.4\,\mathrm{N/m}.
+\]
+机械能为
+\[
+E=\frac12kA^2
+=\frac12(0.4)(0.01)^2
+=2.0\times10^{-5}\,\mathrm J.
+\]
+平衡位置弹性势能取零，所以此处动能就是全部机械能。势能与动能相等时
+\[
+\frac12kx^2=\frac12E=\frac14kA^2,
+\]
+即 $|x|=A/\sqrt2$。因此
+\[
+\boxed{E=K_{x=0}=2.0\times10^{-5}\,\mathrm J,\qquad |x|=\frac{A}{\sqrt2}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.9]\label{ex:u:15.9}
+水平放置的弹簧振子，弹簧的劲度系数 $k=6.272\,\mathrm{N/m}$，振动物体的质量 $m=0.2\,\mathrm{kg}$。物体的最大偏离为 $5\,\mathrm{cm}$，求物体的最大速度和机械能。
+\end{exercise}
+\begin{solution}
+振幅 $A=0.05\,\mathrm m$，故
+\[
+\omega=\sqrt{\frac{k}{m}}\simeq5.60\,\mathrm{s^{-1}},
+\qquad
+v_{\max}=\omega A\simeq0.280\,\mathrm{m/s}.
+\]
+机械能
+\[
+E=\frac12kA^2
+=\frac12(6.272)(0.05)^2
+=7.84\times10^{-3}\,\mathrm J.
+\]
+所以
+\[
+\boxed{v_{\max}\simeq0.28\,\mathrm{m/s},\qquad E\simeq7.84\times10^{-3}\,\mathrm J}.
+\]
+\end{solution}
+
+\begin{exercise}[15.10]\label{ex:u:15.10}
+题 15.2 的竖直弹簧振子是否符合机械能守恒的条件？如符合，请写出机械能守恒的表达式。
+\end{exercise}
+\begin{solution}
+若忽略空气阻力和弹簧内耗，只有重力与弹簧弹力作功，均为保守力，所以机械能守恒。以弹簧自然长度处为重力势能零点并取向下为正，
+\[
+\boxed{\frac12m\dot x^2+\frac12kx^2-mgx=\text{常量}}.
+\]
+若改用平衡位置坐标 $X=x-mg/k$，常数项并入能量零点后可写成
+\[
+\boxed{\frac12m\dot X^2+\frac12kX^2=\text{常量}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.11]\label{ex:u:15.11}
+阻尼振动 $x=Ae^{-\beta t}\cos\omega t$，求周期 $\tau$。计算 $t_0=0$，$t_1=\tau$ 和 $t_2=2\tau$ 时的振幅 $A_0,A_1,A_2$。问 $A_0-A_1$ 与 $A_1-A_2$ 是否相等，这说明什么问题？又，$A_0:A_1$ 与 $A_1:A_2$ 是否相等？这又说明什么问题？如 $A_0=9\,\mathrm{cm}$，$A_1=6\,\mathrm{cm}$，问 $A_2=?$
+\end{exercise}
+\begin{solution}
+阻尼振动的周期为
+\[
+\tau=\frac{2\pi}{\omega}.
+\]
+包络振幅按指数规律衰减，故
+\[
+A_0=A,\qquad A_1=Ae^{-\beta\tau},\qquad A_2=Ae^{-2\beta\tau}.
+\]
+于是
+\[
+A_0-A_1=A(1-e^{-\beta\tau}),
+\qquad
+A_1-A_2=Ae^{-\beta\tau}(1-e^{-\beta\tau}),
+\]
+两者不相等，说明每周期损失的振幅不是常量；而
+\[
+\frac{A_0}{A_1}=\frac{A_1}{A_2}=e^{\beta\tau},
+\]
+说明相邻周期的振幅按固定比例衰减。若 $A_0=9\,\mathrm{cm}$、$A_1=6\,\mathrm{cm}$，则
+\[
+\boxed{A_2=\frac{A_1^2}{A_0}=4\,\mathrm{cm}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.12]\label{ex:u:15.12}
+阻尼振动的“周期”比相应的无阻尼振动的周期增大的百分率为多大？
+\end{exercise}
+\begin{solution}
+设无阻尼固有角频率为 $\omega_0$，阻尼常数为 $\beta$。欠阻尼时
+\[
+\omega=\sqrt{\omega_0^2-\beta^2},
+\qquad
+T=\frac{2\pi}{\omega},
+\qquad
+T_0=\frac{2\pi}{\omega_0}.
+\]
+故精确的相对增加量为
+\[
+\frac{T-T_0}{T_0}
+=\frac{\omega_0}{\sqrt{\omega_0^2-\beta^2}}-1.
+\]
+弱阻尼 $\beta\ll\omega_0$ 时展开得
+\[
+\boxed{\frac{T-T_0}{T_0}\times100\%
+\simeq\frac{\beta^2}{2\omega_0^2}\times100\%}.
+\]
+\end{solution}
+
+\begin{exercise}[15.13]\label{ex:u:15.13}
+单摆初始振幅为 $3\,\mathrm{cm}$，经 $10\,\mathrm s$ 而减小到 $1\,\mathrm{cm}$，问经多少时间而减小到 $0.3\,\mathrm{cm}$？
+\end{exercise}
+\begin{solution}
+振幅包络为 $A(t)=A_0e^{-\beta t}$。由
+\[
+1=3e^{-10\beta}
+\]
+得 $\beta=(\ln3)/10$。若 $A(t)=0.3\,\mathrm{cm}$，则
+\[
+0.3=3e^{-\beta t},
+\]
+所以
+\[
+\boxed{t=\frac{10\ln10}{\ln3}\simeq20.96\,\mathrm s\approx21.0\,\mathrm s}.
+\]
+\end{solution}
+
+\begin{exercise}[15.14]\label{ex:u:15.14}
+在急剧震动的房间内，为防止精密仪器震坏，将仪器用软弹簧悬起来。如房屋上下震动频率为 $20\,\mathrm{Hz}$，仪器在软弹簧上自由振动的频率为 $2\,\mathrm{Hz}$，求仪器振幅与房屋振幅的比值。
+\end{exercise}
+\begin{solution}
+设房屋的位移为 $y=Y\cos\omega t$，仪器绝对位移为 $x$，弹簧只与相对伸长 $x-y$ 有关。忽略阻尼，
+\[
+m\ddot x+k(x-y)=0.
+\]
+稳态振幅满足
+\[
+(-m\omega^2+k)X=kY,
+\]
+故
+\[
+\left|\frac XY\right|=rac{\omega_0^2}{|\omega^2-\omega_0^2|}.
+\]
+取 $f=20\,\mathrm{Hz}$，$f_0=2\,\mathrm{Hz}$，得
+\[
+\boxed{\frac XY=\frac{2^2}{20^2-2^2}=\frac1{99}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.15]\label{ex:u:15.15}
+火车车厢可在弹簧上作上下振动。（1）设弹簧的负载为 $5.5\,\mathrm t$，弹簧劲度系数为 $9800\,\mathrm N/1.6\,\mathrm{mm}$，求车厢振动的本征频率。（2）火车行驶中，每经过铁轨接头处就受到一次撞击，这种周期性的撞击使车厢作受迫振动。设每段铁轨长 $12.5\,\mathrm m$，问火车以多大的速度行驶将会发生强烈共振？
+\end{exercise}
+\begin{solution}
+按题面数值，等效劲度系数为
+\[
+k=\frac{9800}{1.6\times10^{-3}}
+=6.125\times10^6\,\mathrm{N/m},
+\qquad
+m=5.5\times10^3\,\mathrm{kg}.
+\]
+因此
+\[
+f_0=\frac1{2\pi}\sqrt{\frac{k}{m}}
+\simeq5.31\,\mathrm{Hz}.
+\]
+每经过一段铁轨受激一次，激励频率为 $f=v/L$。共振条件 $f=f_0$ 给出
+\[
+v=f_0L\simeq5.31\times12.5=66.4\,\mathrm{m/s}.
+\]
+所以由题面数据直接计算
+\[
+\boxed{f_0\simeq5.31\,\mathrm{Hz},\qquad
+v\simeq66.4\,\mathrm{m/s}\simeq239\,\mathrm{km/h}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.16]\label{ex:u:15.16}
+弹簧振子的本征频率为 $2\,\mathrm{Hz}$，今施加幅度为 $F=10^{-3}\,\mathrm N$ 的谐变力，使其发生共振。共振时的振幅为 $5\,\mathrm{cm}$。求阻力系数 $h$ 和阻力的幅度。
+\end{exercise}
+\begin{solution}
+取阻力为 $-h\dot x$。在弱阻尼近似下，共振时驱动力角频率等于 $\omega_0=2\pi f_0=4\pi\,\mathrm{s^{-1}}$，稳态振幅为
+\[
+A=\frac{F}{h\omega_0}.
+\]
+所以
+\[
+h=\frac{F}{A\omega_0}
+=\frac{10^{-3}}{0.05\cdot4\pi}
+=\frac1{200\pi}\,\mathrm{kg/s}.
+\]
+共振稳态中阻力幅度为 $h\omega_0A$，恰等于驱动力幅度，故
+\[
+\boxed{h=\frac1{200\pi}\,\mathrm{kg/s},\qquad F_{\rm r,max}=10^{-3}\,\mathrm N}.
+\]
+\end{solution}
+
+\begin{exercise}[15.17]\label{ex:u:15.17}
+劲度系数为 $k$ 的弹簧竖直悬挂，下端系有质量为 $m$ 的磁棒，磁棒插在竖直线圈中，而只占据线圈中的上部空间，线圈通有电流
+\[
+i=20\sin8\pi t\ (\mathrm A).
+\]
+磁棒和线圈相互吸引力 $F=18\pi i\ (\mathrm N)$。求解磁棒的运动。
+\end{exercise}
+\begin{solution}
+以静平衡位置为原点，令 $x$ 沿磁力正方向，则恒定重力已被弹簧静伸长抵消，运动方程为
+\[
+m\ddot x+kx=18\pi(20\sin8\pi t)
+=360\pi\sin8\pi t.
+\]
+稳态受迫振动可写成
+\[
+x=A\sin(8\pi t+\varphi_0),
+\]
+其中
+\[
+A=\frac{360\pi}{|k-64\pi^2m|}
+=\frac{360\pi/m}{|k/m-(8\pi)^2|}.
+\]
+因此
+\[
+\boxed{A=\frac{360\pi/m}{|k/m-(8\pi)^2|},\qquad
+\varphi_0=\begin{cases}0,&8\pi<\sqrt{k/m},\\[2mm]\pi,&8\pi>\sqrt{k/m}.
+\end{cases}}
+\]
+总运动还可叠加任意由初始条件决定的自由振动 $C\cos(\sqrt{k/m}\,t+\phi)$。
+\end{solution}
+
+\begin{exercise}[15.18]\label{ex:u:15.18}
+直管 $OA$ 绕通过点 $O$ 的水平轴以匀角速 $\omega$ 转动。管内有一弹簧，一端固着于 $O$ 点，另一端系有质量为 $m$ 的小球。弹簧自然长度为 $l_0$，劲度系数为 $k$。求解球的运动。$\omega$ 取何值将发生共振？
+\end{exercise}
+\begin{solution}
+取小球沿管离开 $O$ 的距离为 $r$。设管与竖直向下方向的夹角为 $\omega t$，沿管方向列牛顿第二定律：
+\[
+m(\ddot r-r\omega^2)=-k(r-l_0)+mg\cos\omega t.
+\]
+整理为
+\[
+\ddot r+\left(\frac{k}{m}-\omega^2\right)r
+=\frac{k}{m}l_0+g\cos\omega t.
+\]
+令
+\[
+r_0=\frac{kl_0}{k-m\omega^2},\qquad x=r-r_0,
+\]
+则
+\[
+\ddot x+\Omega^2x=g\cos\omega t,
+\qquad
+\Omega^2=\frac{k}{m}-\omega^2.
+\]
+非共振时稳态解为
+\[
+\boxed{x=\frac{g}{k/m-2\omega^2}\cos\omega t},
+\]
+若分振幅取正，则当 $2\omega^2<k/m$ 时与驱动同相，当 $2\omega^2>k/m$ 时反相。共振条件为 $\omega=\Omega$，即
+\[
+\boxed{\omega=\sqrt{\frac{k}{2m}}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.19]\label{ex:u:15.19}
+同在 $x$ 方向的两个同频率谐振动
+\[
+x_1=8\cos\left(10t+\frac{3\pi}{4}\right),\qquad
+x_2=6\cos\left(10t+\frac{\pi}{4}\right).
+\]
+求合成振动的振幅和初始相位。
+\end{exercise}
+\begin{solution}
+把两振动写成相量。合成振幅满足
+\[
+A^2=8^2+6^2+2(8)(6)\cos\frac\pi2=100,
+\]
+故 $A=10$。相量的实、虚部分为
+\[
+8\cos\frac{3\pi}{4}+6\cos\frac\pi4=-\sqrt2,
+\]
+\[
+8\sin\frac{3\pi}{4}+6\sin\frac\pi4=7\sqrt2.
+\]
+所以初相位在第二象限，
+\[
+\boxed{A=10,\qquad
+\varphi_0=\pi-\arctan7
+=\frac\pi4+\arcsin\frac45}.
+\]
+\end{solution}
+
+\begin{exercise}[15.20]\label{ex:u:15.20}
+对于方向相同而频率不同的两个谐振动的合成问题，式（49.10）在振幅相等的条件下进行了计算。试在振幅不等的条件下计算合成振动。
+\end{exercise}
+\begin{solution}
+设
+\[
+x=A_1\cos\omega_1t+A_2\cos\omega_2t,
+\]
+并令
+\[
+\bar\omega=\frac{\omega_1+\omega_2}{2},
+\qquad
+\Delta=\frac{\omega_1-\omega_2}{2}.
+\]
+利用和差化积，
+\[
+x=(A_1+A_2)\cos\Delta t\cos\bar\omega t
+-(A_1-A_2)\sin\Delta t\sin\bar\omega t.
+\]
+因此可写为 $x=A(t)\cos[\bar\omega t+\phi(t)]$，其中
+\[
+\boxed{A(t)=\sqrt{A_1^2+A_2^2+2A_1A_2\cos[(\omega_1-\omega_2)t]}}
+\]
+以及
+\[
+\boxed{\tan\phi(t)=
+\frac{A_1-A_2}{A_1+A_2}\tan\frac{\omega_1-\omega_2}{2}t}
+\]
+（相位象限由原式连续确定）。当 $A_1=A_2$ 时即退化为通常的拍现象公式。
+\end{solution}
+
+\begin{exercise}[15.21]\label{ex:u:15.21}
+两支 C 调音叉，一支是标准的 $256\,\mathrm{Hz}$，另一是需要校正的。同时轻敲这两支音叉，在 $10$ 秒钟里听到 $20$ 拍。问待校的音叉的频率是多少？
+\end{exercise}
+\begin{solution}
+拍频等于两频率之差的绝对值。$10\,\mathrm s$ 内 $20$ 拍，故
+\[
+f_{\rm beat}=\frac{20}{10}=2\,\mathrm{Hz}.
+\]
+所以待校音叉可能比标准音叉高或低 $2\,\mathrm{Hz}$：
+\[
+\boxed{f=254\,\mathrm{Hz}\quad\text{或}\quad258\,\mathrm{Hz}}.
+\]
+仅由拍频本身不能判断哪一个较高。
+\end{solution}
+
+\begin{exercise}[15.22]\label{ex:u:15.22}
+互相垂直的两个同频率谐振动
+\[
+x=5\cos\omega t,\qquad
+y=3\cos(\omega t+\delta),
+\qquad
+\delta=\arccos\frac8{15}.
+\]
+求合成振动的轨迹。
+\end{exercise}
+\begin{solution}
+同频正交振动满足
+\[
+\frac{x^2}{25}+\frac{y^2}{9}-2\frac{x}{5}\frac{y}{3}\cos\delta
+=\sin^2\delta.
+\]
+代入 $\cos\delta=8/15$、$\sin^2\delta=161/225$，得
+\[
+\boxed{9x^2-16xy+25y^2=161}.
+\]
+这是椭圆。二次型主轴相对 $x$ 轴转过 $\pi/8$，半轴分别为
+\[
+\boxed{a=\sqrt{\frac{161}{17-8\sqrt2}},\qquad
+b=\sqrt{\frac{161}{17+8\sqrt2}}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.23]\label{ex:u:15.23}
+$x=A\cos\omega t$，$y=A\cos\dfrac32\omega t$。试描出合成振动的轨迹。
+\end{exercise}
+\begin{solution}
+令 $u=\omega t/2$，则
+\[
+\frac{x}{A}=\cos2u=2\cos^2u-1,
+\qquad
+\frac{y}{A}=\cos3u=\cos u\,(4\cos^2u-3).
+\]
+由 $\cos^2u=(1+x/A)/2$，有
+\[
+\frac{y}{A}=\cos u\left(2\frac{x}{A}-1\right).
+\]
+消去 $u$ 后得到轨迹
+\[
+\boxed{2\left(\frac yA\right)^2
+=\left(1+\frac xA\right)
+\left(2\frac xA-1\right)^2}.
+\]
+这是一条频率比为 $2:3$ 的闭合李萨如曲线，参数周期为 $4\pi/\omega$。
+\end{solution}
+
+\begin{exercise}[15.24]\label{ex:u:15.24}
+下列各图为互相垂直的振动的合成的李萨如图。已知 $x$ 方向的振动圆频率 $\omega$，试求 $y$ 方向振动的圆频率。
+\begin{center}
+  \includegraphics[width=.58\linewidth]{upper/figures/original_fig_15_24.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+李萨如图中，水平与竖直切线（或相应叶瓣数）的计数给出两方向频率的整数比。逐图读出频率比可得
+\[
+\boxed{
+\begin{array}{c|cccc}
+& (a)&(b)&(c)&(d)\\ \hline
+\omega_y&2\omega&3\omega&3\omega&\dfrac34\omega
+\end{array}}
+\]
+\end{solution}
+
+\begin{exercise}[15.25]\label{ex:u:15.25}
+下图三根弹簧完全相同，劲度系数各为 $k$。两个物体质量相等，均为 $m$。图示为平衡状态，各弹簧恰好都未伸缩。稍加纵向扰动后即作纵向振动。试求简正坐标和振动模式。
+\begin{center}
+  \includegraphics[width=.43\linewidth]{upper/figures/original_fig_15_25.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设两物体相对平衡位置的纵向位移为 $u_1,u_2$。运动方程为
+\[
+m\ddot u_1=-2ku_1+ku_2,
+\qquad
+m\ddot u_2=ku_1-2ku_2.
+\]
+取简正坐标
+\[
+\xi_1=u_1-u_2,
+\qquad
+\xi_2=u_1+u_2,
+\]
+相加、相减即得
+\[
+\ddot\xi_1+\frac{3k}{m}\xi_1=0,
+\qquad
+\ddot\xi_2+\frac{k}{m}\xi_2=0.
+\]
+因此两种简正模式为
+\[
+\boxed{\text{同相模式： }u_1=u_2,\quad
+\omega_1=\sqrt{\frac{k}{m}}},
+\]
+\[
+\boxed{\text{反相模式： }u_1=-u_2,\quad
+\omega_2=\sqrt{\frac{3k}{m}}}.
+\]
+\end{solution}
+
+\begin{exercise}[15.26]\label{ex:u:15.26}
+上图三段细线长度均为 $l_0$，线中张力都是 $T$。稍加横向扰动后即作横向振动。试求简正坐标和振动模式。设两质点的质量均为 $m$。
+\begin{center}
+  \includegraphics[width=.43\linewidth]{upper/figures/original_fig_15_26.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设两个质点的微小横向位移为 $u_1,u_2$。小振动时，每段绳的横向力等于 $T$ 乘以斜率，故
+\[
+m\ddot u_1=\frac{T}{l_0}(u_2-2u_1),
+\qquad
+m\ddot u_2=\frac{T}{l_0}(u_1-2u_2).
+\]
+仍取
+\[
+\xi_1=u_1-u_2,
+\qquad
+\xi_2=u_1+u_2,
+\]
+则
+\[
+\ddot\xi_1+\frac{3T}{ml_0}\xi_1=0,
+\qquad
+\ddot\xi_2+\frac{T}{ml_0}\xi_2=0.
+\]
+所以
+\[
+\boxed{u_1=u_2:\ \omega_1=\sqrt{\frac{T}{ml_0}},
+\qquad
+u_1=-u_2:\ \omega_2=\sqrt{\frac{3T}{ml_0}}}.
+\]
+\end{solution}
+
+\begin{exercise}[16.1]\label{ex:u:16.1}
+在图 7--24(b) 上，质点 0 的相位等于多少？经过四分之一周期，见图 7--24(c)，这个相位传到哪一点？又经过四分之三周期，见图 7--24(f)，这个相位传到哪一点？这个相位在一个周期里传播的距离有多远？
+
+在图 7--24(b)，质点 1 的相位等于多少？经过一个周期，见图 7--24(f)，这个相位传到哪一点？传播了多远？
+
+在图 7--24(b)，质点 2 的相位等于多少？经过一个周期，这个相位传到哪一点？传播了多远？
+
+各个不同的相位的传播速度是否相同？
+\end{exercise}
+\begin{solution}
+沿图示传播方向，相位随波形整体平移。由图 7--24 的点号可读出：质点 0 在图 (b) 的相位为 $0$；再过 $T/4$ 该相位到点 3，再过 $3T/4$ 到点 12，因此一个周期传播一个波长。
+
+同理，质点 1 的相位为
+\[
+\frac{11\pi}{6}\quad(\text{或 }-\frac\pi6),
+\]
+经过一周期传到点 13；质点 2 的相位为
+\[
+\frac{10\pi}{6}\quad(\text{或 }-\frac{2\pi}{6}),
+\]
+经过一周期传到点 14。两者都传播一个波长。
+
+所以
+\[
+\boxed{0\to3\to12;\quad 1\to13;\quad 2\to14;\qquad \Delta x(T)=\lambda}.
+\]
+波的所有相位点都以同一相速度 $v=\lambda/T$ 传播。
+\end{solution}
+
+\begin{exercise}[16.2]\label{ex:u:16.2}
+某人民广播电台发射频率为 $702\,\mathrm{kHz}$ 的电磁波。电磁波的速度是 $3\times10^8\,\mathrm{m/s}$。求该电磁波的波长。
+
+氦氖激光（红色）的波长是 $6328\,\text{\AA}$（$1\,\text{\AA}=10^{-10}\,\mathrm m$），求这种激光的频率。比较以上两种波的频率高低和波长长短。
+\end{exercise}
+\begin{solution}
+广播波波长
+\[
+\lambda_{\rm r}=\frac{c}{f}
+=\frac{3.0\times10^8}{702\times10^3}
+\simeq4.274\times10^2\,\mathrm m.
+\]
+激光波长 $\lambda_{\rm L}=6.328\times10^{-7}\,\mathrm m$，故
+\[
+f_{\rm L}=\frac{c}{\lambda_{\rm L}}
+\simeq4.74\times10^{14}\,\mathrm{Hz}.
+\]
+因此
+\[
+\boxed{\lambda_{\rm r}\simeq427.4\,\mathrm m,\qquad
+f_{\rm L}\simeq4.7\times10^{14}\,\mathrm{Hz}}.
+\]
+激光频率远高于广播波，波长则远短于广播波。
+\end{solution}
+
+\begin{exercise}[16.3]\label{ex:u:16.3}
+人耳能听到的声音的最低频率为 $20\,\mathrm{Hz}$。声音在 $20^\circ\mathrm C$ 空气中速度为 $340\,\mathrm{m/s}$，在水中速度为 $1450\,\mathrm{m/s}$。求 $20\,\mathrm{Hz}$ 的声波在空气中和水中的波长。
+
+人耳能听到的声音的最高频率为 $20000\,\mathrm{Hz}$。求 $20000\,\mathrm{Hz}$ 的声波在空气中和水中的波长。
+\end{exercise}
+\begin{solution}
+用 $\lambda=v/f$。对于 $20\,\mathrm{Hz}$，
+\[
+\lambda_{\rm air}=\frac{340}{20}=17\,\mathrm m,
+\qquad
+\lambda_{\rm water}=\frac{1450}{20}=72.5\,\mathrm m.
+\]
+对于 $20000\,\mathrm{Hz}$，
+\[
+\lambda_{\rm air}=\frac{340}{20000}=1.7\times10^{-2}\,\mathrm m=1.7\,\mathrm{cm},
+\]
+\[
+\lambda_{\rm water}=\frac{1450}{20000}=7.25\times10^{-2}\,\mathrm m=7.25\,\mathrm{cm}.
+\]
+故
+\[
+\boxed{17\,\mathrm m,\ 72.5\,\mathrm m;\qquad1.7\,\mathrm{cm},\ 7.25\,\mathrm{cm}}.
+\]
+\end{solution}
+
+\begin{exercise}[16.4]\label{ex:u:16.4}
+在题 16.2 所述电磁波传播方向上相隔 $213.7\,\mathrm m$ 的两点，电磁波的相位差为多少？
+\end{exercise}
+\begin{solution}
+题 16.2 得 $\lambda=427.4\,\mathrm m$，而 $213.7\,\mathrm m=\lambda/2$。故
+\[
+\Delta\varphi=k\Delta x=\frac{2\pi}{\lambda}\frac\lambda2=\pi.
+\]
+所以
+\[
+\boxed{\Delta\varphi=\pi}.
+\]
+\end{solution}
+
+\begin{exercise}[16.5]\label{ex:u:16.5}
+波
+\[
+u=5\cos(8t+3x+\pi/4).
+\]
+问：（1）它沿什么方向传播？（2）它的频率、波长、波速各是多少？（3）式中的 $\pi/4$ 有什么意义？
+\end{exercise}
+\begin{solution}
+与标准形式 $u=A\cos(\omega t+kx+\varphi_0)$ 比较，$+kx$ 表明波沿负 $x$ 方向传播。这里
+\[
+\omega=8,\qquad k=3.
+\]
+因此
+\[
+f=\frac{\omega}{2\pi}=\frac4\pi,
+\qquad
+\lambda=\frac{2\pi}{k}=\frac{2\pi}{3},
+\qquad
+v=\frac{\omega}{k}=\frac83.
+\]
+常数 $\pi/4$ 是 $x=0$ 处在 $t=0$ 时的初相位。故
+\[
+\boxed{\text{沿负 }x\text{ 方向};\quad f=\frac4\pi,\ \lambda=\frac{2\pi}{3},\ v=\frac83}.
+\]
+\end{solution}
+
+\begin{exercise}[16.6]\label{ex:u:16.6}
+波源作谐振动，周期 $1/100\,\mathrm s$，初相为零。振动以 $400\,\mathrm{m/s}$ 的相速沿直线传播。求距波源为（1）$8\,\mathrm m$，（2）$9\,\mathrm m$，（3）$10\,\mathrm m$ 处的振动方程和初相。
+\end{exercise}
+\begin{solution}
+$T=0.01\,\mathrm s$，故
+\[
+\omega=\frac{2\pi}{T}=200\pi\,\mathrm{s^{-1}},
+\qquad
+k=\frac\omega v=\frac\pi2\,\mathrm{m^{-1}}.
+\]
+若波源振动为 $u(0,t)=A\cos\omega t$，沿正方向传播的波为
+\[
+u(x,t)=A\cos(200\pi t-\tfrac\pi2x).
+\]
+于是
+\[
+\begin{aligned}
+x=8:\quad&u=A\cos(200\pi t-4\pi)=A\cos200\pi t,\\
+x=9:\quad&u=A\cos(200\pi t-\tfrac{9\pi}{2})=A\cos(200\pi t-\tfrac\pi2),\\
+x=10:\quad&u=A\cos(200\pi t-5\pi)=A\cos(200\pi t-\pi).
+\end{aligned}
+\]
+所以相位滞后分别为 $4\pi,9\pi/2,5\pi$，等价初相分别为
+\[
+\boxed{0,\ -\frac\pi2,\ -\pi}
+\]
+（模 $2\pi$ 意义下）。
+\end{solution}
+
+\begin{exercise}[16.7]\label{ex:u:16.7}
+在正常生活环境中，声强（声波的波强）应在 $10^{-8}\,\mathrm{J/(m^2\,s)}$ 以下。试按频率 $f=1000\,\mathrm{Hz}$ 估计一下，这个声强所对应的声振动的振幅多大。（空气的密度 $\rho$ 约为 $1.29\,\mathrm{kg/m^3}$，空气中的声速 $v$ 约为 $340\,\mathrm{m/s}$。）
+\end{exercise}
+\begin{solution}
+平面简谐声波的平均强度为
+\[
+I=\frac12\rho v\omega^2A^2,
+\qquad \omega=2\pi f.
+\]
+所以
+\[
+A=\sqrt{\frac{2I}{\rho v(2\pi f)^2}}
+=\sqrt{\frac{2\times10^{-8}}{1.29\times340\times(2\pi\times1000)^2}}
+\simeq1.07\times10^{-9}\,\mathrm m.
+\]
+故
+\[
+\boxed{A\simeq1.07\times10^{-9}\,\mathrm m
+=1.07\times10^{-7}\,\mathrm{cm}}.
+\]
+\end{solution}
+
+\begin{exercise}[16.8]\label{ex:u:16.8}
+声强达到 $10^{-3}\,\mathrm{J/(m^2\,s)}$ 已属于一种噪音公害。试按频率 $f=1000\,\mathrm{Hz}$ 估计一下这个声强所对应的声振动的振幅。
+\end{exercise}
+\begin{solution}
+仍用
+\[
+I=\frac12\rho v\omega^2A^2.
+\]
+代入 $I=10^{-3}\,\mathrm{W/m^2}$、$\rho=1.29\,\mathrm{kg/m^3}$、$v=340\,\mathrm{m/s}$、$f=1000\,\mathrm{Hz}$，得
+\[
+\boxed{A\simeq3.4\times10^{-7}\,\mathrm m
+=3.4\times10^{-5}\,\mathrm{cm}}.
+\]
+\end{solution}
+
+\begin{exercise}[16.9]\label{ex:u:16.9}
+把驻波的解析表达式（52.11）代入能流公式（51.16）以计算驻波的能流。这能流在一个周期上的时间平均值或者在一个波长上的空间平均值是多少？这结果是否在你的意料之中？
+\end{exercise}
+\begin{solution}
+驻波可写成两列等振幅、反向传播的行波叠加，例如
+\[
+y=2A\cos kx\cos\omega t.
+\]
+弦上瞬时能流为
+\[
+P=-T\frac{\partial y}{\partial x}\frac{\partial y}{\partial t}.
+\]
+由
+\[
+\frac{\partial y}{\partial x}=-2Ak\sin kx\cos\omega t,
+\qquad
+\frac{\partial y}{\partial t}=-2A\omega\cos kx\sin\omega t,
+\]
+得
+\[
+P=-4TA^2k\omega\sin kx\cos kx\sin\omega t\cos\omega t
+=-TA^2k\omega\sin2kx\sin2\omega t.
+\]
+因此无论对一个周期作时间平均，还是对一个波长作空间平均，都有
+\[
+\boxed{\langle P\rangle_t=0,\qquad \langle P\rangle_x=0}.
+\]
+这正符合驻波没有净能量沿弦传播的物理图像。
+\end{solution}
+
+\begin{exercise}[16.10]\label{ex:u:16.10}
+弦乐器在演奏前要“定音”。“定音”时为什么要把弦适当绷紧或放松？发出 C 调“do”（频率 $256\,\mathrm{Hz}$）的弦长半米，弦的线密度 $\rho_\ell$ 为 $1.5\,\mathrm{g/m}$。问弦中张力应为多大？
+\end{exercise}
+\begin{solution}
+两端固定弦的基频为
+\[
+f=\frac1{2L}\sqrt{\frac{T}{\rho_\ell}}.
+\]
+所以调节张力 $T$ 就能调节本征频率。代入
+\[
+L=0.5\,\mathrm m,
+\qquad
+\rho_\ell=1.5\times10^{-3}\,\mathrm{kg/m},
+\qquad
+f=256\,\mathrm{Hz},
+\]
+得到
+\[
+T=(2Lf)^2\rho_\ell
+=(256)^2(1.5\times10^{-3})
+\simeq98.3\,\mathrm N.
+\]
+故
+\[
+\boxed{T\simeq98.3\,\mathrm N}.
+\]
+\end{solution}
+
+\begin{exercise}[16.11]\label{ex:u:16.11}
+下图是一个玻璃瓶，可作为声振动的共振器，叫做亥姆霍兹共振器。试估算它的本征频率。[提示：把瓶颈的那一部分空气整体作为质点看待，体积 $V_0$ 的空气则作为弹簧垫看待，弹簧垫的弹性力可由物态方程“$pV^\gamma=\text{常量}$”微分而得到。]
+\begin{center}
+  \includegraphics[width=.50\linewidth]{upper/figures/original_fig_16_11.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+设瓶颈截面积为 $S$、有效长度为 $l$，空气密度为 $\rho$。瓶颈空气柱的等效质量为
+\[
+m=\rho Sl.
+\]
+若空气柱向瓶内移动 $x$，腔体体积改变 $\Delta V=Sx$。由绝热关系 $pV^\gamma=\text{常量}$，在平衡态附近
+\[
+\Delta p=-\gamma\frac{p}{V_0}\Delta V
+=-\gamma\frac{pS}{V_0}x.
+\]
+因而作用在空气柱上的恢复力
+\[
+F=S\Delta p=-\frac{\gamma pS^2}{V_0}x,
+\]
+等效劲度系数 $k_{\rm eff}=\gamma pS^2/V_0$。于是
+\[
+\omega_0^2=\frac{k_{\rm eff}}m
+=\frac{\gamma pS}{\rho lV_0}.
+\]
+利用声速 $v^2=\gamma p/\rho$，得到
+\[
+\boxed{\omega_0=v\sqrt{\frac{S}{lV_0}},\qquad
+f_0=\frac{v}{2\pi}\sqrt{\frac{S}{lV_0}}}.
+\]
+\end{solution}
+
+\begin{exercise}[16.12]\label{ex:u:16.12}
+火车以 $20\,\mathrm{m/s}$ 的速度行驶，车上人员听到汽笛声调为 $300\,\mathrm{Hz}$。问迎向火车和目送火车离去两种情况下所听到的汽笛声调各为多大？在 $20^\circ\mathrm C$ 空气中，声速约 $340\,\mathrm{m/s}$。
+\end{exercise}
+\begin{solution}
+把汽笛看作随火车运动的声源，地面观察者静止。火车驶近时
+\[
+f_+=f\frac{v}{v-v_s}
+=300\frac{340}{340-20}
+\simeq318.75\,\mathrm{Hz},
+\]
+驶离时
+\[
+f_-=f\frac{v}{v+v_s}
+=300\frac{340}{340+20}
+\simeq283.33\,\mathrm{Hz}.
+\]
+所以
+\[
+\boxed{f_+\simeq319\,\mathrm{Hz},\qquad f_-\simeq283\,\mathrm{Hz}}.
+\]
+\end{solution}
+
+\begin{exercise}[16.13]\label{ex:u:16.13}
+在大教室中，教师手拿振动的音叉，站立不动，学生听到的声音频率 $f$ 为 $1020\,\mathrm{Hz}$。若教师以速度 $v_0=0.5\,\mathrm{m/s}$ 朝黑板匀速走去，则后面的学生将会听到拍音，试解释这一现象，并计算拍频是多少。（设空气中声速为 $340\,\mathrm{m/s}$。）
+\end{exercise}
+\begin{solution}
+学生听到两列声波：一列是音叉直接传来的声波，声源远离学生；另一列先传播到黑板，被黑板反射后再传给学生。对黑板而言音叉正在接近，因此两列波的多普勒频移方向相反。
+
+直接声的频率为
+\[
+f_1=f\frac{v}{v+v_0},
+\]
+黑板接收到并反射出的频率为
+\[
+f_2=f\frac{v}{v-v_0}.
+\]
+故拍频
+\[
+f_b=f_2-f_1
+=fv\left(\frac1{v-v_0}-\frac1{v+v_0}\right)
+=\frac{2fvv_0}{v^2-v_0^2}.
+\]
+代入数值得
+\[
+\boxed{f_b\simeq3.00\,\mathrm{Hz}}.
+\]
+\end{solution}
+
+\begin{exercise}[16.14]\label{ex:u:16.14}
+深水波的色散关系为
+\[
+\omega^2=gk+\frac{T}{\rho}k^3.
+\]
+试计算深水波的群速。
+\end{exercise}
+\begin{solution}
+群速定义为
+\[
+v_g=\frac{\mathrm d\omega}{\mathrm dk}.
+\]
+对色散关系微分：
+\[
+2\omega\frac{\mathrm d\omega}{\mathrm dk}
+=g+3\frac{T}{\rho}k^2.
+\]
+因此
+\[
+\boxed{v_g=\frac{g}{2\omega}+\frac{3T}{2\rho\omega}k^2
+=\frac{g+3(T/\rho)k^2}{2\sqrt{gk+(T/\rho)k^3}}}.
+\]
+\end{solution}
+
+\begin{exercise}[16.15]\label{ex:u:16.15}
+两个相干波源，频率为 $100\,\mathrm{Hz}$，相位差为 $\pi$，两者相距 $20\,\mathrm m$。在两波源的中垂线上距波源为 $15\,\mathrm m$ 的点，它的振动情况如何？波速为 $10\,\mathrm{m/s}$。
+\end{exercise}
+\begin{solution}
+中垂线上任一点到两个波源的距离相等，所以传播造成的相位差为零；到达该点的两列波仍保持源的相位差 $\pi$。若两源振幅相同，则两列波始终反相，完全相消。
+\[
+\boxed{\text{该点不振动；事实上中垂线上各点均为相消点。}}
+\]
+给出的频率、波速只决定波长 $\lambda=v/f=0.10\,\mathrm m$，不改变这一结论。
+\end{solution}
