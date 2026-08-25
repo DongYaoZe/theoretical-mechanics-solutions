@@ -35,15 +35,395 @@
 \textbf{答案 9.18：} $S=-Et+W$，其中 $W$ 为原书答案页 468 所列径向和角向积分。
 \end{oddanswers}
 
-\begin{exercise}\label{ex:9.1}验证给定正则变换并求母函数 $U_1(q,Q)$。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.2}验证给定的正则变换关系。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.3}验证线性变换为正则变换并求其参数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.4}求同一正则变换的四类母函数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.5}求给定正则变换的第三类母函数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.6}求给定正则变换的第四类母函数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.7}验证正则变换的泊松括号关系。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.8}验证另一组正则变换和泊松括号关系。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:9.9}对谐振子作随时间旋转的正则变换，求变换后的哈密顿函数。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:9.1}验证给定正则变换并求母函数 $U_1(q,Q)$。\end{exercise}\begin{solution}
+原题给出的变换为
+\[
+ Q=\ln\!\left(\frac{\sin p}{q}\right),\qquad P=q\cot p.
+\]
+先用泊松括号检验。由
+\[
+ Q_q=-\frac1q,\quad Q_p=\cot p,\quad
+ P_q=\cot p,\quad P_p=-q\csc^2p,
+\]
+有
+\[
+ \{Q,P\}_{q,p}=Q_qP_p-Q_pP_q
+ =\csc^2p-\cot^2p=1,
+\]
+故该变换为正则变换。
+
+对第一类母函数采用
+\[
+ p=\frac{\partial U_1}{\partial q},\qquad
+ P=-\frac{\partial U_1}{\partial Q}.
+\]
+由 $e^Q=\sin p/q$ 得
+\[
+ \sin p=qe^Q,\qquad
+ p=\arcsin(qe^Q),\qquad
+ P=e^{-Q}\sqrt{1-q^2e^{2Q}},
+\]
+其中根号符号与所取的 $p$ 分支一致。于是先对 $q$ 积分：
+\[
+ U_1=\int \arcsin(qe^Q)\,dq
+ =q\arcsin(qe^Q)+e^{-Q}\sqrt{1-q^2e^{2Q}}+f(Q).
+\]
+再求 $Q$ 偏导，前两项恰给出 $-P$，故 $f'(Q)=0$。常数略去后
+\[
+ \boxed{U_1(q,Q)=q\arcsin(qe^Q)+e^{-Q}\sqrt{1-q^2e^{2Q}}}.
+\]
+这与原书附录答案一致。
+\end{solution}
+\begin{exercise}\label{ex:9.2}验证给定的正则变换关系。\end{exercise}\begin{solution}
+原题变换为
+\[
+ Q=\ln(1+\sqrt q\cos p),\qquad
+ P=2(1+\sqrt q\cos p)\sqrt q\sin p.
+\]
+记 $a=\sqrt q$、$c=\cos p$、$s=\sin p$、$w=1+ac=e^Q$。则
+\[
+ Q_q=\frac{c}{2aw},\qquad Q_p=-\frac{as}{w},
+\]
+以及
+\[
+ P_q=\frac{s}{a}+2cs,\qquad
+ P_p=2ac+2a^2(c^2-s^2).
+\]
+因此
+\begin{align*}
+ \{Q,P\}_{q,p}
+ &=Q_qP_p-Q_pP_q\\
+ &=\frac{c[c+a(c^2-s^2)]+s[s+2acs]}{w}\\
+ &=\frac{1+ac}{w}=1.
+\end{align*}
+所以变换是正则的。
+
+原题还要求验证相应母函数。由 $e^Q-1=\sqrt q\cos p$，有
+\[
+ q=(e^Q-1)^2\sec^2p.
+\]
+对以 $(p,Q)$ 为变量的第二类母函数，教材约定
+\[
+ q=-\frac{\partial U_2}{\partial p},\qquad
+ P=-\frac{\partial U_2}{\partial Q}.
+\]
+取
+\[
+ \boxed{U_2(p,Q)=-(e^Q-1)^2\tan p},
+\]
+则
+\[
+ -U_{2,p}=(e^Q-1)^2\sec^2p=q,
+\]
+且
+\[
+ -U_{2,Q}=2e^Q(e^Q-1)\tan p
+ =2(1+\sqrt q\cos p)\sqrt q\sin p=P.
+\]
+故该母函数确实生成题给变换。
+\end{solution}
+\begin{exercise}\label{ex:9.3}验证线性变换为正则变换并求其参数。\end{exercise}\begin{solution}
+原题给出
+\[
+ Q=q^\alpha\cos(\beta p),\qquad
+ P=q^\alpha\sin(\beta p),
+\]
+要求确定使其成为正则变换的 $\alpha,\beta$。
+
+一自由度正则条件为 $\{Q,P\}_{q,p}=1$。各偏导为
+\[
+ Q_q=\alpha q^{\alpha-1}\cos(\beta p),\qquad
+ Q_p=-\beta q^\alpha\sin(\beta p),
+\]
+\[
+ P_q=\alpha q^{\alpha-1}\sin(\beta p),\qquad
+ P_p=\beta q^\alpha\cos(\beta p).
+\]
+故
+\[
+ \{Q,P\}_{q,p}
+ =\alpha\beta q^{2\alpha-1}
+   [\cos^2(\beta p)+\sin^2(\beta p)]
+ =\alpha\beta q^{2\alpha-1}.
+\]
+要使它对任意允许的 $q,p$ 恒等于 $1$，必须
+\[
+ 2\alpha-1=0,\qquad \alpha\beta=1.
+\]
+因此
+\[
+ \boxed{\alpha=\frac12,\qquad \beta=2}.
+\]
+与原书附录相符。
+\end{solution}
+\begin{exercise}\label{ex:9.4}求同一正则变换的四类母函数。\end{exercise}\begin{solution}
+原书本题实际要求由正则变换公式证明四组逆变换偏导关系。设
+\[
+ z=\binom q p,\qquad Z=\binom Q P,
+\]
+并把正则变换的雅可比矩阵写成分块形式
+\[
+ M=\frac{\partial(Q,P)}{\partial(q,p)}
+ =\begin{pmatrix}Q_q&Q_p\\ P_q&P_p\end{pmatrix}.
+\]
+正则条件等价于辛条件
+\[
+ M^{\mathsf T}JM=J,\qquad
+ J=\begin{pmatrix}0&I\\-I&0\end{pmatrix}.
+\]
+因此
+\[
+ M^{-1}=-JM^{\mathsf T}J
+ =\begin{pmatrix}
+ P_p^{\mathsf T}&-Q_p^{\mathsf T}\\
+ -P_q^{\mathsf T}&Q_q^{\mathsf T}
+ \end{pmatrix}.
+\]
+另一方面，$M^{-1}=\partial(q,p)/\partial(Q,P)$，逐项比较矩阵元即得
+\[
+ \boxed{\frac{\partial p_\alpha}{\partial Q_\beta}
+ =-\frac{\partial P_\beta}{\partial q_\alpha}},\qquad
+ \boxed{\frac{\partial q_\alpha}{\partial Q_\beta}
+ =\frac{\partial P_\beta}{\partial p_\alpha}},
+\]
+以及
+\[
+ \boxed{\frac{\partial p_\alpha}{\partial P_\beta}
+ =\frac{\partial Q_\beta}{\partial q_\alpha}},\qquad
+ \boxed{\frac{\partial q_\alpha}{\partial P_\beta}
+ =-\frac{\partial Q_\beta}{\partial p_\alpha}}.
+\]
+这正是原题所列四式；它们本质上是辛雅可比矩阵逆矩阵的四个分块关系。
+\end{solution}
+\begin{exercise}\label{ex:9.5}求给定正则变换的第三类母函数。\end{exercise}\begin{solution}
+原题给出的逐分量变换为
+\[
+ Q_\alpha=q_\alpha+\ln p_\alpha-e^{p_\alpha},\qquad
+ P_\alpha=p_\alpha,\qquad \alpha=1,\ldots,s.
+\]
+因为不同 $\alpha$ 的变量彼此独立，且
+\[
+ \frac{\partial Q_\alpha}{\partial q_\beta}=\delta_{\alpha\beta},
+ \qquad P_\alpha=p_\alpha,
+\]
+立即有 $\{Q_\alpha,P_\beta\}=\delta_{\alpha\beta}$，其余基本泊松括号为零，故这是正则变换。
+
+对 $U_3(q,P)$，教材约定
+\[
+ p_\alpha=\frac{\partial U_3}{\partial q_\alpha},\qquad
+ Q_\alpha=\frac{\partial U_3}{\partial P_\alpha}.
+\]
+由 $p_\alpha=P_\alpha$，先积分得
+\[
+ U_3=\sum_{\alpha=1}^s P_\alpha q_\alpha+f(P_1,\ldots,P_s).
+\]
+再由第二个生成关系
+\[
+ q_\alpha+\frac{\partial f}{\partial P_\alpha}
+ =q_\alpha+\ln P_\alpha-e^{P_\alpha},
+\]
+故
+\[
+ \frac{\partial f}{\partial P_\alpha}=\ln P_\alpha-e^{P_\alpha}.
+\]
+积分并略去常数，得到
+\[
+ \boxed{
+ U_3(q,P)=\sum_{\alpha=1}^s
+ \left[P_\alpha(q_\alpha-1+\ln P_\alpha)-e^{P_\alpha}\right]}.
+\]
+直接求偏导即可恢复原变换，结果与附录一致。
+\end{solution}
+\begin{exercise}\label{ex:9.6}求给定正则变换的第四类母函数。\end{exercise}\begin{solution}
+原题变换为
+\[
+ Q_\alpha=q_\alpha,\qquad
+ P_\alpha=p_\alpha+e^{-q_\alpha-1},
+ \qquad \alpha=1,\ldots,s.
+\]
+显然 $\{Q_\alpha,P_\beta\}=\delta_{\alpha\beta}$，且其余基本泊松括号为零，所以它是正则变换。
+
+由
+\[
+ P_\alpha-p_\alpha=e^{-q_\alpha-1}
+\]
+可反解为
+\[
+ q_\alpha=-1-\ln(P_\alpha-p_\alpha).
+\]
+对 $U_4(p,P)$，生成关系为
+\[
+ q_\alpha=-\frac{\partial U_4}{\partial p_\alpha},\qquad
+ Q_\alpha=\frac{\partial U_4}{\partial P_\alpha}.
+\]
+于是逐分量积分可取
+\[
+ U_4=-\sum_{\alpha=1}^s
+ (P_\alpha-p_\alpha)\ln(P_\alpha-p_\alpha).
+\]
+确实，令 $x_\alpha=P_\alpha-p_\alpha$，则
+\[
+ -\frac{\partial U_4}{\partial p_\alpha}
+ =-1-\ln x_\alpha=q_\alpha,
+\]
+而
+\[
+ \frac{\partial U_4}{\partial P_\alpha}
+ =-1-\ln x_\alpha=q_\alpha=Q_\alpha.
+\]
+故
+\[
+ \boxed{U_4(p,P)=-\sum_{\alpha=1}^s
+ (P_\alpha-p_\alpha)\ln(P_\alpha-p_\alpha)}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:9.7}验证正则变换的泊松括号关系。\end{exercise}\begin{solution}
+原题给第一类母函数
+\[
+ U_1(q,Q)=-4q_1q_2+2e^{Q_1+2q_1}+4e^{2Q_2+q_2}.
+\]
+第一类母函数满足
+\[
+ p_i=\frac{\partial U_1}{\partial q_i},\qquad
+ P_i=-\frac{\partial U_1}{\partial Q_i}.
+\]
+因此
+\[
+ p_1=-4q_2+4e^{Q_1+2q_1},\qquad
+ P_1=-2e^{Q_1+2q_1},
+\]
+\[
+ p_2=-4q_1+4e^{2Q_2+q_2},\qquad
+ P_2=-8e^{2Q_2+q_2}.
+\]
+从第一组式子有
+\[
+ e^{Q_1+2q_1}=\frac{p_1+4q_2}{4},
+\]
+故
+\[
+ Q_1=\ln\frac{p_1+4q_2}{4}-2q_1,\qquad
+ P_1=-\frac12(p_1+4q_2).
+\]
+同理由第二组得到
+\[
+ e^{2Q_2+q_2}=\frac{p_2+4q_1}{4},
+\]
+从而
+\[
+ Q_2=\frac12\ln\frac{p_2+4q_1}{4}-\frac12q_2,\qquad
+ P_2=-2(p_2+4q_1).
+\]
+所以题给母函数生成的正则变换为
+\[
+ \boxed{
+ \begin{aligned}
+ Q_1&=\ln\frac{p_1+4q_2}{4}-2q_1,&
+ P_1&=-\frac12(p_1+4q_2),\\
+ Q_2&=\frac12\ln\frac{p_2+4q_1}{4}-\frac12q_2,&
+ P_2&=-2(p_2+4q_1).
+ \end{aligned}}
+\]
+在实变量范围还应取对数自变量为正。结果逐项与原书附录 9.7 相符。
+\end{solution}
+\begin{exercise}\label{ex:9.8}验证另一组正则变换和泊松括号关系。\end{exercise}\begin{solution}
+原题给出以 $(p,Q)$ 为自变量的母函数
+\[
+ U_2(p,Q)=-p_1^2p_2^2+\ln(Q_1+p_1)+\ln(Q_2+p_2).
+\]
+按教材约定
+\[
+ q_i=-\frac{\partial U_2}{\partial p_i},\qquad
+ P_i=-\frac{\partial U_2}{\partial Q_i}.
+\]
+于是
+\[
+ q_1=2p_1p_2^2-\frac1{Q_1+p_1},\qquad
+ P_1=-\frac1{Q_1+p_1},
+\]
+\[
+ q_2=2p_1^2p_2-\frac1{Q_2+p_2},\qquad
+ P_2=-\frac1{Q_2+p_2}.
+\]
+由第一行
+\[
+ \frac1{Q_1+p_1}=2p_1p_2^2-q_1,
+\]
+故
+\[
+ Q_1=\frac1{2p_1p_2^2-q_1}-p_1,\qquad
+ P_1=q_1-2p_1p_2^2.
+\]
+同理
+\[
+ Q_2=\frac1{2p_1^2p_2-q_2}-p_2,\qquad
+ P_2=q_2-2p_1^2p_2.
+\]
+因此
+\[
+ \boxed{
+ \begin{aligned}
+ Q_1&=\frac1{2p_1p_2^2-q_1}-p_1,&
+ P_1&=q_1-2p_1p_2^2,\\
+ Q_2&=\frac1{2p_1^2p_2-q_2}-p_2,&
+ P_2&=q_2-2p_1^2p_2.
+ \end{aligned}}
+\]
+这些式子由母函数直接产生，因而自动满足正则泊松括号关系；分母不得为零。与原书附录 9.8 一致。
+\end{solution}
+\begin{exercise}\label{ex:9.9}对谐振子作随时间旋转的正则变换，求变换后的哈密顿函数。\end{exercise}\begin{solution}
+原题给第三类母函数
+\[
+ U_3(q,P,t)=(q_1\cos\omega t+q_2\sin\omega t)P_1
+ +(-q_1\sin\omega t+q_2\cos\omega t)P_2+q_3P_3.
+\]
+记 $c=\cos\omega t$、$s=\sin\omega t$。由
+\[
+ Q_i=\frac{\partial U_3}{\partial P_i},\qquad
+ p_i=\frac{\partial U_3}{\partial q_i},
+\]
+先得坐标旋转
+\[
+ Q_1=cq_1+sq_2,\qquad
+ Q_2=-sq_1+cq_2,\qquad Q_3=q_3,
+\]
+以及
+\[
+ p_1=cP_1-sP_2,\qquad
+ p_2=sP_1+cP_2,\qquad p_3=P_3.
+\]
+反解动量即
+\[
+ P_1=cp_1+sp_2,\qquad
+ P_2=-sp_1+cp_2,\qquad P_3=p_3.
+\]
+这两个变换都是同一正交旋转，所以
+\[
+ p_1^2+p_2^2+p_3^2=P_1^2+P_2^2+P_3^2,\qquad
+ r^2=q_1^2+q_2^2+q_3^2=Q_1^2+Q_2^2+Q_3^2\equiv R^2.
+\]
+
+母函数显含时间时，新哈密顿函数为
+\[
+ K=H+\frac{\partial U_3}{\partial t}.
+\]
+由 $\dot Q_1=\omega Q_2$、$\dot Q_2=-\omega Q_1$，可得
+\[
+ \frac{\partial U_3}{\partial t}
+ =\omega(Q_2P_1-Q_1P_2).
+\]
+将原哈密顿函数
+\[
+ H=\frac1{2m}(p_1^2+p_2^2+p_3^2)+V(r)
+\]
+改写成新变量，最终得到
+\[
+ \boxed{
+ K(Q,P,t)=\frac1{2m}(P_1^2+P_2^2+P_3^2)+V(R)
+ +\omega(Q_2P_1-Q_1P_2)}.
+\]
+最后一项就是随旋转坐标系出现的 $-\boldsymbol\omega\!\cdot\!\mathbf L$ 项，因为 $L_z=Q_1P_2-Q_2P_1$。这与原书附录 9.9 完全一致。
+\end{solution}
 \begin{exercise}\label{ex:9.10}求给定正则变换的母函数。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:9.11}运用哈密顿--雅可比方程研究重力场中的抛体问题。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:9.12}运用哈密顿--雅可比方程研究对称刚体的定点运动。\end{exercise}\begin{solution}\end{solution}
