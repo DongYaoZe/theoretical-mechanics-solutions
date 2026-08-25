@@ -21,7 +21,39 @@
 \textbf{答案 13.19：} $r=(3/2)\sqrt{2\eta v/(\rho-\rho_0)g}$，$m=9\sqrt2\pi[\eta v/(\rho-\rho_0)g]^{3/2}$。
 \end{oddanswers}
 
-\begin{exercise}\label{ex:13.1}在静止流体中没有切应力，试由应力条件导出无粘流体的欧拉方程。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:13.1}在静止流体中没有切应力，试由应力条件导出无粘流体的欧拉方程。\end{exercise}\begin{solution}
+流体中所谓“没有切应力”，应理解为任意取向的微小面元上，面力都只有法向分量。设应力张量为 $\boldsymbol{P}=(p_{ij})$。若对任意单位法向 $\boldsymbol{n}$，面力 $\boldsymbol{P}\boldsymbol{n}$ 都与 $\boldsymbol{n}$ 平行，则每一个方向都是 $\boldsymbol{P}$ 的本征方向，只可能有
+\[
+\boldsymbol{P}=-p\,\boldsymbol{I},\qquad p_{ij}=-p\delta_{ij},
+\]
+其中 $p>0$ 表示通常所说的压强。特别地，所有切应力为零，而三个法向应力相等。
+
+先看静止流体。连续介质的平衡方程（原书式 (11.7.4)）可写为
+\[
+\frac{\partial p_{ij}}{\partial x_j}+f_i=0,
+\]
+$f_i$ 是单位体积所受体力。代入 $p_{ij}=-p\delta_{ij}$，得到
+\[
+-\frac{\partial p}{\partial x}+f_x=0,\qquad
+-\frac{\partial p}{\partial y}+f_y=0,\qquad
+-\frac{\partial p}{\partial z}+f_z=0,
+\]
+即
+\[
+\boxed{\ \boldsymbol{f}-\nabla p=0\ },
+\]
+这就是原书式 (13.2.2)--(13.2.3)。
+
+对无粘流体，同样有 $p_{ij}=-p\delta_{ij}$，但小体元不再平衡。由连续介质动力学方程（原书式 (11.8.1)）
+\[
+\rho\frac{D v_i}{Dt}=\frac{\partial p_{ij}}{\partial x_j}+f_i
+\]
+立即得到
+\[
+\boxed{\ \rho\frac{D\boldsymbol{v}}{Dt}=\boldsymbol{f}-\nabla p\ },
+\]
+即无粘流体的欧拉方程（原书式 (13.4.1)）。静止时 $D\boldsymbol v/Dt=0$，它又退化为上面的静力学方程。
+\end{solution}
 \begin{exercise}\label{ex:13.2}小车上有一口水柜，水沿小车方向长度为 $L$，小车以加速度 $a_0$ 前进，求水面形状及不溢出条件。
 \begin{figure}[ht]
 \centering
@@ -35,13 +67,208 @@
 \end{tikzpicture}
 \caption{习题 13.2 的加速水柜示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:13.3}马德堡半球是半球形，抽出空气后问需多大的力才能把两个半球分开。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:13.4}水坝为什么上窄下宽？求水坝每米坝段所受压力及对底边的力矩。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:13.5}离心机高速旋转时，试管内液体深度为 $h$，求管底压强。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:13.6}气压公式的推导中假定气体温度均匀，试改为多方指数关系并修订公式。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:13.7}圆柱形光滑玻璃筒内有顶棒，求顶棒所受压力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:13.8}风正对一堵墙吹来，风速为 $20\,\mathrm{m/s}$，求风对墙的压强。\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+取随小车一起运动的非惯性系，$x$ 轴沿小车加速度 $\boldsymbol a_0$ 方向，$y$ 轴竖直向上，并令 $x=0$ 在水柜后壁。设静止时水深为 $h_0$，水面距敞口尚有余量 $h$。在小车系中，单位体积水所受有效体力为
+\[
+\boldsymbol f_{\rm eff}=-\rho a_0\boldsymbol e_x-\rho g\boldsymbol e_y.
+\]
+水相对于水柜静止，因此由静力平衡 $\nabla p=\boldsymbol f_{\rm eff}$，有
+\[
+\frac{\partial p}{\partial x}=-\rho a_0,\qquad
+\frac{\partial p}{\partial y}=-\rho g.
+\]
+积分得
+\[
+p=C-\rho(a_0x+gy).
+\]
+自由液面上 $p=p_0$，故 $a_0x+gy$ 为常数，自由面是一条直线，斜率为
+\[
+\frac{dy}{dx}=-\frac{a_0}{g}.
+\]
+又因水的体积不变，运动前后自由面的平均高度仍为 $h_0$：
+\[
+\frac1L\int_0^L y(x)\,dx=h_0.
+\]
+于是
+\[
+\boxed{\ y(x)=h_0+\frac{a_0L}{2g}-\frac{a_0}{g}x\ }.
+\]
+后壁处水面升高 $a_0L/(2g)$。要使它不超过原先距敞口的余量 $h$，必须
+\[
+\frac{a_0L}{2g}\le h,
+\qquad\boxed{\ a_0\le \frac{2gh}{L}\ }.
+\]
+
+由自由面条件确定积分常数，还可得到原题所要求的压强分布
+\[
+\boxed{
+ p=p_0+\rho g\left(h_0+\frac{a_0L}{2g}\right)-\rho(a_0x+gy)
+ }.
+\]
+令 $a_0\to0$ 时恢复水平自由面与通常的静水压分布，是对结果的直接检验。
+\end{solution}
+\begin{exercise}\label{ex:13.3}马德堡半球是半球形，抽出空气后问需多大的力才能把两个半球分开。\end{exercise}\begin{solution}
+设两个半球的结合面为大圆平面，取其法向为 $z$ 轴。球内空气已抽尽，可把内压近似取为零；球外大气压为 $p_0$。对一个半球，大气压在球面上的合力只有轴向分量。球面元为
+\[
+dA=R^2\sin\theta\,d\theta\,d\varphi,
+\]
+其轴向投影因子为 $\cos\theta$，故压紧半球的合力为
+\[
+F=p_0\int_0^{2\pi}\int_0^{\pi/2}
+\cos\theta\,R^2\sin\theta\,d\theta\,d\varphi
+=\pi R^2p_0.
+\]
+这也可理解为“均匀压强乘以半球在结合面上的投影面积”。因此要把两半球拉开，所需拉力至少为
+\[
+\boxed{\ F=\pi R^2p_0\ }.
+\]
+这里用的是投影面积 $\pi R^2$，不是球的表面积 $4\pi R^2$。
+\end{solution}
+\begin{exercise}\label{ex:13.4}水坝为什么上窄下宽？求水坝每米坝段所受压力及对底边的力矩。\end{exercise}\begin{solution}
+只需计算相对于大气压的表压。设坝的受水斜面与竖直方向夹角为 $\theta$，水深为 $H$；沿斜面从自由面向下量距离 $s$。该点的竖直深度为
+\[
+y=s\cos\theta,
+\]
+所以表压为 $p=\rho gy$。每米坝长上宽度取 $1$，有
+\[
+dF=p\,ds=\rho g s\cos\theta\,ds.
+\]
+受水斜面的总湿长为 $H/\cos\theta$，因此总压力
+\[
+F=\int_0^{H/\cos\theta}\rho g s\cos\theta\,ds
+=\boxed{\frac{\rho gH^2}{2\cos\theta}}.
+\]
+
+再求它对坝底边的力矩。位于 $s$ 处的微元到坝底边的距离是 $H/\cos\theta-s$，故
+\[
+M=\int_0^{H/\cos\theta}
+\left(\frac{H}{\cos\theta}-s\right)
+\rho g s\cos\theta\,ds
+=\boxed{\frac{\rho gH^3}{6\cos^2\theta}}.
+\]
+等效合力作用点距坝底沿斜面为 $M/F=H/(3\cos\theta)$。由于静水压随深度线性增大，坝的下部既承受更大的局部压力，又承担更大的抗倾覆要求，所以实际水坝必须做成上窄下宽。
+\end{solution}
+\begin{exercise}\label{ex:13.5}离心机高速旋转时，试管内液体深度为 $h$，求管底压强。\end{exercise}\begin{solution}
+按原书记号，试管沿半径方向近似水平放置，液柱长度为 $l$，试管底距转轴为 $L$，液体密度为 $\rho$，角速度为 $\omega$。于是自由液面所在半径为 $L-l$。
+
+在随离心机转动的参考系中，液体静止。忽略重力在试管轴向上的分量，沿半径 $r$ 的平衡条件为
+\[
+\frac{dp}{dr}=\rho\omega^2 r.
+\]
+自由液面与空气相接，$p(L-l)=p_0$。积分到试管底 $r=L$：
+\[
+\begin{aligned}
+p(L)-p_0
+&=\rho\omega^2\int_{L-l}^{L}r\,dr\\
+&=\frac12\rho\omega^2\left[L^2-(L-l)^2\right]\\
+&=\rho\omega^2l\left(L-\frac l2\right).
+\end{aligned}
+\]
+故试管底压强为
+\[
+\boxed{\ p_{\rm bottom}=p_0+\rho\omega^2l\left(L-\frac l2\right)\ }.
+\]
+当 $\omega\to0$ 时离心附加压强消失，符合预期。
+\end{solution}
+\begin{exercise}\label{ex:13.6}气压公式的推导中假定气体温度均匀，试改为多方指数关系并修订公式。\end{exercise}\begin{solution}
+取 $z$ 轴竖直向上，并在 $z=0$ 处令压强为 $p_0$。静止大气满足
+\[
+\frac{dp}{dz}=-\rho g.
+\]
+现在采用多方关系
+\[
+p=C\rho^n,
+\qquad\rho=\left(\frac pC\right)^{1/n}.
+\]
+代入静力方程，得到
+\[
+p^{-1/n}\,dp=-\frac{g}{C^{1/n}}\,dz.
+\]
+当 $n\ne1$ 时积分为
+\[
+\frac{n}{n-1}p^{(n-1)/n}
+=-\frac{g}{C^{1/n}}z+\text{常数}.
+\]
+利用 $p(0)=p_0$，得到修正后的气压公式
+\[
+\boxed{
+ p(z)=\left[
+ p_0^{(n-1)/n}-\frac{n-1}{nC^{1/n}}gz
+ \right]^{n/(n-1)}
+ }.
+\]
+括号内必须为正，这给出了该多方模型可适用的高度范围。作为核对，令 $n\to1$，即 $p=C\rho$，上式趋于
+\[
+p=p_0e^{-gz/C},
+\]
+正好恢复恒温模型的指数气压公式。
+\end{solution}
+\begin{exercise}\label{ex:13.7}圆柱形光滑玻璃筒内有顶棒，求顶棒所受压力。\end{exercise}\begin{solution}
+按原题设，棒的横截面积记为 $S$，长度为 $l>D$，棒密度为 $\rho$，水密度为 $\rho_0$，水深为 $h$。棒的两端与光滑杯壁接触。设棒与水平面的夹角为 $\alpha$，则由几何关系
+\[
+\cos\alpha=\frac Dl,\qquad
+\sin\alpha=\frac{q}{l},\qquad
+q\equiv\sqrt{l^2-D^2}.
+\]
+棒的重量为
+\[
+W=\rho Slg.
+\]
+水面以下的棒长为 $h/\sin\alpha=hl/q$，故浮力
+\[
+B=\rho_0gS\frac{hl}{q}.
+\]
+浮力作用于浸没棒段的中点。
+
+设两端对杯壁的水平压力大小均为 $N_h$。水平方向平衡立即说明两端水平力大小相同。对棒的下端取矩：上端水平反力的力臂为 $q$；棒重的水平力臂为 $D/2$；浮力作用点到下端的水平距离为
+\[
+\frac12\frac{hl}{q}\cos\alpha=\frac{hD}{2q}.
+\]
+因而
+\[
+N_hq=\frac{WD}{2}-\frac{BhD}{2q}.
+\]
+代入 $W,B$，得到棒两端对杯的水平压力
+\[
+\boxed{
+N_h=\left(\rho-\frac{h^2\rho_0}{l^2-D^2}\right)
+\frac{SlDg}{2\sqrt{l^2-D^2}}
+}.
+\]
+
+竖直方向只有下端承受杯底反力，故
+\[
+N_v+B-W=0.
+\]
+于是下端对杯的竖直压力为
+\[
+\boxed{
+N_v=lSg\left(\rho-\frac{h\rho_0}{\sqrt{l^2-D^2}}\right)
+}.
+\]
+这些式子假定棒仍保持题设的两端接触状态；若算得某一接触反力为负，则说明相应接触已经失效，需要改用新的接触状态重新列平衡方程。
+\end{solution}
+\begin{exercise}\label{ex:13.8}风正对一堵墙吹来，风速为 $20\,\mathrm{m/s}$，求风对墙的压强。\end{exercise}\begin{solution}
+取墙面上面积为 $A$ 的一块区域作控制面。单位时间撞到该区域的空气质量为
+\[
+\dot m=\rho Av,
+\]
+其中 $v=20\,\mathrm{m/s}$。题目说明空气撞墙后不弹回，因此其法向速度从 $v$ 降到零。由法向动量定理，墙对空气的平均力大小为
+\[
+F=\dot m\,v=\rho Av^2.
+\]
+故风对墙的平均压强
+\[
+p=\frac FA=\rho v^2
+=1.3\times(20)^2
+=520\,\mathrm{N/m^2}.
+\]
+所以
+\[
+\boxed{\ p=520\,\mathrm{N/m^2}\ }.
+\]
+这里使用的是题目给定的“撞墙后法向速度降为零”的动量通量模型；结果的量纲为 $\mathrm{kg\,m^{-1}s^{-2}}=\mathrm{Pa}$。
+\end{solution}
 \begin{exercise}\label{ex:13.9}图示沸腾水中使液速保持一定的装置，改变阀门高度可改变流速，说明其原理。
 \begin{figure}[ht]
 \centering
@@ -58,7 +285,21 @@
 \end{tikzpicture}
 \caption{习题 13.9 的恒速出流装置示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+这是静脉滴注装置的恒压头原理。与外界相通的进气管下端为 $A$。开始滴注后，瓶内液面下降使瓶内气体压强略低于大气压；很快空气便从进气管进入，直至管口 $A$ 恰好成为气液分界处。此后只要有液体流出，就有空气泡从 $A$ 补入，因此 $A$ 点始终满足
+\[
+p_A=p_0,
+\]
+即保持为大气压，而不随瓶内总液面的下降而改变。
+
+设滴注出口高度为 $z_B$，管口 $A$ 高度为 $z_A$。把 $A$ 看成管路的上游自由界面，它的总压头为
+\[
+H_A=\frac{p_0}{\rho g}+z_A,
+\]
+而出口通向外界时，出口压强也是固定的大气压。于是管路两端的可用压头差只由固定的高度差 $z_A-z_B$ 决定。管路几何和阀门开度不变时，流动阻力不变，故流量保持近似恒定，而不取决于瓶内大自由液面的实际高度。
+
+因此，改变管口 $A$ 的高度就是改变恒定的可用压头，从而改变稳定滴注速度。这也解释了原书答案所说的：滴注开始不久以后，$A$ 始终保持为气液分界面，所以该处压强保持为大气压。
+\end{solution}
 \begin{exercise}\label{ex:13.10}灭火喷筒向上喷水，给定喷口截面和流量，求水柱在指定高度的截面。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:13.11}大水槽侧壁有一系列小孔，证明各孔射出的水到达地面的速率相等。\end{exercise}\begin{solution}\end{solution}
 \begin{exercise}\label{ex:13.12}大水槽截面积为 $S$，水面高度为 $H$，槽底有小孔，求全部漏光所需时间及漏去一半所需时间。\end{exercise}\begin{solution}\end{solution}
