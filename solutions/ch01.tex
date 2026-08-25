@@ -1226,14 +1226,360 @@ v=\sqrt{0.031}\,\mathrm{m/s}\approx0.176\,\mathrm{m/s}.
 直管在光滑水平面上转动，管内质点与管壁有摩擦，求质点运动。
 \end{exercise}
 \begin{solution}
+按原书题意，管质量为 $M$、长为 $l$，质点质量为 $m$，摩擦系数为 $\mu$；初始时管的角速度为 $\omega_0$，质点距管中点为 $a$，相对管的初速为零。取管中点为相对坐标原点，令 $x$ 轴沿管并指向质点随后滑动的方向，$x$ 为质点相对管中点的坐标，$\omega=\dot\theta$。
+
+水平面内没有外力，所以系统质心作匀速直线运动；在质心系中，管绕其中点的转动惯量
+\[
+I_0=\frac{Ml^2}{12},\qquad \mu_r=\frac{mM}{m+M}
+\]
+为管和质点相对运动的约化质量。系统关于竖直轴的角动量守恒，故
+\[
+\left(I_0+\mu_r x^2\right)\omega
+ =\left(I_0+\mu_r a^2\right)\omega_0,
+\]
+即
+\[
+\boxed{\omega(x)=\omega_0
+\frac{Ml^2/12+mMa^2/(M+m)}{Ml^2/12+mMx^2/(M+m)}}.
+\]
+
+质点相对系统质心的沿管、垂直于管的加速度分量分别为
+\[
+\frac{M}{M+m}(\ddot x-\omega^2x),\qquad
+\frac{M}{M+m}(2\omega\dot x+\dot\omega x).
+\]
+管壁对质点的法向力还须承担竖直方向的重力，因此其合力大小为
+\[
+N=\sqrt{m^2g^2+
+\left(2\omega\dot x+\dot\omega x\right)^2
+\frac{(mM)^2}{(m+M)^2}}.
+\]
+若 $x$ 的正向取为实际滑动方向，摩擦力沿 $-x$ 方向，故沿管方向的运动方程是
+\[
+\frac{mM}{M+m}(\ddot x-\omega^2x)=-\mu N,
+\]
+也就是
+\[
+\boxed{m\ddot x=m\omega^2x-\mu N\frac{M+m}{M}}.
+\]
+再由角动量守恒式微分可得
+\[
+\dot\omega=-\frac{2\mu_r x\dot x}{I_0+\mu_r x^2}\,\omega.
+\]
+以上方程配合
+\[
+x(0)=a,\qquad \dot x(0)=0,\qquad \omega(0)=\omega_0
+\]
+就唯一确定质点在管内的运动，直到 $|x|=l/2$ 离管。若运动中滑动方向反转，则摩擦项应写成 $-\mu N\,\operatorname{sgn}\dot x$。这与原书答案页 463 的方程组一致。
 \end{solution}
 
-\begin{exercise}\label{ex:1.35}轮船以 $20\,\mathrm{km/h}$ 匀速航行，发动机功率为 $5000\,\mathrm{kW}$，求所受阻力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:1.36}列车总重、功率和阻力已知，分别求指定速度下的加速度、最高速度及由静止启动的运动。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:1.37}质量相等的物体 $A,B$，用力将 $A$ 按下，放手后求 $B$ 是否跳起。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:1.38}列车最后一节车厢脱离后继续前进，求脱钩后列车停止前的距离。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:1.39}质点从光滑斜坡滑下并以水平初速度发射炮弹，求炮弹速度。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:1.40}以 $60^\circ$ 角、$10\,\mathrm{m/s}$ 速度将小球斜向上抛出，求与竖直墙碰撞后的运动。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:1.41}三个完全弹性的球静止排列在一直线上，依次碰撞后求第二球质量。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:1.42}手持均质软绳上端使其自由下垂，绳下端恰好触及桌面，放手后求桌面压力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:1.43}轻质线盘在地面上，尾端系轻气球，气球受力上升，求气球上升情况。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:1.35}轮船以 $20\,\mathrm{km/h}$ 匀速航行，发动机功率为 $5000\,\mathrm{kW}$，求所受阻力。\end{exercise}\begin{solution}
+原书题面给的是发动机功率 $5000$ 马力、机械效率 $\eta=60\%$。轮船匀速航行时，有效推进功率全部用来克服阻力。取公制马力 $1\,\mathrm{hp}=735\,\mathrm W$，则
+\[
+P_{\rm eff}=0.60\times5000\times735\ \mathrm W,
+\qquad
+v=20\,\mathrm{km/h}=\frac{20}{3.6}\,\mathrm{m/s}.
+\]
+由功率关系 $P_{\rm eff}=Fv$，
+\[
+F=\frac{0.60\times5000\times735}{20/3.6}
+ =3.969\times10^5\,\mathrm N.
+\]
+因此
+\[
+\boxed{F=3.969\times10^5\,\mathrm N}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:1.36}列车总重、功率和阻力已知，分别求指定速度下的加速度、最高速度及由静止启动的运动。\end{exercise}\begin{solution}
+按原书数据取列车质量
+\[
+m=5.0\times10^5\,\mathrm{kg},
+\]
+机车保持恒功率
+\[
+\mathcal P=600\,\mathrm{kW}=6.0\times10^5\,\mathrm W,
+\]
+总阻力为常量
+\[
+R=4.9\times10^5\,\mathrm N.
+\]
+速度为 $v$ 时，牵引力由 $Fv=\mathcal P$ 得
+\[
+F=\frac{\mathcal P}{v},
+\]
+所以运动方程为
+\[
+m\frac{\mathrm dv}{\mathrm dt}=\frac{\mathcal P}{v}-R.
+\]
+
+(i) 当 $v=1\,\mathrm{m/s}$ 时，
+\[
+a=\frac{\mathcal P/v-R}{m}
+ =\frac{6.0\times10^5-4.9\times10^5}{5.0\times10^5}
+ =\boxed{0.22\,\mathrm{m/s^2}}.
+\]
+
+(ii) 最高速度对应加速度趋于零，即牵引力恰与阻力平衡：
+\[
+v_{\max}=\frac{\mathcal P}{R}
+ =\frac{6.0}{4.9}
+ =\boxed{1.22\,\mathrm{m/s}}.
+\]
+这个速度只是在恒功率模型下渐近达到。
+
+(iii) 由静止起动时，将运动方程分离变量：
+\[
+\mathrm dt=\frac{mv}{\mathcal P-Rv}\,\mathrm dv.
+\]
+从 $0$ 积分到 $v$，得到
+\[
+t=\frac{m\mathcal P}{R^2}
+\ln\frac{\mathcal P}{\mathcal P-Rv}-\frac{m}{R}v.
+\]
+代入数值即
+\[
+\boxed{t=1.25\ln\frac{6}{6-4.9v}-1.02v},
+\]
+其中 $t$ 用秒、$v$ 用 $\mathrm{m/s}$。若还要位置，可再用 $\mathrm dx=v\,\mathrm dt$ 得
+\[
+x=m\left[
+\frac{\mathcal P^2}{R^3}\ln\frac{\mathcal P}{\mathcal P-Rv}
+-\frac{\mathcal P v}{R^2}-\frac{v^2}{2R}
+\right],
+\]
+与上式联立即给出由静止启动的完整运动。
+\end{solution}
+\begin{exercise}\label{ex:1.37}质量相等的物体 $A,B$，用力将 $A$ 按下，放手后求 $B$ 是否跳起。\end{exercise}\begin{solution}
+按原书图 1.37，$A$、$B$ 质量均为 $m$，二者由竖直弹簧连接，$B$ 起初放在地面上。设弹簧劲度系数为 $k$。未另加外力时，$A$ 静止，弹簧的压缩量为
+\[
+\delta_0=\frac{mg}{k}.
+\]
+
+用向下的力 $F$ 缓慢将 $A$ 再压低并从静止释放，则释放瞬间弹簧压缩量为
+\[
+\delta_i=\frac{mg+F}{k}.
+\]
+在 $B$ 尚未离地的阶段，弹簧下端可视为固定，$A$ 绕静平衡位置作简谐振动。相对于静平衡位置的振幅为 $F/k$，因此 $A$ 到达最高点时，弹簧的形变量为
+\[
+\delta_{\min}=\frac{mg-F}{k}.
+\]
+若 $F>mg$，此时弹簧已经由压缩变为伸长，向上拉 $B$ 的最大拉力为
+\[
+T_{\max}=k\frac{F-mg}{k}=F-mg.
+\]
+要使 $B$ 恰好失去地面的支持，需 $T_{\max}\ge mg$，于是
+\[
+F-mg\ge mg.
+\]
+故条件为
+\[
+\boxed{F\ge 2mg}.
+\]
+等号时地面对 $B$ 的支持力恰降为零；再大时 $B$ 会真正跳起。
+\end{solution}
+\begin{exercise}\label{ex:1.38}列车最后一节车厢脱离后继续前进，求脱钩后列车停止前的距离。\end{exercise}\begin{solution}
+原书答案所采用的模型是：脱钩前列车匀速行驶，各节车厢的阻力与质量成正比，脱钩后机车牵引力保持不变。设单位质量受到的阻力为 $q$，脱钩瞬间共同速度为 $v_0$。最后一节质量为 $m$，列车原总质量为 $M$。
+
+脱钩后最后一节只受阻力，减速度大小为 $q$。它前进距离 $l$ 后停止，因此
+\[
+v_0^2=2ql,
+\qquad
+t_* =\frac{v_0}{q}
+\]
+是它的停止时刻。
+
+脱钩前匀速，故机车牵引力为
+\[
+F=qM.
+\]
+脱钩后剩余列车质量为 $M-m$，其阻力变为 $q(M-m)$，而牵引力仍为 $qM$，于是加速度
+\[
+a=\frac{qM-q(M-m)}{M-m}
+ =\frac{qm}{M-m}.
+\]
+在时间 $t_*$ 内，剩余列车前进
+\[
+s=v_0t_*+\frac12at_*^2.
+\]
+利用 $v_0^2=2ql$ 化简：
+\[
+s=2l+\frac{m}{M-m}l.
+\]
+此时脱落车厢只走了 $l$，故两者间距为
+\[
+s-l=l+\frac{m}{M-m}l
+=\boxed{\frac{lM}{M-m}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:1.39}质点从光滑斜坡滑下并以水平初速度发射炮弹，求炮弹速度。\end{exercise}\begin{solution}
+按原书题意，大炮沿与水平面成 $\alpha$ 的光滑斜坡从静止滑下距离 $l$，炮身重 $P$，炮弹重 $p$；发射方向水平，并要求发射后炮身瞬时静止。
+
+发射前炮身和炮弹作为整体滑下。由机械能守恒，若发射前共同速度为 $u$，则
+\[
+\frac12\frac{P+p}{g}u^2=(P+p)l\sin\alpha,
+\]
+所以
+\[
+u=\sqrt{2gl\sin\alpha}.
+\]
+
+发射过程极短，重力冲量可忽略；斜坡光滑，支持力的冲量垂直于斜坡，因此沿斜坡方向的总动量守恒。发射后炮身静止；设炮弹的水平速度为 $v$，它在斜坡方向的分量为 $v\cos\alpha$。于是
+\[
+\frac{P+p}{g}u=\frac{p}{g}v\cos\alpha.
+\]
+故
+\[
+\boxed{
+v=\frac{P+p}{p\cos\alpha}\sqrt{2gl\sin\alpha}
+=\frac{\sqrt{2gl}\,(P+p)\sqrt{\sin\alpha}}{p\cos\alpha}
+}.
+\]
+这与原书答案页 463 一致。
+\end{solution}
+\begin{exercise}\label{ex:1.40}以 $60^\circ$ 角、$10\,\mathrm{m/s}$ 速度将小球斜向上抛出，求与竖直墙碰撞后的运动。\end{exercise}\begin{solution}
+原书给出墙距抛出点 $3\,\mathrm m$，碰撞恢复系数为 $e$。取 $x$ 轴水平指向墙，$y$ 轴竖直向上，并按通常的光滑竖直墙碰撞模型处理。抛出瞬间
+\[
+v_{0x}=10\cos60^\circ=5\,\mathrm{m/s},
+\qquad
+v_{0y}=10\sin60^\circ=5\sqrt3\,\mathrm{m/s}.
+\]
+到墙所需时间
+\[
+t_c=\frac{3}{5}=0.60\,\mathrm s.
+\]
+取 $g=9.8\,\mathrm{m/s^2}$，碰墙高度为
+\[
+y_c=5\sqrt3\,(0.60)-\frac12g(0.60)^2
+\approx\boxed{3.43\,\mathrm m}.
+\]
+碰前的竖直速度为
+\[
+v_{y-}=5\sqrt3-g(0.60)\approx2.78\,\mathrm{m/s}.
+\]
+
+碰撞只改变垂直于墙的速度分量。由恢复系数定义，碰后
+\[
+v_{x+}=-e v_{x-}=-5e\,\mathrm{m/s},
+\qquad
+v_{y+}=v_{y-}=2.78\,\mathrm{m/s}.
+\]
+因此若以碰撞后经过的时间记为 $\tau=t-t_c$，则
+\[
+\boxed{
+\begin{aligned}
+x(\tau)&=3-5e\,\tau,\\
+y(\tau)&=3.43+2.78\,\tau-4.9\tau^2.
+\end{aligned}}
+\]
+即碰后仍作抛体运动，水平初速度大小为 $5e\,\mathrm{m/s}$、方向离墙，竖直初速度为 $2.78\,\mathrm{m/s}$。
+\end{solution}
+\begin{exercise}\label{ex:1.41}三个完全弹性的球静止排列在一直线上，依次碰撞后求第二球质量。\end{exercise}\begin{solution}
+设三球质量依次为 $m_1,m_2,m_3$，第一球初速度为 $v_1$，第二、三球初始静止。对一维完全弹性碰撞，质量为 $m_a$、速度为 $u$ 的球撞上静止的质量 $m_b$ 后，后者速度为
+\[
+\frac{2m_a}{m_a+m_b}u.
+\]
+因此第一次碰撞后第二球速度
+\[
+u_2=\frac{2m_1}{m_1+m_2}v_1,
+\]
+第二球再与第三球碰撞后，第三球速度为
+\[
+v_3=\frac{2m_2}{m_2+m_3}u_2
+=\frac{4m_1m_2}{(m_1+m_2)(m_2+m_3)}v_1.
+\]
+固定 $m_1,m_3,v_1$，只需使
+\[
+f(m_2)=\frac{m_2}{(m_1+m_2)(m_2+m_3)}
+\]
+最大。令对数导数为零：
+\[
+\frac1{m_2}-\frac1{m_1+m_2}-\frac1{m_2+m_3}=0,
+\]
+化简得
+\[
+m_2^2=m_1m_3.
+\]
+又因 $m_2\to0$ 或 $m_2\to\infty$ 时 $v_3\to0$，该驻点确为最大值。故
+\[
+\boxed{m_2=\sqrt{m_1m_3}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:1.42}手持均质软绳上端使其自由下垂，绳下端恰好触及桌面，放手后求桌面压力。\end{exercise}\begin{solution}
+设软绳线密度为 $\rho$，到某时刻已有长度 $x$ 落在桌面上。理想软绳在到达桌面以前作自由落体，因而若落绳速度为 $v=\dot x$，从静止释放有
+\[
+v^2=2gx.
+\]
+
+桌面所受压力有两部分。第一部分是已经静止在桌面上的绳段重量
+\[
+N_1=\rho gx.
+\]
+第二部分来自连续到达桌面的绳元被制动到静止所产生的动量流。单位时间到达的质量为
+\[
+\frac{\mathrm dm}{\mathrm dt}=\rho v,
+\]
+每单位质量需要消去的竖直动量为 $v$，故附加压力
+\[
+N_2=\frac{\mathrm dm}{\mathrm dt}v=\rho v^2=2\rho gx.
+\]
+于是总压力
+\[
+N=N_1+N_2=3\rho gx.
+\]
+而已落在桌面上的绳重正是 $\rho gx$，所以
+\[
+\boxed{N=3\times\text{（已落于桌上之绳重）}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:1.43}轻质线盘在地面上，尾端系轻气球，气球受力上升，求气球上升情况。\end{exercise}\begin{solution}
+按原书题意，均质软绳全长为 $l$，线密度为 $\rho$，绳盘在地面上，绳尾系于质量忽略的气球，气球受恒定升力 $B$。在尚有绳留在地面上的阶段，设气球高度为 $x$；此时被提起并随气球运动的绳长也是 $x$，其质量为 $\rho x$，速度为 $\dot x$。
+
+新加入运动部分的绳元原来静止在地面上，所以对正在运动的变质量部分写竖直动量方程：
+\[
+\frac{\mathrm d}{\mathrm dt}(\rho x\dot x)=B-\rho xg.
+\]
+展开得
+\[
+\rho x\ddot x+\rho\dot x^2=B-\rho xg.
+\]
+令 $u=\dot x^2$，利用 $\ddot x=\tfrac12\,\mathrm du/\mathrm dx$，有
+\[
+\frac{x}{2}\frac{\mathrm du}{\mathrm dx}+u=\frac{B}{\rho}-gx.
+\]
+乘以 $2x$ 后积分：
+\[
+\frac{\mathrm d}{\mathrm dx}(x^2u)
+=2\frac{B}{\rho}x-2gx^2,
+\]
+从而
+\[
+u=\frac{B}{\rho}-\frac{2g}{3}x+\frac{C}{x^2}.
+\]
+为避免 $x\to0^+$ 时速度发散，只能取 $C=0$，于是
+\[
+\dot x^2=\frac{B}{\rho}-\frac{2g}{3}x.
+\]
+取上升支并令 $x(0)=0$，积分得到
+\[
+\boxed{x(t)=\sqrt{\frac{B}{\rho}}\,t-\frac{gt^2}{6}}.
+\]
+这正是原书答案。它同时暴露了“无质量气球＋初始运动绳长为零”这一理想模型的奇点：
+\[
+\dot x(0^+)=\sqrt{B/\rho}\ne0,
+\]
+而释放前速度为零，因此形式上初始加速度无穷大。若计入气球质量，这个奇点消失，但原书指出积分将变为椭圆积分。
+
+上述公式适用于仍有绳在地面上的阶段 $0<x<l$。由
+\[
+\dot x^2(l)=\frac{B}{\rho}-\frac{2gl}{3}
+\]
+可见，只有当 $B\ge 2\rho gl/3$ 时气球才会在首次上升过程中把整根绳提离地面；若达不到此条件，则在
+\[
+x_{\max}=\frac{3B}{2\rho g}<l
+\]
+处先停止上升。若整根绳已提起，则以后总质量固定为 $\rho l$，再按
+\[
+\ddot x=\frac{B}{\rho l}-g
+\]
+接续运动。
+\end{solution}
