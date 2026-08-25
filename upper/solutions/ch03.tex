@@ -1,0 +1,588 @@
+\chapter{运动定律与非惯性参考系}
+
+\begin{exercise}[8.1]\label{ex:u:8.1}
+以不变的划速 $u$ 划船渡河，河中水流均匀，各处流速都是 $v_0$。要想划到正对岸登陆，问应向什么方向划？
+\end{exercise}
+\begin{solution}
+取河水流向为 $x$ 轴正向，正对岸方向为 $y$ 轴正向。设船头相对正对岸方向向上游偏转角 $\theta$，则船相对水的速度在 $x$ 方向的分量为 $-u\sin\theta$，水流速度为 $v_0$。要使船的对地速度没有顺流分量，应满足
+\[
+-u\sin\theta+v_0=0.
+\]
+因此船头应偏向目标点的上游，并且
+\[
+\boxed{\theta=\arcsin\frac{v_0}{u}}.
+\]
+只有 $u>v_0$ 时才能在有限时间内到达正对岸；此时横渡速度为 $u\cos\theta=\sqrt{u^2-v_0^2}$。
+\end{solution}
+
+\begin{exercise}[8.2]\label{ex:u:8.2}
+某人划船逆流航行，经过某桥时，渔竿落入水中顺流漂行。半小时后发觉渔竿失落，掉头追赶，终于在桥的下游 $5\,\mathrm{km}$ 处赶上渔竿。设划速始终不变，求流速。
+\end{exercise}
+\begin{solution}
+在随水流匀速平动的参考系中，渔竿落水后静止不动。设船相对水的划速为 $u$。船在发现渔竿前逆流划了 $0.5\,\mathrm{h}$，因此在水流参考系中离开渔竿的距离为
+\[
+u\times0.5\,\mathrm{h}.
+\]
+掉头后仍以同样的相对水速 $u$ 返回，故追到渔竿还需 $0.5\,\mathrm{h}$。渔竿从落水到被追上一共漂流
+\[
+T=1.0\,\mathrm{h}.
+\]
+它相对地面在这段时间内漂过 $5\,\mathrm{km}$，所以水流速度为
+\[
+\boxed{v_0=\frac{5\,\mathrm{km}}{1\,\mathrm{h}}=5\,\mathrm{km/h}}.
+\]
+\end{solution}
+
+\begin{exercise}[8.3]\label{ex:u:8.3}
+直线 $AB$ 以匀速 $v_0$ 沿垂直于自身的速度运动。求直线与静止圆周的交点 $M$：（i）在直线上；（ii）在圆周上运动的速度。
+\begin{center}
+  \includegraphics[width=.48\linewidth]{upper/figures/original_fig_8_3.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取圆心为原点，令直线保持水平并以速度 $v_0$ 向下平动。设右侧交点为
+\[
+M=(x,y),\qquad x^2+y^2=R^2,
+\]
+则 $\dot y=-v_0$。对圆方程求导得
+\[
+x\dot x+y\dot y=0,
+\]
+所以
+\[
+\dot x=v_0\frac{y}{x}.
+\]
+设直线在圆内的弦所张圆心角的一半为 $\theta$，则
+\[
+y=R\cos\theta,\qquad x=R\sin\theta.
+\]
+因此交点相对直线沿直线方向的速度为
+\[
+\boxed{v_{M/AB}=\dot x=v_0\cot\theta=\frac{v_0}{\tan\theta}}.
+\]
+交点相对地面的绝对速度为
+\[
+\boldsymbol v_M=(v_0\cot\theta,-v_0),
+\]
+它与半径垂直，正是沿圆周的切向速度，其大小为
+\[
+\boxed{v_M=\sqrt{v_0^2\cot^2\theta+v_0^2}=\frac{v_0}{\sin\theta}}.
+\]
+\end{solution}
+
+\begin{exercise}[8.4]\label{ex:u:8.4}
+试用平动参考系重新研究 4.1 题、4.11 题的小楔子、6.2 题。
+\end{exercise}
+\begin{solution}
+对这几题都可把坐标轴固连在题中作平动的物体上，并保持坐标轴不转动。若该参考系相对惯性系的加速度为 $\boldsymbol A(t)$，质点在此系中的相对加速度为 $\boldsymbol a'$，则
+\[
+\boldsymbol a=\boldsymbol A+\boldsymbol a'.
+\]
+由牛顿第二定律
+\[
+m\boldsymbol a=\sum\boldsymbol F
+\]
+可写成平动非惯性系中的形式
+\[
+\boxed{m\boldsymbol a'=\sum\boldsymbol F-m\boldsymbol A}.
+\]
+因此重做 4.1、4.11 中的小楔子和 6.2 时，只需在原有真实力之外加入惯性力 $-m\boldsymbol A$，再沿各题允许的运动方向与约束法向投影。若所取参考系作匀速平动，则 $\boldsymbol A=0$，方程与惯性系完全相同；若作匀加速平动，则惯性力为恒力。这样得到的相对运动方程、约束反力和由速度合成得到的绝对运动均与惯性系解法一致。
+\end{solution}
+
+\begin{exercise}[8.5]\label{ex:u:8.5}
+光滑楔子以匀加速度 $a_0$ 沿水平面平动。质量为 $m$ 的质点沿楔子的光滑斜面滑下。求解质点运动情况以及质点对楔子的压力。
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_8_5.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+在随楔子平动的参考系中，除重力和支持力外还应加入惯性力 $-m\boldsymbol a_0$。设斜面倾角为 $\theta$，沿斜面向下取正方向。若楔子的加速度指向斜面的低端，则惯性力沿斜面向上的分量为 $ma_0\cos\theta$，故
+\[
+m a_{\rm rel}=mg\sin\theta-ma_0\cos\theta,
+\]
+即
+\[
+\boxed{a_{\rm rel}=g\sin\theta-a_0\cos\theta}.
+\]
+在斜面法向上相对加速度为零，于是
+\[
+N-mg\cos\theta-ma_0\sin\theta=0,
+\]
+从而
+\[
+\boxed{N=m\bigl(g\cos\theta+a_0\sin\theta\bigr)}.
+\]
+$N$ 是楔子对质点的支持力，质点对楔子的压力大小相同、方向相反。
+
+若楔子的加速度指向斜面的高端，只需令 $a_0\to-a_0$。两种方向合写为
+\[
+\boxed{a_{\rm rel}=g\sin\theta\mp a_0\cos\theta},\qquad
+\boxed{N=mg\left(\cos\theta\pm\frac{a_0}{g}\sin\theta\right)},
+\]
+其中上号对应楔子向斜面低端加速。
+\end{solution}
+
+\begin{exercise}[8.6]\label{ex:u:8.6}
+半径为 $R$ 的光滑钢丝圆圈保持其平面竖直，以匀加速度 $a_0$ 竖直向上运动。圈上穿有质量为 $m$ 的小环，求解小环的相对运动以及环对圆圈的压力。
+\end{exercise}
+\begin{solution}
+取随圆圈向上加速的平动参考系。惯性力为 $ma_0$ 竖直向下，因此小环所受的重力与惯性力合成为等效重力
+\[
+m(g+a_0)
+\]
+竖直向下。令 $\theta$ 为小环相对圆圈最低点的角位移，则切向方程为
+\[
+mR\ddot\theta=-m(g+a_0)\sin\theta,
+\]
+即
+\[
+\boxed{\ddot\theta+\frac{g+a_0}{R}\sin\theta=0}.
+\]
+所以小环的相对运动与长度为 $R$ 的单摆完全相同，只需把 $g$ 换成 $g+a_0$。其能量积分为
+\[
+\frac12R^2\dot\theta^2+(g+a_0)R(1-\cos\theta)=\text{常量}.
+\]
+若以指向圆心为支持力 $N$ 的正方向，则径向方程为
+\[
+N-m(g+a_0)\cos\theta=mR\dot\theta^2,
+\]
+因此圆圈对小环的作用力为
+\[
+\boxed{N=m\left[R\dot\theta^2+(g+a_0)\cos\theta\right]}.
+\]
+小环对圆圈的压力与此等大反向。
+\end{solution}
+
+\begin{exercise}[8.7]\label{ex:u:8.7}
+在以匀加速度 $a$ 水平行进的车厢顶部挂一长为 $l$ 的单摆，求其绕平衡位置作微振动的周期。
+\end{exercise}
+\begin{solution}
+在车厢参考系中，摆球除受重力外还受水平惯性力 $m a$，二者合成为大小
+\[
+g_{\rm eff}=\sqrt{g^2+a^2}
+\]
+的等效重力场。平衡时摆线沿等效重力方向，若以该平衡方向为零点取小偏角 $\eta$，则
+\[
+l\ddot\eta=-g_{\rm eff}\sin\eta\simeq-g_{\rm eff}\eta.
+\]
+故小振动角频率为
+\[
+\omega_{\rm osc}=\sqrt{\frac{g_{\rm eff}}{l}}
+=\sqrt{\frac{\sqrt{g^2+a^2}}{l}},
+\]
+周期为
+\[
+\boxed{T=2\pi\sqrt{\frac{l}{\sqrt{a^2+g^2}}}}.
+\]
+\end{solution}
+
+\begin{exercise}[9.1]\label{ex:u:9.1}
+试用转动参考系重新研究 4.16 题、4.17 题、4.18 题、6.3 题。
+\end{exercise}
+\begin{solution}
+把坐标轴固连在各题中转动的约束物上。若该参考系相对惯性系的角速度为 $\boldsymbol\Omega$，原点没有平动加速度，则质点的绝对加速度为
+\[
+\boldsymbol a=\boldsymbol a'
++2\boldsymbol\Omega\times\boldsymbol v'
++\boldsymbol\Omega\times(\boldsymbol\Omega\times\boldsymbol r)
++\dot{\boldsymbol\Omega}\times\boldsymbol r.
+\]
+因此转动系中的运动方程为
+\[
+\boxed{
+m\boldsymbol a'=\sum\boldsymbol F
+-2m\boldsymbol\Omega\times\boldsymbol v'
+-m\boldsymbol\Omega\times(\boldsymbol\Omega\times\boldsymbol r)
+-m\dot{\boldsymbol\Omega}\times\boldsymbol r
+}.
+\]
+对匀速转动，最后一项消失，只需在真实力之外加入科里奥利力和离心惯性力。将这一方程分别沿 4.16、4.17、4.18、6.3 的约束方向投影，并配合原题的几何约束，即可直接得到各题在惯性系中所得的运动规律和约束反力；转动参考系的优点是约束物在坐标系中静止，几何关系不随时间改变。
+\end{solution}
+
+\begin{exercise}[9.2]\label{ex:u:9.2}
+直杆 $AB$ 以匀角速 $\omega$ 绕 $A$ 端转动（见题 5.8 图），质点 $C$ 穿在杆上沿杆运动。已知 $C$ 的绝对速度 $v_0$ 不变，求解 $C$ 在杆上运动的规律。
+\end{exercise}
+\begin{solution}
+设 $x$ 为质点到 $A$ 端的距离。由于杆以角速度 $\omega$ 匀速转动，质点的绝对速度由沿杆速度与随杆转动的横向速度组成，二者互相垂直，故
+\[
+v_0^2=\dot x^2+\omega^2x^2.
+\]
+对时间求导，在 $\dot x\neq0$ 的区间有
+\[
+\ddot x+\omega^2x=0.
+\]
+设
+\[
+x(0)=x_0,\qquad \dot x(0)=\dot x_0,
+\]
+则
+\[
+\dot x_0^2=v_0^2-\omega^2x_0^2,
+\]
+而运动规律为
+\[
+\boxed{x(t)=x_0\cos\omega t+\frac{\dot x_0}{\omega}\sin\omega t},
+\qquad
+\boxed{\dot x_0=\pm\sqrt{v_0^2-\omega^2x_0^2}}.
+\]
+符号由质点初始沿杆运动的方向决定。
+\end{solution}
+
+\begin{exercise}[9.3]\label{ex:u:9.3}
+一船以速度 $v$ 沿赤道航行。其上有一弹簧秤，若此秤在船静止时读数正确，问当它航行时的误差为多少？设地球自转角速度为 $\omega$。
+\end{exercise}
+\begin{solution}
+在赤道处取随地球转动的参考系。若船向东航行，速度 $v$ 与地球自转方向相同，科里奥利力的竖直分量向上，大小为
+\[
+2m\omega v.
+\]
+因此弹簧秤的读数比静止时减小 $2m\omega v$；向西航行时则增大同样的量。若再从惯性系比较圆周运动，还会出现 $mv^2/R$ 的小修正。略去 $v^2/R$，以 $mg$ 为秤的标度，读数的相对误差为
+\[
+\boxed{\frac{|\Delta W|}{W}\simeq\frac{2\omega v}{g}}.
+\]
+向东航行读数偏小，向西航行读数偏大。
+\end{solution}
+
+\begin{exercise}[9.4]\label{ex:u:9.4}
+一个摆刚性地固定于由两个支架支起的横轴上，因此它只能在垂直于横轴的平面内摆动。摆是由一个质量为 $m$ 的摆锤固定于长度为 $l$ 而质量可略去的杆的端点组成的。支架装在一个以恒定角速度 $\Omega$ 转动的平台上，假定振幅很小，求摆的频率。
+\begin{center}
+  \includegraphics[width=.50\linewidth]{upper/figures/original_fig_9_4.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+在随平台转动的参考系中，摆的运动平面固定。设 $\theta$ 为摆杆相对竖直向下方向的小偏角。离转轴的水平距离为
+\[
+\rho=l\sin\theta.
+\]
+重力势能与离心势能之和为
+\[
+U=mgl(1-\cos\theta)-\frac12m\Omega^2l^2\sin^2\theta.
+\]
+在 $|\theta|\ll1$ 时
+\[
+U\simeq\frac12m(gl-\Omega^2l^2)\theta^2.
+\]
+动能为 $T=\frac12ml^2\dot\theta^2$，故线性化运动方程为
+\[
+ml^2\ddot\theta+m(gl-\Omega^2l^2)\theta=0.
+\]
+于是小振动角频率为
+\[
+\boxed{\omega_{\rm osc}=\sqrt{\frac{g}{l}-\Omega^2}}.
+\]
+稳定的小振动要求 $\Omega^2<g/l$。
+\end{solution}
+
+\begin{exercise}[9.5]\label{ex:u:9.5}
+试用转动参考系重新研究 5.7 题、5.8 题。
+\end{exercise}
+\begin{solution}
+取与题中转动物体固连、角速度为 $\boldsymbol\omega$ 的参考系。对匀速转动有
+\[
+m\boldsymbol a'=\sum\boldsymbol F
+-2m\boldsymbol\omega\times\boldsymbol v'
+-m\boldsymbol\omega\times(\boldsymbol\omega\times\boldsymbol r).
+\]
+这样 5.7、5.8 中原来随时间转动的约束在新参考系中都成为静止约束，只需把科里奥利力和离心惯性力加入受力方程。
+
+特别地，对 5.8 所示绕一端以匀角速 $\omega$ 转动的直杆，若质点可沿杆无摩擦滑动，以 $r$ 表示距转轴的距离，则沿杆方向没有真实力，而离心惯性力沿杆向外，因此
+\[
+\ddot r-\omega^2r=0.
+\]
+横向约束反力用于平衡科里奥利力，其有向大小为
+\[
+N=2m\omega\dot r.
+\]
+故
+\[
+\boxed{r=C_1e^{\omega t}+C_2e^{-\omega t}},\qquad
+\boxed{N=2m\omega\dot r}.
+\]
+5.7 亦按同一方法，把上述两种惯性力分别投影到原题的运动方向和约束法向，即重得其惯性系结果。
+\end{solution}
+
+\begin{exercise}[9.6]\label{ex:u:9.6}
+质量为 $m$ 的质点在光滑水平桌面上运动，桌子绕通过原点的竖直轴以匀角速度 $\omega$ 转动，求证质点的运动方程是
+\[
+\begin{cases}
+\dfrac{\mathrm d^2x}{\mathrm dt^2}-2\omega\dfrac{\mathrm dy}{\mathrm dt}-\omega^2x=0,\\[6pt]
+\dfrac{\mathrm d^2y}{\mathrm dt^2}+2\omega\dfrac{\mathrm dx}{\mathrm dt}-\omega^2y=0.
+\end{cases}
+\]
+\begin{center}
+  \includegraphics[width=.36\linewidth]{upper/figures/original_fig_9_6.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取随桌面转动的坐标系，令
+\[
+\boldsymbol\Omega=\omega\boldsymbol e_z,
+\qquad
+\boldsymbol r=x\boldsymbol e_x+y\boldsymbol e_y.
+\]
+水平方向没有真实力。由于 $\omega$ 为常数，转动系方程为
+\[
+\boldsymbol a'
++2\boldsymbol\Omega\times\boldsymbol v'
++\boldsymbol\Omega\times(\boldsymbol\Omega\times\boldsymbol r)=0.
+\]
+其中
+\[
+2\boldsymbol\Omega\times\boldsymbol v'
+=(-2\omega\dot y,\,2\omega\dot x,\,0),
+\]
+且
+\[
+\boldsymbol\Omega\times(\boldsymbol\Omega\times\boldsymbol r)
+=(-\omega^2x,-\omega^2y,0).
+\]
+逐分量得到
+\[
+\boxed{
+\begin{cases}
+\ddot x-2\omega\dot y-\omega^2x=0,\\
+\ddot y+2\omega\dot x-\omega^2y=0.
+\end{cases}}
+\]
+\end{solution}
+
+\begin{exercise}[9.7]\label{ex:u:9.7}
+空心细杆在水平面内以匀角速度 $\omega$ 绕其固定端转动。有一质点从开口的另一端进入，求解其运动情况及其与杆的相互作用。若杆长为 $l$，要使质点得以到达固定端，求质点的初速 $v_0$ 至少应为多少？
+\end{exercise}
+\begin{solution}
+以固定端为原点，取沿杆向外为 $r$ 正方向。质点进入杆时
+\[
+r(0)=l,\qquad \dot r(0)=-v_0.
+\]
+在随杆转动的参考系中，杆方向没有真实力，离心惯性力为 $m\omega^2r$ 向外，故
+\[
+\ddot r-\omega^2r=0.
+\]
+由初始条件得
+\[
+\boxed{r(t)=l\cosh\omega t-\frac{v_0}{\omega}\sinh\omega t}.
+\]
+横向相对加速度为零，杆的法向作用力用来平衡科里奥利力。若以转动方向为法向正方向，则杆对质点的有向作用力为
+\[
+\boxed{N=2m\omega\dot r
+=2m\omega\left(\omega l\sinh\omega t-v_0\cosh\omega t\right)}.
+\]
+质点对杆的作用力与此等大反向。
+
+要到达固定端，必须存在 $t$ 使 $r(t)=0$，即
+\[
+\tanh\omega t=\frac{\omega l}{v_0}.
+\]
+因此有限时间到达要求 $v_0>\omega l$；临界情况下 $v_0=\omega l$ 时质点渐近趋近固定端。故所需初速的下限为
+\[
+\boxed{v_{0,\min}=\omega l}.
+\]
+\end{solution}
+
+\begin{exercise}[9.8]\label{ex:u:9.8}
+一炮弹以初速 $v_0$、仰角 $\alpha$ 在地球表面北纬 $\lambda$ 处向北发射，求证经过时间 $t$ 后炮弹向东偏的距离为
+\[
+s=\frac13\omega gt^3\cos\lambda-\omega v_0t^2\sin(\alpha-\lambda).
+\]
+\end{exercise}
+\begin{solution}
+取当地直角坐标：$x$ 向东，$y$ 向北，$z$ 竖直向上。地球自转角速度在此坐标中的分量为
+\[
+\boldsymbol\Omega=(0,\omega\cos\lambda,\omega\sin\lambda).
+\]
+只保留 $\omega$ 的一阶小量时，可在科里奥利项中使用忽略地球自转后的速度
+\[
+\dot y=v_0\cos\alpha,
+\qquad
+\dot z=v_0\sin\alpha-gt.
+\]
+科里奥利加速度的东西分量为
+\[
+\ddot x=-2(\boldsymbol\Omega\times\boldsymbol v)_x
+=-2\omega\left(\cos\lambda\,\dot z-\sin\lambda\,\dot y\right).
+\]
+代入上式得
+\[
+\ddot x=2\omega gt\cos\lambda
+-2\omega v_0\sin(\alpha-\lambda).
+\]
+由 $x(0)=\dot x(0)=0$ 两次积分，得到
+\[
+\boxed{s=x(t)=\frac13\omega gt^3\cos\lambda
+-\omega v_0t^2\sin(\alpha-\lambda)}.
+\]
+\end{solution}
+
+\begin{exercise}[9.9]\label{ex:u:9.9}
+以初速 $v_0$ 将质点从地面竖直上抛。求质点落回地面的地点与出发点之间的偏差。设所在地的纬度为 $\varphi$，地球自转的角速度为 $\omega$。
+\end{exercise}
+\begin{solution}
+仍取 $x$ 向东、$z$ 向上。忽略 $\omega^2$ 项时，竖直速度为
+\[
+\dot z=v_0-gt,
+\]
+而东西方向的科里奥利加速度为
+\[
+\ddot x=-2\omega\cos\varphi\,(v_0-gt).
+\]
+炮弹回到地面的时间为
+\[
+T=\frac{2v_0}{g}.
+\]
+由 $x(0)=\dot x(0)=0$ 积分得
+\[
+x(t)=-\omega\cos\varphi\left(v_0t^2-\frac13gt^3\right).
+\]
+在 $t=T$ 时
+\[
+x(T)=-\frac{4\omega v_0^3}{3g^2}\cos\varphi.
+\]
+负号表示向西。因此落点相对出发点的偏差为
+\[
+\boxed{s=\frac{4\omega v_0^3}{3g^2}\cos\varphi\quad\text{向西}}.
+\]
+\end{solution}
+
+\begin{exercise}[9.10]\label{ex:u:9.10}
+在纬度为 $\varphi$ 的地点，有一质点在光滑水平面上运动。质点相对于地球的初速为 $v_0$。地球自转角速度为 $\omega$。求解质点的运动情况。
+\end{exercise}
+\begin{solution}
+取 $x$ 向东、$y$ 向北，只保留地球自转的一阶效应。水平面法向力抵消竖直方向的重力和科里奥利分量，水平方向运动方程为
+\[
+\ddot x=2\omega\sin\varphi\,\dot y,
+\qquad
+\ddot y=-2\omega\sin\varphi\,\dot x.
+\]
+令
+\[
+f=2\omega\sin\varphi.
+\]
+由上式可得
+\[
+\frac{\mathrm d}{\mathrm dt}(\dot x^2+\dot y^2)=0,
+\]
+故速度大小始终为 $v_0$；同时速度方向以角速度 $|f|$ 匀速转动。因此轨迹为圆，半径
+\[
+\boxed{R_c=\frac{v_0}{2\omega|\sin\varphi|}}.
+\]
+在北半球轨迹向运动方向的右侧弯曲，在南半球相反。若只写半径的代数形式，则
+\[
+\boxed{R_c=\frac{v_0}{2\omega\sin\varphi}}.
+\]
+\end{solution}
+
+\begin{exercise}[9.11]\label{ex:u:9.11}
+半径为 $R$ 的光滑钢丝圆圈以匀角速 $\omega_0$ 绕竖直直径转动。质点 $M$ 穿在圆圈上。（i）试列出质点的运动方程式。（ii）设质点开始时在圆圈最低点 $C$，它的初速恰足以使它上升到圆圈的最高点 $A$，试计算质点从 $C$ 到 $B$ 所花的时间。
+\begin{center}
+  \includegraphics[width=.42\linewidth]{upper/figures/original_fig_9_11.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+在随圆圈转动的参考系中，令 $\theta$ 为质点从最低点 $C$ 沿圆圈量起的角坐标。质点到转轴的距离为
+\[
+\rho=R\sin\theta,
+\]
+高度可写成 $z=-R\cos\theta$。科里奥利力垂直于圆圈所在平面，不影响沿圆圈切向的运动；沿切向只有重力和离心惯性力的分量。因此
+\[
+mR\ddot\theta
+=-mg\sin\theta+m\omega_0^2R\sin\theta\cos\theta,
+\]
+即
+\[
+\boxed{\ddot\theta=\left(\omega_0^2\cos\theta-\frac{g}{R}\right)\sin\theta}.
+\]
+相应的能量积分为
+\[
+\frac12mR^2\dot\theta^2-mgR\cos\theta
+-\frac12m\omega_0^2R^2\sin^2\theta=E.
+\]
+
+质点从 $C$ 恰能到达最高点 $A$ 时，在 $A$ 的速度为零。由于 $C$ 与 $A$ 都在转轴上，离心势能在两点均为零，故临界初速满足
+\[
+\frac12mv_C^2=2mgR,
+\qquad
+v_C=2\sqrt{gR}.
+\]
+此时 $E=mgR$，所以
+\[
+\dot\theta^2
+=\frac{2g}{R}(1+\cos\theta)+\omega_0^2\sin^2\theta
+=4\cos^2\frac\theta2
+\left(\frac gR+\omega_0^2\sin^2\frac\theta2\right).
+\]
+从 $C$ 到 $B$ 对应 $\theta:0\to\pi/2$，故
+\[
+t_{CB}
+=\int_0^{\pi/2}
+\frac{\mathrm d\theta}
+{2\cos(\theta/2)\sqrt{g/R+\omega_0^2\sin^2(\theta/2)}}.
+\]
+积分可得
+\[
+\boxed{
+t_{CB}=\sqrt{\frac{R}{\omega_0^2R+g}}
+\ln\left[
+\sqrt{\frac{\omega_0^2R+2g}{g}}
++\sqrt{\frac{\omega_0^2R+g}{g}}
+\right]
+}.
+\]
+\end{solution}
+
+\begin{exercise}[9.12]\label{ex:u:9.12}
+倾角为 $\alpha$ 的光滑直角棱柱，沿一水平面作匀加速直线运动，加速度大小为 $a$，初速为零。一质量为 $m$ 的质点无初速地沿棱柱的斜面向下运动。求质点的（i）相对加速度；（ii）绝对加速度；（iii）绝对轨迹及斜面的反作用力。
+\begin{center}
+  \includegraphics[width=.50\linewidth]{upper/figures/original_fig_9_12.png}
+\end{center}
+\end{exercise}
+\begin{solution}
+取随棱柱平动的参考系，棱柱向右加速 $a$。沿斜面向下取正方向。惯性力 $ma$ 向左，因此沿斜面的运动方程为
+\[
+ma_{\rm rel}=mg\sin\alpha-ma\cos\alpha,
+\]
+故
+\[
+\boxed{a_{\rm rel}=g\sin\alpha-a\cos\alpha}.
+\]
+
+设图中 $x$ 轴水平向右，$y$ 轴竖直向下。质点相对棱柱的加速度分量为
+\[
+(a_{\rm rel}\cos\alpha,\ a_{\rm rel}\sin\alpha),
+\]
+而棱柱本身的加速度为 $(a,0)$。所以质点绝对加速度的分量为
+\[
+a_x=a+(g\sin\alpha-a\cos\alpha)\cos\alpha
+=(g\cos\alpha+a\sin\alpha)\sin\alpha,
+\]
+\[
+a_y=(g\sin\alpha-a\cos\alpha)\sin\alpha.
+\]
+其大小为
+\[
+\boxed{a_{\rm abs}=\sin\alpha\sqrt{a^2+g^2}}.
+\]
+
+由于质点从静止开始且绝对加速度恒定，有
+\[
+x=\frac12a_xt^2,\qquad y=\frac12a_yt^2.
+\]
+令
+\[
+A=(g\sin\alpha-a\cos\alpha)\sin\alpha,
+\qquad
+B=(g\cos\alpha+a\sin\alpha)\sin\alpha,
+\]
+消去 $t$ 得绝对轨迹为一直线
+\[
+\boxed{Ax-By=0}.
+\]
+
+在斜面法向上相对加速度为零，故
+\[
+N=mg\cos\alpha+ma\sin\alpha,
+\]
+即
+\[
+\boxed{N=mg\left(\cos\alpha+\frac ag\sin\alpha\right)}.
+\]
+\end{solution}
