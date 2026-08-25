@@ -1,23 +1,32 @@
 \chapter{矢量力学}
 
-本章先迁移附录中习题 1.1--1.19。题面依据原书附录印刷页 437--439 的截图逐题转录，答案依据印刷页 461 的原书答案页转录；原书页面截图保存在 `figures/source-pages/`，便于逐项回看。尚未迁移 1.20--1.43。
+本章先迁移附录中习题 1.1--1.19。题面依据原书附录印刷页 437--439 的截图逐题转录，答案依据印刷页 461 的原书答案页转录；原书页面截图保存在 `figures/source-pages/`，便于逐项回看。本批已建立 1.19--1.43 的题号与部分答案定位，复杂公式仍需逐题复核。
 
-\section*{习题 1.1}
+
+
+\begin{exercise}\label{ex:1.1}
 火车以 $15\,\mathrm{m/s}$ 的速度行驶。途中要在某站暂停一分钟。设火车刹车时的加速度为 $-0.3\,\mathrm{m/s^2}$，启动时的加速度为 $0.5\,\mathrm{m/s^2}$。问这次暂停总共耽搁多少时间？
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 $1\,\mathrm{min}\,40\,\mathrm{s}$。
 
-\section*{习题 1.2}
+\end{solution}
+
+\begin{exercise}\label{ex:1.2}
 杂技演员单手将三个球轮流往上抛。设每球上升达 $1.25\,\mathrm{m}$。求相继两次抛球的时间间隔。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 $0.34\,\mathrm{s}$。
 
-\section*{习题 1.3}
+\end{solution}
+
+\begin{exercise}\label{ex:1.3}
 质点 $A$ 以匀速 $v_0$ 在圆周 $x^2+y^2=R^2,\ z=a$ 上运行，它通过长度为 $l$ 的杆带动质点 $B$ 在线 $x=b,\ z=0$ 上滑动。求质点 $B$ 的速度。原书题图见 `figures/source-pages/ch01-450.png`。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 设质点 $A$ 在 $xy$ 平面上的投影相对于 $x$ 轴的方位角为 $\varphi=v_0t/R$，则
 \[
 v_B=v_0\cos\varphi-
@@ -25,96 +34,138 @@ v_B=v_0\cos\varphi-
 {\sqrt{l^2-a^2-(R\cos\varphi-b)^2}}.
 \]
 
-\section*{习题 1.4}
+\end{solution}
+
+\begin{exercise}\label{ex:1.4}
 小船在水中滑行，受水的阻力而逐渐停止。经测得速度 $v\propto1/(t+c)$，$c$ 为常数。求小船的加速度与速度的关系。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 $a\propto-v^2$。
 
-\section*{习题 1.5}
+\end{solution}
+
+\begin{exercise}\label{ex:1.5}
 一个人以 $1.5\,\mathrm{m/s}$ 的速度向东行走，觉得风从正北吹向正南。当他加快到以 $3\,\mathrm{m/s}$ 的速度向东行走时，则觉得风从东北吹向西南。求风向和风速。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 西北风，风速 $2.12\,\mathrm{m/s}$。
 
-\section*{习题 1.6}
+\end{solution}
+
+\begin{exercise}\label{ex:1.6}
 质点在平面上运动。速度矢量与加速度矢量的夹角 $\alpha$ 保持不变。试证在此情况下，$v e^{-\theta\cot\alpha}$ 为常数，这里 $v$ 是速率，$\theta$ 是轨道切线的方位角。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 原书答案页未给出展开证明；本题列入后续人工推导队列。
 
-\section*{习题 1.7}
+\end{solution}
+
+\begin{exercise}\label{ex:1.7}
 质点作平面运动，其速度的 $x$ 分量 $v_x$ 保持不变。试证加速度 $a=v^3/(v_xR)$，$R$ 是曲率半径。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 原书答案页未给出展开证明；本题列入后续人工推导队列。
 
-\section*{习题 1.8}
+\end{solution}
+
+\begin{exercise}\label{ex:1.8}
 质点作平面运动，其加速度矢量 $\vect a$ 始终通过某个定点 $O$。试证 $a=v\,\mathrm{d}v/\mathrm{d}\rho$，$\rho$ 是质点与 $O$ 的距离。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 原书答案页未给出展开证明；本题列入后续人工推导队列。
 
-\section*{习题 1.9}
+\end{solution}
+
+\begin{exercise}\label{ex:1.9}
 证明球坐标系是正交坐标系，并求出元弧长的平方 $(\mathrm{d}s)^2$ 在此坐标系中的表示式。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 \[
 (\mathrm{d}s)^2=(\mathrm{d}r)^2+r^2(\mathrm{d}\theta)^2+r^2\sin^2\theta(\mathrm{d}\varphi)^2.
 \]
 
-\section*{习题 1.10}
+\end{solution}
+
+\begin{exercise}\label{ex:1.10}
 在半径为 $R$ 的光滑圆槽内放进两个光滑圆柱，两柱的半径都是 $r$，但重量分别为 $P_1$ 和 $P_2$。试求两柱平衡时的角 $\varphi$，并求两柱对槽的压力。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 设 $P_1>P_2$，记 $r/(R-r)=\sin\theta$，则
 \[
 \varphi=\arctan\frac{P_2+P_1\cos(2\theta)}{P_1\sin(2\theta)}.
 \]
 两柱对槽压力各为 $P_1\sin(\theta+\varphi)/\cos\theta$ 与 $P_2\sin(\theta+\varphi)/\cos\theta$。
 
-\section*{习题 1.11}
+\end{solution}
+
+\begin{exercise}\label{ex:1.11}
 均质球，用竖直平面剖分为两半，再用绳沿着半腰捆起来放在光滑桌面上。求绳中张力（均质半球的质心距离其底面 $3R/8$）。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 $3mg/32$。
 
-\section*{习题 1.12}
+\end{solution}
+
+\begin{exercise}\label{ex:1.12}
 $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 $EF$ 之间又用绳拉紧，$AE=DF=l/n$。地面是光滑的。求绳中张力及棒两端所受的力。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 绳中张力为 $(M+m)ng\cot\alpha/[2(n-1)]$。棒的 $A$ 端受到向上的力 $(m+M/2)g$，棒的 $B$ 端受到向下的力 $Mg/2$，以及水平向外的力 $(M+m)ng\cot\alpha/[2(n-1)]$。
 
-\section*{习题 1.13}
+\end{solution}
+
+\begin{exercise}\label{ex:1.13}
 四根等长的轻杆，由铰链连接为菱形。力 $F$ 将一对顶角拉紧，作用于另一对顶角的力 $P$ 应为多大才得平衡？
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 $P=F\tan\alpha$。
 
-\section*{习题 1.14}
+\end{solution}
+
+\begin{exercise}\label{ex:1.14}
 轻三脚架放在光滑水平面上，着地点恰为等边三角形的顶点。三脚的长度同为 $l$，与竖直线成同一角度 $\theta$。三角架承载重量 $W$。为免三脚向外滑动，用绳环绕三脚的着地点成为等边三角形的绳圈，求绳中张力。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 \[
 \left(\frac{\sqrt3}{9}\right)W\tan\theta\approx0.19W\tan\theta.
 \]
 
-\section*{习题 1.15}
+\end{solution}
+
+\begin{exercise}\label{ex:1.15}
 在光滑水平桌面上运动的质点的质量为 $m$，系于绳的一端，绳子穿过桌面上的小孔到桌下。手拉绳的下端，使这一端以匀加速 $a_0$ 向下运动，求绳中张力，此时桌面上的绳长为 $R$，质点的速度为 $v$。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 $m(a_0+v^2/R)$，注意不是 $ma_0$。
 
-\section*{习题 1.16}
+\end{solution}
+
+\begin{exercise}\label{ex:1.16}
 质点在平面上沿抛物线 $y^2=2x$ 无初速地下滑，质点的初始坐标为 $(2,2)$，问质点在何处脱离抛物线。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 在 $x=1/2,\ y=1$ 处。
 
-\section*{习题 1.17}
+\end{solution}
+
+\begin{exercise}\label{ex:1.17}
 光滑三棱柱放在光滑水平桌面上。不可伸长的绳绕过棱柱的轻滑轮，两端各系着质量为 $m_1$ 和 $m_2$ 的物体，这两物体分别在棱柱的两个光滑斜面上。求解两物体和棱柱的运动情况。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 棱柱向右运动的加速度为
 \[
 \frac{(m_1\sin\alpha-m_2\sin\beta)(m_1\cos\alpha+m_2\cos\beta)g}
@@ -126,25 +177,34 @@ $m(a_0+v^2/R)$，注意不是 $ma_0$。
 {(m_1+m_2)(M+m_1+m_2)-(m_1\cos\alpha+m_2\cos\beta)^2}.
 \]
 
-\section*{习题 1.18}
+\end{solution}
+
+\begin{exercise}\label{ex:1.18}
 在匀强电场中有一带电质点，其质量为 $m$，电荷为 $e$，初速为零。电场强度 $E$ 随时间作角速度为 $\omega$ 的旋转。求质点的运动。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 取 $x$ 轴的指向同于 $E$，则
 \[
 x=\frac{eA}{m\omega}t-\frac{eA}{m\omega^2}\sin\omega t.
 \]
 注意第一项 $(eA/m\omega)t$ 的存在。
 
-\section*{习题 1.19}
+\end{solution}
+
+\begin{exercise}\label{ex:1.19}
 原书附录第 439 页题图和题面较长，本次先保留题号并建立答案定位；完整题面待下一批截图校对。
 
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 原书答案分四种情形给出运动方程，待题图与题面完整转录后补入。
 
-\section*{习题 1.19}
+\end{solution}
+
+\begin{exercise}\label{ex:1.19}
 研究单摆的运动，悬挂点分别作匀速圆周运动、竖直方向简谐运动、水平方向简谐运动，以及小环在光滑水平钢丝上运动四种情形。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 四种情形的原书答案分别为
 \begin{align*}
 \ddot\theta+g\sin\theta&=l\omega_0^2\sin(\omega_0t-\theta),\\
@@ -154,9 +214,12 @@ l^2\ddot\theta+\frac{2g\sin\theta}{1+\sin^2\theta}&=0.
 \end{align*}
 小振动近似按原书答案页 461 处理。
 
-\section*{习题 1.20}
+\end{solution}
+
+\begin{exercise}\label{ex:1.20}
 两质点分别悬挂在串联弹簧系统的下端，求两质点的运动情况。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 取 $x$ 轴竖直向下，原点在弹簧悬挂点。解为两个简正振动的叠加
 \[
 x_1=A_1\cos(\omega_1t+\phi_1)+A_2\cos(\omega_2t+\phi_2)+\frac{(m_1+m_2)g}{k_1}+l_1,
@@ -166,94 +229,139 @@ x_2=B_1\cos(\omega_1t+\phi_1)+B_2\cos(\omega_2t+\phi_2)+\frac{(m_1+m_2)g}{k_1}+\
 \]
 其中 $\omega_{1,2}$ 和 $A_i:B_i$ 见原书答案页 462。
 
-\section*{习题 1.21}
+\end{solution}
+
+\begin{exercise}\label{ex:1.21}
 轻绳绕过轻滑轮，一端挂质量为 $m$ 的质点，另一端通过劲度系数为 $k$ 的弹簧与地面连接，求质点的运动情况。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 取 $x$ 轴竖直向上，原点位于弹簧无伸缩时质点所在处：
 \[
 x=C_1\cos\left(\sqrt{\frac{k}{m}}t+C_2\right)-\frac{mg}{k}.
 \]
 
-\section*{习题 1.22}
+\end{solution}
+
+\begin{exercise}\label{ex:1.22}
 劲度系数 $k=240\,\mathrm{N/m}$ 的弹性绳水平放置，物体质量 $m=0.3\,\mathrm{kg}$，摩擦系数 $\mu=1/4$，绳伸长 $0.01\,\mathrm m$ 后放手。求恢复自然长度时的速度。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 约 $0.17\,\mathrm{m/s}$。
 
-\section*{习题 1.23}
+\end{solution}
+
+\begin{exercise}\label{ex:1.23}
 单摆必须振幅很小才是作谐振动。如果要求不论振幅大小总是作谐振动，质点应放在什么样的曲线上？
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 摆线
 \[
 x=\frac{g}{4\omega^2}(2\theta+\sin2\theta),\qquad
 y=\frac{g}{4\omega^2}(1-\cos2\theta).
 \]
 
-\section*{习题 1.24}
+\end{solution}
+
+\begin{exercise}\label{ex:1.24}
 小船以初速 $v_0$ 行进，撤去动力后受与船速成正比的阻力。问速度如何变化，何时停下，停车前通过多少路程？
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 \[
 v=v_0e^{-(k/m)t},
 \]
 船永不停止，路程不超过 $mv_0/k$。
 
-\section*{习题 1.25}
+\end{solution}
+
+\begin{exercise}\label{ex:1.25}
 用细线悬挂 $0.1\,\mathrm{kg}$ 的球，线与竖直方向成 $\theta_0$，放手作摆动。细线最多承受 $0.2\,\mathrm{kg}$，求 $\theta_0$ 最大值。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 $60^\circ$。
 
-\section*{习题 1.26}
+\end{solution}
+
+\begin{exercise}\label{ex:1.26}
 飞车从高度 $h$ 的 $A$ 点沿光滑轨道下滑，在 $B$ 点进入竖直圆形轨道，轨道在 $C$ 点中断，飞车作抛物线运动后在 $E$ 点重新进入圆形轨道。求适当的 $h$ 及使 $h$ 尽可能小时的 $\alpha$。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 \[
 h=R(1+\cos\alpha)+\frac R2\cos\alpha,\qquad \alpha=45^\circ.
 \]
 
-\section*{习题 1.27}
+\end{solution}
+
+\begin{exercise}\label{ex:1.27}
 光滑细钢丝弯成尖点朝上的摆线，质点穿在钢丝上，求运动；若钢丝粗糙，摩擦系数为 $\mu$，再求运动。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 光滑时作谐振动，角频率为 $\sqrt{g/(4a)}$。粗糙时按原书答案页 462 的能量方程分段处理。
 
-\section*{习题 1.28}
+\end{solution}
+
+\begin{exercise}\label{ex:1.28}
 塔顶上许多弹子以相同初速同时向四面八方散去，问任一时刻这些弹子联成怎样的曲面？
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 球心以加速度 $g$ 下落、半径按 $v_0t$ 增大的球面。
 
-\section*{习题 1.29}
+\end{solution}
+
+\begin{exercise}\label{ex:1.29}
 以加速度 $a_0$ 行驶的车厢中有一单摆，手扶摆绳使其竖直向下，放手后求摆的运动，已知 $a_0\ll g$。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 摆绳与竖直线夹角满足
 \[
 \theta=\arctan\left[\frac{a_0}{g}\left(\cos\sqrt{g/l}\,t-1\right)\right].
 \]
 
-\section*{习题 1.30}
+\end{solution}
+
+\begin{exercise}\label{ex:1.30}
 电梯内桌面上有质量 $m_1$ 的物体，系在绳的一端，绳绕过轻滑轮悬挂质量 $m_2$ 的物体；桌面光滑，电梯以加速度 $a_0$ 上升。求加速度和绳张力。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 相对于电梯的加速度为 $(m_2-m_1)(g+a_0)/(m_1+m_2)$，绳张力为 $m_1m_2(1+\mu)(g+a_0)/(m_1+m_2)$。
 
-\section*{习题 1.31}
+\end{solution}
+
+\begin{exercise}\label{ex:1.31}
 等腰直角三角形 $ABC$ 的直角顶点在 $C$，三角形绕另一顶点 $A$ 以角速度 $\omega$ 转动。质点 $M$ 以不变的相对速度沿 $BC$ 运动，求其绝对速度和绝对加速度。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 沿 $BC$ 边 $v_x=\omega l(1+1/(2\pi))$、$a_x=\omega^2l$；垂直于 $BC$ 边 $v_y=\omega l$、$a_y=\omega^2l(1\pm1/\pi)$，正负取决于转向。
 
-\section*{习题 1.32}
+\end{solution}
+
+\begin{exercise}\label{ex:1.32}
 炮弹沿水平射道飞行，速度 $v_0=900\,\mathrm{m/s}$，射击处纬度 $60^\circ$，目标在 $18\,\mathrm{km}$ 外，求地球自转引起的偏差。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 北半球向右偏、南半球向左偏 $22.73\,\mathrm m$；竖直偏差为 $13.13\cos\theta\,\mathrm m$。
 
-\section*{习题 1.33}
+\end{solution}
+
+\begin{exercise}\label{ex:1.33}
 直管 $AB$ 长 $l$，以角速度 $\omega_0$ 绕固定点 $O$ 在水平面内转动。管内有一点从 $A$ 出发，求质点运动、管壁作用力及离管时间。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 取转动坐标系、原点在 $O$、$x'$ 轴平行于管，运动为两个指数项的叠加；离管条件和作用力按原书答案页 462--463 的分段公式。
 
-\section*{习题 1.34}
+\end{solution}
+
+\begin{exercise}\label{ex:1.34}
 直管在光滑水平面上转动，管内质点与管壁有摩擦，求质点运动。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 取转动坐标系，按原书答案页 463 的角动量与摩擦方程求解。
 
-\section*{习题 1.35--1.43}
+\end{solution}
+
+\begin{exercise}\label{ex: 1.35--1.43}
 本页题面已截图保存于 `figures/source-pages/ch01-454.png`，包括轮船阻力、列车牵引、双物体跳离、脱钩列车、斜坡发炮、竖直墙碰撞、弹性碰撞、下落绳和气球上升等题。
-\subsection*{答案}
+\end{exercise}
+\begin{solution}
 原书答案页 463 给出：
 \begin{itemize}
   \item 1.35：$3.969\times10^5\,\mathrm N$；
@@ -262,3 +370,4 @@ h=R(1+\cos\alpha)+\frac R2\cos\alpha,\qquad \alpha=45^\circ.
   \item 1.38：$lM/(M-m)$；
   \item 1.39--1.43：保留原书截图定位，待下一轮逐题裁图与公式复核。
 \end{itemize}
+\end{solution}

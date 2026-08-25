@@ -1,1 +1,123 @@
-\placeholderchapter{达朗贝尔原理}{2.1--2.12}{solutions/ch02.tex}
+\chapter{达朗贝尔原理}
+
+题面依据附录印刷页 441--443 的截图转录，答案依据原书答案页 463--464 转录。
+
+
+
+\begin{exercise}\label{ex:2.1}
+用虚功原理求解习题 1.10、1.11、1.12、1.13 以及 1.14 等问题。
+\end{exercise}
+\begin{solution}
+本题为方法题，分别将各系统的理想约束和虚位移代入虚功方程即可；对应数值答案见第一章各题。
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.2}
+顶角为 $2\alpha$ 的劈劈 $B$ 劈入 $AC$ 之间，劈上受到力 $P$ 作用，问应以多大的力 $Q$ 才能抵住 $C$ 不动？各接触面光滑。
+\end{exercise}
+\begin{solution}
+\[
+Q=\frac P2\cot\alpha.
+\]
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.3}
+内燃机以曲柄连杆机构运转，汽缸中气体压强为 $P$，大气压为 $p$，活塞为圆形、半径为 $R$。求气体推动活塞时连杆对曲柄的推力。
+\end{exercise}
+\begin{solution}
+垂直于曲柄的推力为
+\[
+(P-p)\pi R^2\sin\psi\left(1+\frac{r\cos\psi}{\sqrt{l^2-r^2\sin^2\psi}}\right).
+\]
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.4}
+一组滑车由定滑轮 $A$ 与动滑轮 $B,C,D$ 组成。为支持重力 $P$ 的物体，应以多大的力 $F$ 施于绳端？每个动滑轮重为 $p$，摩擦力均可不计，并试对 $n$ 个动滑轮推广。
+\end{exercise}
+\begin{solution}
+四个滑轮的情形为
+\[
+F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
+\]
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.5}
+光滑钢丝弯成半径为 $R$ 的半圆并竖直放置，钢丝上穿着两个质点，重量分别为 $P,Q$，两质点由长为 $2l$ 的不可伸长轻绳连接。求平衡时绳与水平面所成角 $\theta$。
+\end{exercise}
+\begin{solution}
+\[
+\theta=\arctan\frac{(Q-P)l}{(P+Q)\sqrt{R^2-l^2}}.
+\]
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.6}
+圆环的顶角为 $2\alpha$，底边为 $2a$，圆环上套着一弹性圈，重量为 $W$，自然长度为 $l$，劲度系数为 $k$。求弹性圈平衡时与锥尖的距离。
+\end{exercise}
+\begin{solution}
+\[
+\frac{l+W/(2\pi k\tan\alpha)}{2\tan\alpha}.
+\]
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.7}
+长为 $2l$ 的均质杆一端搁在光滑墙上，杆身斜靠在与墙相距 $d$ 的光滑棱角上；另一问为杆靠在半径 $R$ 的光滑圆柱上。求杆与水平面夹角 $\theta$。
+\end{exercise}
+\begin{solution}
+\begin{enumerate}
+  \item $\cos\theta=\sqrt[3]{d/l}$；
+  \item $R\sin\theta+l\cos^3\theta=d$ 的根。
+\end{enumerate}
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.8}
+三个完全一样的均质球放在光滑水平面上，彼此相切。用绳子在球心的高度绕第三球，将它们捆起来；又将第四个相同的球放在三球之上。求绳中张力 $T$，已知每个球重为 $P$。
+\end{exercise}
+\begin{solution}
+放置第四个球使绳中张力增大，张力为 $\sqrt6 P/18$。
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.9}
+光滑半球形碗是固定的，均质杆长为 $L$，斜靠在碗边，杆的下端为碗所承托、上端伸出碗外。求平衡位置，并讨论可能平衡条件。
+\end{exercise}
+\begin{solution}
+杆与水平面的夹角满足
+\[
+\cos\theta=\frac{L+\sqrt{L^2+128R^2}}{16R},
+\]
+条件为 $L\le4R$。
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.10}
+两个质量均为 $m$ 的质点系在弹簧两端，弹簧原长为 $a$、劲度系数为 $k$，装置在光滑水平面上。求平衡时夹角 $\varphi$。
+\end{exercise}
+\begin{solution}
+当 $6mg<ka$ 时，$\varphi=\arcsin(6mg/ka)$；否则 $\varphi=\pi/2$。
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.11}
+匀质直角 $AOB$ 的两腰互相垂直，可绕过 $O$ 点而垂直于 $AOB$ 平面的水平轴转动，同时又可绕过 $O$ 点的竖直轴转动。设绕竖直轴匀速转动，$OA$ 与竖直线夹角恒定为 $\alpha$，试用达朗贝尔原理求角速度。
+\end{exercise}
+\begin{solution}
+原书答案为
+\[
+\frac{\sqrt{3(l_2^2\cos\alpha-l_1^2\sin\alpha)g}}
+{2(l_2^3-l_1^3)\sin\alpha\cos\alpha}.
+\]
+
+\end{solution}
+
+\begin{exercise}\label{ex:2.12}
+用达朗贝尔原理求解习题 1.17、1.21。
+\end{exercise}
+\begin{solution}
+本题为方法题，分别对两系统写出惯性力与约束力的虚功方程；结果与第一章对应答案一致。
+\end{solution}
