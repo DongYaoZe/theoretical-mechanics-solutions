@@ -355,36 +355,304 @@ t_c=\frac{2r_0^{3/2}}{\sqrt{2\mu_g}}
 某个彗星在地球轨道平面内沿抛物线运动，证明其在地球轨道以内的时间为原书答案所列表达式。
 \end{exercise}
 \begin{solution}
+设地球轨道半径为 $R$，彗星近日点到太阳的距离为 $q$。题设
+\[
+\frac{R}{q}=n>1,\qquad q=\frac{R}{n}.
+\]
+彗星作抛物线运动，取近日点方向为 $\varphi=0$。抛物线的半通径为 $p=2q$，故轨道方程可写成
+\[
+\rho=\frac{2q}{1+\cos\varphi}
+=q\sec^2\frac{\varphi}{2}.
+\]
+彗星穿过地球轨道时 $\rho=R$。若相交点对应 $\varphi=\pm\varphi_0$，令
+\[
+u_0=\tan\frac{\varphi_0}{2},
+\]
+则由 $R=q(1+u_0^2)$ 得
+\[
+u_0=\sqrt{n-1}.
+\]
+
+记太阳引力参数为 $\mu=GM_\odot$，彗星的单位质量角动量为 $h$。抛物线满足
+\[
+h^2=\mu p=2\mu q,
+\]
+而面积速度守恒给出
+\[
+\mathrm dt=\frac{\rho^2}{h}\,\mathrm d\varphi.
+\]
+用 $u=\tan(\varphi/2)$，有
+\[
+\rho=q(1+u^2),\qquad
+\mathrm d\varphi=\frac{2\,\mathrm du}{1+u^2}.
+\]
+因此彗星在地球轨道以内的总时间为
+\[
+\begin{aligned}
+t&=\frac1h\int_{-\varphi_0}^{\varphi_0}\rho^2\,\mathrm d\varphi\\
+&=\frac{4q^2}{h}\left(u_0+\frac{u_0^3}{3}\right)
+=\frac{4q^2}{3h}(n+2)\sqrt{n-1}.
+\end{aligned}
+\]
+地球公转周期
+\[
+T_\oplus=2\pi\sqrt{\frac{R^3}{\mu}}=1\ \text{年}.
+\]
+代入 $q=R/n$ 与 $h=\sqrt{2\mu R/n}$，整理得
+\[
+\boxed{
+\frac{t}{T_\oplus}
+=\frac{1}{3\pi}\frac{n+2}{n}
+\sqrt{\frac{2(n-1)}{n}}
+}.
+\]
+故彗星在地球轨道以内的时间为
+\[
+\boxed{
+\frac{1}{3\pi}\frac{n+2}{n}
+\sqrt{\frac{2(n-1)}{n}}\ \text{年}
+}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:4.12}
 质点在平方反比引力场中沿椭圆轨道运动，证明近心点最大角速度与最小角速度之比为 $n$ 时，轨道离心率为 $(\sqrt n-1)/(\sqrt n+1)$。
 \end{exercise}
 \begin{solution}
+平方反比引力是有心力，故单位质量角动量
+\[
+h=\rho^2\dot\varphi
+\]
+守恒，于是角速度与距离的平方成反比：
+\[
+\dot\varphi=\frac{h}{\rho^2}.
+\]
+椭圆轨道的近心距和远心距分别为
+\[
+\rho_{\min}=a(1-\varepsilon),\qquad
+\rho_{\max}=a(1+\varepsilon).
+\]
+因此最大角速度出现在近心点，最小角速度出现在远心点，并且
+\[
+n=\frac{\dot\varphi_{\max}}{\dot\varphi_{\min}}
+=\frac{\rho_{\max}^2}{\rho_{\min}^2}
+=\left(\frac{1+\varepsilon}{1-\varepsilon}\right)^2.
+\]
+取正平方根，
+\[
+\sqrt n=\frac{1+\varepsilon}{1-\varepsilon},
+\]
+解得
+\[
+\boxed{\varepsilon=\frac{\sqrt n-1}{\sqrt n+1}}.
+\]
+当 $n=1$ 时得到 $\varepsilon=0$，正好退化为圆轨道，亦与结果相符。
 \end{solution}
 
 \begin{exercise}\label{ex:4.13}
 质点在有心力场中运动，有心力为平方反比力并附加 $\rho^{-3}$ 扰动。证明轨道方程并导出近日点进动率。
 \end{exercise}
 \begin{solution}
+设质点质量为 $m$，单位质量角动量
+\[
+h=\rho^2\dot\varphi
+\]
+为常量，并令 $u=1/\rho$。Binet 方程为
+\[
+\frac{\mathrm d^2u}{\mathrm d\varphi^2}+u
+=-\frac{F(1/u)}{mh^2u^2}.
+\]
+题给
+\[
+F(\rho)=-\frac{k^2}{\rho^2}+\frac{C}{\rho^3},
+\]
+故
+\[
+\frac{\mathrm d^2u}{\mathrm d\varphi^2}
++\left(1+\frac{C}{mh^2}\right)u
+=\frac{k^2}{mh^2}.
+\]
+记
+\[
+\alpha^2=1+\frac{C}{mh^2},
+\]
+则通解可写成
+\[
+u=\frac{k^2}{mh^2\alpha^2}
+\left(1+\varepsilon\cos\alpha\varphi\right),
+\]
+其中已把角坐标原点选在一个近心点。于是
+\[
+\rho=\frac{mh^2\alpha^2/k^2}{1+\varepsilon\cos\alpha\varphi}.
+\]
+若以 $a$ 表示相应椭圆的半长轴，则半通径
+\[
+a(1-\varepsilon^2)=\frac{mh^2\alpha^2}{k^2},
+\]
+从而
+\[
+\boxed{
+\rho=\frac{a(1-\varepsilon^2)}{1+\varepsilon\cos\alpha\varphi}
+}.
+\]
+因为径向运动重复一次要求 $\alpha\varphi$ 增加 $2\pi$，相邻近心点的方位角间隔为 $2\pi/\alpha$。故每一径向周期相对于闭合椭圆的进动量为
+\[
+\Delta\varpi=2\pi\left(\frac1\alpha-1\right).
+\]
+在 $|C|\ll mh^2$、即 $\alpha\simeq1$ 时，
+\[
+\alpha\simeq1+\frac{C}{2mh^2},\qquad
+\Delta\varpi\simeq-\frac{\pi C}{mh^2}.
+\]
+又因面积速度为 $h/2$，近似椭圆的周期为
+\[
+T=\frac{\pi a^2\sqrt{1-\varepsilon^2}}{h/2}
+=\frac{2\pi a^2\sqrt{1-\varepsilon^2}}{h}.
+\]
+所以近心线的平均进动角速度为
+\[
+\boxed{
+\dot\varpi\simeq
+-\frac{C}{2mha^2\sqrt{1-\varepsilon^2}}
+}.
+\]
+其大小为 $C/[2mha^2\sqrt{1-\varepsilon^2}]$；在上述角度约定下 $C>0$ 时为逆于轨道运动方向的退行进动，$C<0$ 时方向相反。
 \end{solution}
 
 \begin{exercise}\label{ex:4.14}
 在地球上以第三宇宙速度正对太阳发射一行星，求轨道方程。
 \end{exercise}
 \begin{solution}
+设地球绕太阳的圆轨道半径为 $R$，太阳引力参数为 $\mu=GM_\odot$，地球公转速度
+\[
+v_E=\sqrt{\frac{\mu}{R}}.
+\]
+第三宇宙速度的通常定义是：若沿地球公转方向发射，飞船脱离地球引力后还须具有相对地球的余速
+\[
+u_\infty=(\sqrt2-1)v_E,
+\]
+这样其日心速度才能达到太阳处的逃逸速度 $\sqrt2\,v_E$。现在把同样大小的余速改为相对地球“正对太阳”的方向。离开地球引力作用区后，在日心惯性系中初速度分量为
+\[
+\dot r(0)=-(\sqrt2-1)v_E,
+\qquad
+v_\varphi(0)=v_E.
+\]
+忽略此后地球的引力作用。单位质量角动量为
+\[
+h=Rv_E=\sqrt{\mu R},
+\]
+故日心平方反比引力轨道的半通径
+\[
+p=\frac{h^2}{\mu}=R.
+\]
+取发射位置为 $\varphi=0$，一般轨道写成
+\[
+r=\frac{R}{1+\varepsilon\cos(\varphi-\varphi_0)}.
+\]
+由 $r(0)=R$ 得 $\cos\varphi_0=0$。再由径向速度为负，取 $\varphi_0=\pi/2$。此时
+\[
+\left.\frac{\mathrm dr}{\mathrm d\varphi}\right|_{0}=-R\varepsilon,
+\qquad
+\dot\varphi(0)=\frac{h}{R^2}=\frac{v_E}{R},
+\]
+所以
+\[
+\dot r(0)=-\varepsilon v_E.
+\]
+与初始径向速度比较，得到
+\[
+\varepsilon=\sqrt2-1.
+\]
+因此轨道方程为
+\[
+\boxed{
+r=\frac{R}{1+(\sqrt2-1)\cos(\varphi-\pi/2)}
+}.
+\]
+由于 $\sqrt2-1<1$，这条日心轨道是椭圆；这也说明“第三宇宙速度”的数值若改变发射方向，并不保证仍能逃离太阳系。
 \end{solution}
 
 \begin{exercise}\label{ex:4.15}
 由于核电荷部分被内层电子屏蔽，屏蔽库势为 $V(r)=-ke^{-r/a}/r$。求质点在其中作圆周运动的稳定条件。
 \end{exercise}
 \begin{solution}
+考虑有效势
+\[
+U_{\mathrm{eff}}(r)=V(r)+\frac{L^2}{2mr^2},
+\qquad
+V(r)=-\frac{k}{r}e^{-r/a}.
+\]
+先求
+\[
+V'(r)=k e^{-r/a}\left(\frac1{r^2}+\frac1{ar}\right)>0.
+\]
+半径为 $r_0$ 的圆轨道满足 $U'_{\mathrm{eff}}(r_0)=0$，即
+\[
+\frac{L^2}{m}=r_0^3V'(r_0)
+=k e^{-r_0/a}r_0\left(1+\frac{r_0}{a}\right).
+\]
+圆轨道稳定要求
+\[
+U''_{\mathrm{eff}}(r_0)>0.
+\]
+利用圆轨道条件可将其写成
+\[
+U''_{\mathrm{eff}}(r_0)
+=V''(r_0)+\frac{3V'(r_0)}{r_0}
+=\frac1{r_0^3}
+\left.\frac{\mathrm d}{\mathrm dr}\bigl(r^3V'(r)\bigr)\right|_{r_0}>0.
+\]
+令 $x=r/a$，则除去恒正因子后
+\[
+\frac{\mathrm d}{\mathrm dr}
+\left[k e^{-r/a}r\left(1+\frac r a\right)\right]
+\propto e^{-x}(1+x-x^2).
+\]
+所以稳定条件为
+\[
+1+x-x^2>0.
+\]
+取 $x>0$，得到
+\[
+\boxed{
+r_0<\frac{1+\sqrt5}{2}\,a\simeq1.62a
+}.
+\]
+等号对应临界的中性稳定。
 \end{solution}
 
 \begin{exercise}\label{ex:4.16}
 质量为 $m$ 的质点受到 $F(r)=-(k/r^2)e^{-r/a}$ 的力，求在此力场中圆轨道稳定条件。
 \end{exercise}
 \begin{solution}
+设存在势能 $V(r)$，使 $F(r)=-V'(r)$。对任意有心势，半径为 $r_0$ 的圆轨道满足
+\[
+\frac{L^2}{m}=r_0^3V'(r_0)=-r_0^3F(r_0),
+\]
+而稳定条件为
+\[
+U''_{\mathrm{eff}}(r_0)
+=\frac1{r_0^3}
+\left.\frac{\mathrm d}{\mathrm dr}\bigl(r^3V'(r)\bigr)\right|_{r_0}>0.
+\]
+本题
+\[
+F(r)=-\frac{k}{r^2}e^{-r/a},
+\]
+因而
+\[
+r^3V'(r)=-r^3F(r)=kr e^{-r/a}.
+\]
+于是
+\[
+\frac{\mathrm d}{\mathrm dr}\left(kr e^{-r/a}\right)
+=k e^{-r/a}\left(1-\frac r a\right).
+\]
+由于 $k e^{-r/a}>0$，稳定圆轨道必须满足
+\[
+\boxed{r_0<a}.
+\]
+$r_0=a$ 为临界中性稳定，$r_0>a$ 时径向微扰会增长。
 \end{solution}
 
 \begin{exercise}\label{ex:4.17}
@@ -407,12 +675,130 @@ t_c=\frac{2r_0^{3/2}}{\sqrt{2\mu_g}}
 \end{figure}
 \end{exercise}
 \begin{solution}
+设平方反比引力为
+\[
+F(r)=-\frac{k}{r^2},\qquad V(r)=-\frac{k}{r},\qquad k>0.
+\]
+入射无穷远处速度为 $v_\infty$，瞄准距离为 $b$。能量和角动量分别为
+\[
+E=\frac12mv_\infty^2,
+\qquad
+L=mv_\infty b.
+\]
+吸引库仑势的非束缚轨道是双曲线，其离心率
+\[
+\varepsilon
+=\sqrt{1+\frac{2EL^2}{mk^2}}
+=\sqrt{1+\left(\frac{2Eb}{k}\right)^2}>1.
+\]
+把近心方向取为 $\varphi=0$，轨道可写为
+\[
+r=\frac{p}{1+\varepsilon\cos\varphi}.
+\]
+在无穷远处 $r\to\infty$，故渐近线满足
+\[
+1+\varepsilon\cos\varphi_\infty=0,
+\qquad
+\cos\varphi_\infty=-\frac1\varepsilon.
+\]
+若以 $\chi$ 表示散射偏转角的大小，则几何关系为
+\[
+\varphi_\infty=\frac\pi2+\frac\chi2.
+\]
+因此
+\[
+\sin\frac\chi2=\frac1\varepsilon,
+\qquad
+\tan\frac\chi2
+=\frac1{\sqrt{\varepsilon^2-1}}
+=\frac{k}{2Eb}
+=\frac{k}{mv_\infty^2b}.
+\]
+故
+\[
+\boxed{
+\chi=2\arctan\frac{k}{2Eb}
+=2\arctan\frac{k}{mv_\infty^2b}
+}.
+\]
+若沿用把平方反比斥力偏转规定为正的有符号散射角，则本题应在右端加负号；也就是说，引力散射向有心力中心偏转，方向与斥力的 Rutherford 散射相反，而偏转角的绝对值相同。
 \end{solution}
 
 \begin{exercise}\label{ex:4.18}
 试研究立方反比力 $F(\rho)=k\rho^{-3}$ 的散射问题，证明散射截面公式。
 \end{exercise}
 \begin{solution}
+取势能零点在无穷远。由
+\[
+F(\rho)=\frac{k}{\rho^3}=-\frac{\mathrm dV}{\mathrm d\rho}
+\]
+得
+\[
+V(\rho)=\frac{k}{2\rho^2}.
+\]
+设入射速度为 $v_\infty$，瞄准距离为 $b$，则
+\[
+E=\frac12mv_\infty^2,
+\qquad
+h=bv_\infty.
+\]
+令 $u=1/\rho$。Binet 方程给出
+\[
+\frac{\mathrm d^2u}{\mathrm d\varphi^2}+u
+=-\frac{k u}{mh^2},
+\]
+即
+\[
+\frac{\mathrm d^2u}{\mathrm d\varphi^2}+\alpha^2u=0,
+\qquad
+\alpha^2=1+\frac{k}{mh^2}
+=1+\frac{k}{2Eb^2}.
+\]
+于是可取
+\[
+u=A\cos\alpha\varphi.
+\]
+入射、出射两条渐近线都是 $u=0$，它们在轨道参数中的夹角为 $\pi/\alpha$。因此散射角
+\[
+\theta=\pi-\frac\pi\alpha,
+\qquad
+\alpha=\frac{\pi}{\pi-\theta}.
+\]
+由此
+\[
+\frac{k}{2Eb^2}
+=\alpha^2-1
+=\frac{\theta(2\pi-\theta)}{(\pi-\theta)^2},
+\]
+所以
+\[
+b^2=\frac{k}{2E}
+\frac{(\pi-\theta)^2}{\theta(2\pi-\theta)}.
+\]
+中心力散射的微分截面为
+\[
+\sigma(\theta)=\frac{b}{\sin\theta}
+\left|\frac{\mathrm db}{\mathrm d\theta}\right|
+=\frac1{2\sin\theta}
+\left|\frac{\mathrm d(b^2)}{\mathrm d\theta}\right|.
+\]
+而
+\[
+\frac{\mathrm d}{\mathrm d\theta}
+\frac{(\pi-\theta)^2}{\theta(2\pi-\theta)}
+=-\frac{2\pi^2(\pi-\theta)}
+{\theta^2(2\pi-\theta)^2}.
+\]
+故
+\[
+\boxed{
+\sigma(\theta)=
+\frac{k\pi^2}{2E}
+\frac{\pi-\theta}
+{\theta^2(2\pi-\theta)^2\sin\theta}
+}.
+\]
+量纲上 $k/E$ 为面积，和散射截面的量纲一致。
 \end{solution}
 
 \begin{exercise}\label{ex:4.19}
@@ -435,6 +821,77 @@ t_c=\frac{2r_0^{3/2}}{\sqrt{2\mu_g}}
 \end{figure}
 \end{exercise}
 \begin{solution}
+势阱为
+\[
+V(r)=
+\begin{cases}
+0,&r>a,\\
+-V_0,&r\le a.
+\end{cases}
+\]
+设粒子在阱外、阱内的速率分别为 $v$、$v_1$。能量守恒给出
+\[
+\frac12mv^2=E,
+\qquad
+\frac12mv_1^2=E+V_0,
+\]
+故
+\[
+\boxed{
+n\equiv\frac{v_1}{v}
+=\sqrt{\frac{E+V_0}{E}}
+}.
+\]
+势能只在球面法线方向产生冲量，所以穿过边界时切向动量连续。若入射线与法线的夹角为 $i$，阱内直线与法线的夹角为 $r$，则
+\[
+v\sin i=v_1\sin r,
+\qquad
+\sin i=n\sin r.
+\]
+这正是几何光学的折射定律形式。由球面对称性，出射过程与入射过程对称，故总偏转角
+\[
+\theta=2(i-r).
+\]
+令 $q=\theta/2$，则 $r=i-q$，从
+\[
+\sin i=n\sin(i-q)
+\]
+得到
+\[
+\tan i=\frac{n\sin q}{n\cos q-1}.
+\]
+瞄准距离 $b=a\sin i$，于是
+\[
+b^2=a^2\frac{n^2\sin^2q}
+{1+n^2-2n\cos q}.
+\]
+记
+\[
+D=1+n^2-2n\cos q.
+\]
+直接求导可得
+\[
+\frac{\mathrm d(b^2)}{\mathrm d\theta}
+=a^2\frac{n^2\sin q
+\,(n\cos q-1)(n-\cos q)}{D^2}.
+\]
+因此
+\[
+\begin{aligned}
+\sigma(\theta)
+&=\frac1{2\sin\theta}
+\left|\frac{\mathrm d(b^2)}{\mathrm d\theta}\right|\\
+&=\boxed{
+\frac{n^2a^2
+\left(n\cos\frac\theta2-1\right)
+\left(n-\cos\frac\theta2\right)}
+{4\cos\frac\theta2
+\left(1+n^2-2n\cos\frac\theta2\right)^2}
+}.
+\end{aligned}
+\]
+折射支存在的角度范围满足 $n\cos(\theta/2)\ge1$，即
+$0\le\theta\le2\arccos(1/n)$；在这个范围内上式各因子取相应的非负分支。
 \end{solution}
 
 \begin{exercise}\label{ex:4.20}
@@ -454,4 +911,36 @@ t_c=\frac{2r_0^{3/2}}{\sqrt{2\mu_g}}
 \end{figure}
 \end{exercise}
 \begin{solution}
+设行星质量为 $M$、半径为 $R$，飞船质量为 $m$。在无穷远处飞船速度为 $v_0$，瞄准距离为 $l$。单位质量能量与角动量分别为
+\[
+\mathcal E=\frac12v_0^2,
+\qquad
+h=v_0l.
+\]
+临界轨道恰好擦过行星表面，因此它的近心距为 $R$，且在近心点径向速度为零。把能量积分写在近心点：
+\[
+\frac12v_0^2
+=\frac{h^2}{2R^2}-\frac{GM}{R}.
+\]
+代入 $h=v_0l_{\mathrm{临界}}$，得到
+\[
+v_0^2
+=\frac{v_0^2l_{\mathrm{临界}}^2}{R^2}
+-\frac{2GM}{R}.
+\]
+因而
+\[
+\boxed{
+l_{\mathrm{临界}}
+=\sqrt{R^2+\frac{2GMR}{v_0^2}}
+}.
+\]
+若 $l<l_{\mathrm{临界}}$，近心距小于 $R$，飞船将与行星相交而降落；若 $l>l_{\mathrm{临界}}$，则从行星旁掠过。相应的伽利略截面为
+\[
+\boxed{
+\sigma_G=\pi l_{\mathrm{临界}}^2
+=\pi R^2\left(1+\frac{2GM}{Rv_0^2}\right)
+}.
+\]
+第二项就是引力聚焦使几何截面增加的部分。
 \end{solution}
