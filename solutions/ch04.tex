@@ -54,60 +54,301 @@ y=A_2e^{\sqrt{k/m}\,t}+B_2e^{-\sqrt{k/m}\,t}.
 试对轨道微分方程进行变量代换 $\rho=1/u$，推导轨道微分方程和相应的能量积分。
 \end{exercise}
 \begin{solution}
+令约化质量为 $m'$，并记单位质量角动量
+\[
+h=\rho^2\dot\varphi=\text{常量},\qquad u=\frac1\rho.
+\]
+于是
+\[
+\dot\rho=\frac{\mathrm d(1/u)}{\mathrm d\varphi}\dot\varphi=-h\frac{\mathrm du}{\mathrm d\varphi},
+\qquad
+\ddot\rho=-h^2u^2\frac{\mathrm d^2u}{\mathrm d\varphi^2},
+\qquad
+\rho\dot\varphi^2=h^2u^3.
+\]
+径向运动方程 $m'(\ddot\rho-\rho\dot\varphi^2)=F(\rho)$ 因而化为
+\[
+F(1/u)=-m'h^2u^2\left(\frac{\mathrm d^2u}{\mathrm d\varphi^2}+u\right),
+\]
+即
+\[
+\boxed{\;m'h^2\left(\frac{\mathrm d^2u}{\mathrm d\varphi^2}+u\right)
+=-\frac{F(1/u)}{u^2}\;}.
+\]
+另一方面，
+\[
+T=\frac{m'}2\left(\dot\rho^2+\rho^2\dot\varphi^2\right)
+=\frac{m'h^2}{2}\left[\left(\frac{\mathrm du}{\mathrm d\varphi}\right)^2+u^2\right].
+\]
+故能量积分为
+\[
+\boxed{\;\frac{m'h^2}{2}\left[\left(\frac{\mathrm du}{\mathrm d\varphi}\right)^2+u^2\right]
++V(1/u)=E'\;}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:4.2}
 已知质点在有心力作用下的轨道是螺旋线 $\rho=k\theta^2$，求有心力 $F(\rho)$。
 \end{exercise}
 \begin{solution}
+记极角为 $\theta$，仍令 $h=\rho^2\dot\theta$。由上题的 Binet 方程
+\[
+F(\rho)=-mh^2u^2(u''+u),\qquad u=\frac1\rho,
+\]
+其中撇号表示对 $\theta$ 求导。已知
+\[
+\rho=k\theta^2,\qquad u=\frac1{k\theta^2},
+\]
+所以
+\[
+u''+u=\frac{6}{k\theta^4}+\frac1{k\theta^2}
+=\frac{6k}{\rho^2}+\frac1\rho.
+\]
+再乘以 $u^2=1/\rho^2$，得到
+\[
+\boxed{\;F(\rho)=-mh^2\left(\frac{6k}{\rho^4}+\frac1{\rho^3}\right)\;}.
+\]
+负号表明力指向有心力中心。
 \end{solution}
 
 \begin{exercise}\label{ex:4.3}
 已知轨道是对数螺线 $\rho=ke^{\alpha\varphi}$，求有心力 $F(\rho)$。
 \end{exercise}
 \begin{solution}
+取
+\[
+u=\frac1\rho=\frac1k e^{-\alpha\varphi}.
+\]
+则
+\[
+\frac{\mathrm d^2u}{\mathrm d\varphi^2}=\alpha^2u,
+\qquad
+u''+u=(1+\alpha^2)u.
+\]
+代入 Binet 方程 $F=-mh^2u^2(u''+u)$，有
+\[
+\boxed{\;F(\rho)=-\frac{mh^2(1+\alpha^2)}{\rho^3}\;}.
+\]
+因此产生这条对数螺线轨道的是与 $\rho^{-3}$ 成正比的吸引力。
 \end{solution}
 
 \begin{exercise}\label{ex:4.4}
 已知轨道是通过有心力中心的圆，证明质点所受有心力为 $\rho^{-5}$ 的吸引力。
 \end{exercise}
 \begin{solution}
+把极轴取在圆心与有心力中心的连线上。若圆的半径为 $a$，且圆通过原点（有心力中心），其极坐标方程可写成
+\[
+\rho=2a\cos\varphi,
+\qquad
+u=\frac1{2a}\sec\varphi.
+\]
+直接求导得
+\[
+u''+u=\frac1a\sec^3\varphi=8a^2u^3.
+\]
+于是 Binet 方程给出
+\[
+F=-mh^2u^2(u''+u)=-8mh^2a^2u^5.
+\]
+即
+\[
+\boxed{\;F(\rho)=-\frac{8mh^2a^2}{\rho^5}\propto-\rho^{-5}\;}.
+\]
+所以力必为与距离五次方成反比、指向有心力中心的吸引力。
 \end{solution}
 
 \begin{exercise}\label{ex:4.5}
 求质点在有心力 $F(\rho)=-k\rho$ 作用下的运动。
 \end{exercise}
 \begin{solution}
+在轨道平面内取直角坐标 $(x,y)$，有
+\[
+m\ddot x=-kx,\qquad m\ddot y=-ky.
+\]
+令 $\omega_0=\sqrt{k/m}$，两式相互独立，故
+\[
+\boxed{\;
+ x=A_1\cos(\omega_0t+\varphi_1),\qquad
+ y=A_2\cos(\omega_0t+\varphi_2)\;}.
+\]
+常数由初始位置和速度决定。一般情形下消去 $t$ 得到以力心为中心的椭圆；特殊初值可退化为直线振动或圆周运动。运动的基本周期为
+\[
+\boxed{\;T=\frac{2\pi}{\omega_0}=2\pi\sqrt{\frac{m}{k}}\;}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:4.6}
 求质点在有心力 $F(\rho)=k\rho$ 作用下的运动。
 \end{exercise}
 \begin{solution}
+同样在轨道平面取直角坐标。因为 $F(\rho)=k\rho$ 是沿径向向外的力，
+\[
+m\ddot x=kx,\qquad m\ddot y=ky.
+\]
+令 $\lambda=\sqrt{k/m}$，解为
+\[
+\boxed{\;
+ x=A_1e^{\lambda t}+B_1e^{-\lambda t},\qquad
+ y=A_2e^{\lambda t}+B_2e^{-\lambda t}\;}.
+\]
+四个常数中受给定的初始位置、初始速度约束。除特殊初值外，质点沿指数增长与衰减分量叠加而成的开放轨道运动，不存在有限的振动周期。
 \end{solution}
 
 \begin{exercise}\label{ex:4.7}
 质点在有心力场中运动，势能 $V(\rho)=-ke^{-\alpha\rho}/\rho$。求力的表达式，讨论运动情况并求周期。
 \end{exercise}
 \begin{solution}
+由 $F(\rho)=-\mathrm dV/\mathrm d\rho$，
+\[
+\boxed{\;F(\rho)=-k e^{-\alpha\rho}
+\left(\frac1{\rho^2}+\frac{\alpha}{\rho}\right)
+=-\frac{k e^{-\alpha\rho}(1+\alpha\rho)}{\rho^2}\;}.
+\]
+它始终为吸引力，但在 $\rho\gg\alpha^{-1}$ 时受到指数屏蔽。记角动量为 $\ell=m\rho^2\dot\varphi$，径向运动可由有效势
+\[
+U_{\rm eff}(\rho)=\frac{\ell^2}{2m\rho^2}-\frac{k e^{-\alpha\rho}}{\rho}
+\]
+讨论。圆轨道半径 $\rho_0$ 满足 $U_{\rm eff}'(\rho_0)=0$，即
+\[
+\boxed{\;\frac{\ell^2}{m}=k\rho_0e^{-\alpha\rho_0}(1+\alpha\rho_0)\;}.
+\]
+相应的圆周角频率与周期为
+\[
+\Omega^2=\frac{k e^{-\alpha\rho_0}(1+\alpha\rho_0)}{m\rho_0^3},
+\qquad
+\boxed{\;T_\varphi=2\pi\sqrt{\frac{m\rho_0^3}
+{k e^{-\alpha\rho_0}(1+\alpha\rho_0)}}\;}.
+\]
+圆轨道是否稳定由 $U_{\rm eff}''(\rho_0)$ 决定。利用圆轨道条件可得
+\[
+U_{\rm eff}''(\rho_0)=
+\frac{k e^{-\alpha\rho_0}}{\rho_0^3}
+\left(1+\alpha\rho_0-\alpha^2\rho_0^2\right).
+\]
+所以稳定条件为
+\[
+1+\alpha\rho_0-\alpha^2\rho_0^2>0
+\quad\Longleftrightarrow\quad
+\boxed{\;\alpha\rho_0<\frac{1+\sqrt5}{2}\;}.
+\]
+在稳定圆轨道附近令 $\rho=\rho_0+\eta$，小径向振动满足 $\ddot\eta+\omega_r^2\eta=0$，其中
+\[
+\omega_r^2=\frac{k e^{-\alpha\rho_0}}{m\rho_0^3}
+\left(1+\alpha\rho_0-\alpha^2\rho_0^2\right).
+\]
+故小振动周期为
+\[
+\boxed{\;T_r=2\pi\sqrt{\frac{m\rho_0^3}
+{k e^{-\alpha\rho_0}(1+\alpha\rho_0-\alpha^2\rho_0^2)}}\;}.
+\]
+当角动量给定时，圆轨道条件的右端随 $\rho_0$ 先增后减，因此在允许范围内内支为稳定圆轨道、外支为不稳定圆轨道；其余运动则按能量 $E$ 与 $U_{\rm eff}$ 的相对位置分为束缚运动或散射运动。
 \end{solution}
 
 \begin{exercise}\label{ex:4.8}
 质点在平方反比引力场中作运动，若 $k$ 突然变为原来数值的一半，试证轨道成为抛物线。
 \end{exercise}
 \begin{solution}
+这里用到的必要条件是：$k$ 改变以前质点在平方反比引力
+\[
+F=-\frac{k}{\rho^2}
+\]
+下作半径为 $\rho_0$ 的圆周运动。由向心力条件
+\[
+\frac{mv_0^2}{\rho_0}=\frac{k}{\rho_0^2},
+\qquad mv_0^2=\frac{k}{\rho_0}.
+\]
+力常数突然变为 $k/2$ 的瞬间，位置和速度来不及改变。新势能为
+\[
+V'(\rho)=-\frac{k}{2\rho},
+\]
+所以改变后的总能量
+\[
+E'=\frac12mv_0^2-\frac{k}{2\rho_0}
+=\frac{k}{2\rho_0}-\frac{k}{2\rho_0}=0.
+\]
+平方反比引力场中的轨道满足：$E'<0,=0,>0$ 分别对应椭圆、抛物线、双曲线。因此
+\[
+\boxed{\;E'=0\quad\Longrightarrow\quad e=1\;},
+\]
+新轨道必为抛物线。
 \end{solution}
 
 \begin{exercise}\label{ex:4.9}
 在万有引力作用下，行星绕太阳作椭圆轨道运动。若远日点速度突然增加 $\delta v$，证明近日点到太阳的距离增加了相应的量。
 \end{exercise}
 \begin{solution}
+记太阳的引力参数为 $\mu=GM$，原椭圆的远日点、近日点距离分别为 $r_a,r_p$，远日点速度为 $v_a$。在远日点径向速度为零，单位质量角动量
+\[
+h=r_av_a.
+\]
+椭圆的半通径既可写成 $p=h^2/\mu$，又满足
+\[
+p=\frac{2r_ar_p}{r_a+r_p}.
+\]
+因此
+\[
+r_a^2v_a^2=\mu\frac{2r_ar_p}{r_a+r_p},
+\]
+解得
+\[
+\boxed{\;r_p=\frac{r_a^2v_a^2}{2\mu-r_av_a^2}\;}.
+\]
+若在远日点把切向速度突然增加到 $v_a+\delta v$，位置仍为 $r_a$。只要增量足够小，使该点仍是新椭圆的远日点，即 $v_a+\delta v<\sqrt{\mu/r_a}$，则新的近日点距离为
+\[
+\boxed{\;r_p'=
+\frac{r_a^2(v_a+\delta v)^2}
+{2\mu-r_a(v_a+\delta v)^2}\;}.
+\]
+在上述范围内右端随速度单调增加，所以 $r_p'>r_p$，近日点远离太阳。若 $\delta v$ 很小，保留一阶量，
+\[
+\boxed{\;\delta r_p
+=\frac{4\mu r_a^2v_a}{(2\mu-r_av_a^2)^2}\,\delta v
+=\frac{v_a(r_a+r_p)^2}{\mu}\,\delta v\;}.
+\]
+这给出了远日点速度微增与近日点距离增加之间的定量关系。
 \end{solution}
 
 \begin{exercise}\label{ex:4.10}
 两个质点由于万有引力相互环绕运动，周期为 $\tau$。若两者在运行中突然停止，试证两者将在 $\tau/(4\sqrt2)$ 的时间相撞。
 \end{exercise}
 \begin{solution}
+设两质点质量为 $m_1,m_2$，其相对距离为 $r$，并记
+\[
+\mu_g=G(m_1+m_2).
+\]
+相对运动满足
+\[
+\ddot{\boldsymbol r}=-\mu_g\frac{\boldsymbol r}{r^3}.
+\]
+停止以前二者作圆周相对运动，分离距离为 $r_0$，故角频率和周期满足
+\[
+\Omega^2=\frac{\mu_g}{r_0^3},
+\qquad
+\tau=\frac{2\pi}{\Omega}=2\pi\sqrt{\frac{r_0^3}{\mu_g}}.
+\]
+突然把两者的速度同时变为零后，角动量为零，只剩径向下落。由能量守恒
+\[
+\frac12\dot r^2-\frac{\mu_g}{r}=-\frac{\mu_g}{r_0},
+\]
+取靠近时的负根，
+\[
+\dot r=-\sqrt{2\mu_g\left(\frac1r-\frac1{r_0}\right)}.
+\]
+从 $r_0$ 落到 $0$ 的时间为
+\[
+t_c=\int_0^{r_0}\frac{\mathrm dr}
+{\sqrt{2\mu_g(1/r-1/r_0)}}.
+\]
+令 $r=r_0\sin^2\theta$，则
+\[
+t_c=\frac{2r_0^{3/2}}{\sqrt{2\mu_g}}
+\int_0^{\pi/2}\sin^2\theta\,\mathrm d\theta
+=\frac{\pi}{2\sqrt2}\sqrt{\frac{r_0^3}{\mu_g}}.
+\]
+与上式的 $\tau$ 比较，得到
+\[
+\boxed{\;t_c=\frac{\tau}{4\sqrt2}\;}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:4.11}
