@@ -1,0 +1,19 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 4.17; archived from solutions/ch04.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \fill (0,0) circle (0.12);
+  \node[below] at (0,-0.12) {有心力中心};
+  \draw[dashed] (-2.8,1.25)--(2.5,1.25);
+  \draw[blue!65!black,thick] (-2.8,1.25)..controls(-1.4,1.25) and (-0.4,0.55)..(0,0)..controls(0.55,-0.55) and (1.5,-0.85)..(2.6,-0.85);
+  \draw[->] (-2.6,1.25)--(-1.9,1.25) node[above] {$v_\infty$};
+  \draw[->] (1.8,-0.82)--(2.5,-0.85) node[below] {$v_\infty$};
+  \draw (1.7,1.25) arc (0:-18:0.5);
+  \node at (2.05,1.1) {$\chi$};
+  \draw[dashed] (0,0)--(0,1.25);
+  \node[left] at (0,0.65) {$b$};
+\end{tikzpicture}
+\caption{习题 4.17 的引力散射轨道示意图}
+\end{figure}

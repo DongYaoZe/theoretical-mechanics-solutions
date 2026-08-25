@@ -1,72 +1,4 @@
 \chapter{拉格朗日动力学}
-\begin{oddanswers}
-\textbf{答案 3.1：} 按拉格朗日方程求解后，结果与习题 1.17、1.20、1.21 的答案一致。
-
-\textbf{答案 3.2：}
-\[
-R\ddot\theta=R\omega_0^2\sin\theta\cos\theta-g\sin\theta.
-\]
-
-\textbf{答案 3.3：} 链全部离开桌边时
-\[
-\boxed{v=\frac{\sqrt{3gl}}{2}}.
-\]
-
-\textbf{答案 3.4：}
-\[
-\dot\theta=\sqrt{\frac{6g(\sin\alpha-\sin\theta)}{l(1+3\cos^2\theta)}},
-\qquad \dot x_O=0.
-\]
-
-\textbf{答案 3.5：} 质点到 $B$ 点时
-\[
-\dot\phi_B=\frac{I\omega_0}{I+mR^2},\qquad
-u_B=\sqrt{2Rg+\frac{I\omega_0^2R^2}{I+mR^2}};
-\]
-到 $C$ 点时 $\dot\phi_C=\omega_0$、$u_C=2\sqrt{Rg}$。
-
-\textbf{答案 3.6：} 小幅运动周期为 $\pi\sqrt{6(R-r)/g}$。
-
-\textbf{答案 3.7：}
-\[
-\begin{aligned}
-F_r&=m(\ddot r-r\dot\theta^2-r\dot\varphi^2\sin^2\theta),\\
-F_\theta&=m(r\ddot\theta+2\dot r\dot\theta-r\dot\varphi^2\sin\theta\cos\theta),\\
-F_\varphi&=m(r\sin\theta\,\ddot\varphi+2\dot r\sin\theta\,\dot\varphi+2r\cos\theta\,\dot\theta\dot\varphi).
-\end{aligned}
-\]
-
-\textbf{答案 3.8--3.9：} 选题面所示两个广义坐标后，直接由 Euler--Lagrange 方程得到正文列出的两组耦合运动方程。
-
-\textbf{答案 3.10：} $\ddot\theta+\omega_0^2\sin\theta=0$。
-
-\textbf{答案 3.11：} $q(t)=\frac{g}{2\omega_0^2}(\cosh\omega_0t-\cos\omega_0t)$。
-
-\textbf{答案 3.12：} 小振动频率为 $\sqrt{g/l}$。
-
-\textbf{答案 3.13--3.15：} 采用对应广义坐标写出拉格朗日方程；冲击形式为
-\[
-\left(\frac{\partial L}{\partial\dot q_\alpha}\right)_+-
-\left(\frac{\partial L}{\partial\dot q_\alpha}\right)_-=S_\alpha.
-\]
-
-\textbf{答案 3.16：} $\frac{\mathrm d}{\mathrm dt}(m\vect v)=e(\vect E+\vect v\times\vect B)$。
-
-\textbf{答案 3.17：} $\frac{\mathrm d}{\mathrm dt}\left(\frac{m_0\vect v}{\sqrt{1-v^2/c^2}}\right)=\vect F$。
-
-\textbf{答案 3.18：} $m\ddot{\vect r}-e(\vect v-\vect V)\times\vect B=0$，且 $M\dot{\vect V}+e(\vect v-\vect V)\times\vect B=0$。
-
-\textbf{答案 3.19：} $\cos\theta=2/3$。
-
-\textbf{答案 3.20：} 若抛物线写为 $y=x^2/(2a)$，则法向压力为
-\[
-\boxed{N=m\bigl(v_0^2+2gy_0+ga\bigr)\kappa},
-\]
-因此在同一条轨道上 $N$ 与曲率 $\kappa$ 成正比。
-
-\textbf{答案 3.21：} 时间平移、空间平移和空间转动分别给出能量、总动量和总角动量守恒。
-\end{oddanswers}
-
 本章题面依据附录印刷页 443--446 的截图转录，答案依据原书答案页 464--465 转录。
 
 \begin{exercise}\label{ex:3.1}
@@ -237,21 +169,12 @@ t_{C\to B}=\sqrt{\frac{R}{\omega_0^2R+g}}
 \end{solution}
 
 \begin{exercise}\label{ex:3.3}均匀链长为 $l$，初始时一半放在光滑水平桌面上、一半竖直悬下，并由静止释放。求链恰好全部离开桌边时的速度。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.7,>=Stealth]
-  \draw[thick] (-2.2,0)--(1.0,0);
-  \draw[thick] (1.0,0)--(1.0,-2.0);
-  \foreach \x in {-1.9,-1.55,-1.2,-0.85,-0.5,-0.15,0.2,0.55,0.9}
-    \fill (\x,0) circle (0.07);
-  \foreach \y in {-0.3,-0.65,-1.0,-1.35,-1.7}
-    \fill (1.0,\y) circle (0.07);
-  \draw[<->] (-2.0,0.35)--(1.0,0.35) node[midway,above] {$l-x$};
-  \draw[<->] (1.35,0)--(1.35,-2.0) node[midway,right] {$x$};
-  \node at (-0.6,-0.35) {光滑桌面};
-\end{tikzpicture}
-\caption{习题 3.3 的均质链示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.457.
+\begin{center}
+  \includegraphics[width=.46\linewidth]{figures/original_fig_3_3.png}
+
+  {\small 原书题 3.3 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}
 \begin{solution}
 按原书题面，初始时恰有一半链长在桌面上、另一半垂下，并由静止释放。设链的线密度为 $\lambda$，总长为 $l$，令 $x$ 为垂下部分的长度。理想柔链不可伸长，所以整条链各处速率的大小都是 $\dot x$。于是
@@ -391,20 +314,12 @@ v_B^2=u_B^2+R^2\dot\phi_B^2.
 
 \begin{exercise}\label{ex:3.6}
 半径为 $r$ 的均质柱在半径为 $R$ 的柱形槽内作无滑动滚动，写出拉格朗日方程，并求近似小幅摆动的周期。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
-  \draw[thick] (-2.0,0) arc (180:360:2.0 and 1.25);
-  \draw[thick,fill=gray!20] (0,0.45) circle (0.55);
-  \draw[dashed] (0,0.45)--(0,-1.25);
-  \draw[dashed] (0,-1.25)--(1.2,-0.55);
-  \draw (0,-0.95) arc (-90:-30:0.3);
-  \node at (0.3,-0.85) {$\varphi$};
-  \node at (0,1.1) {$r$};
-  \node at (1.45,0.4) {$R$};
-\end{tikzpicture}
-\caption{习题 3.6 的槽内无滑动滚柱示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.457.
+\begin{center}
+  \includegraphics[width=.52\linewidth]{figures/original_fig_3_6.png}
+
+  {\small 原书题 3.6 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}
 \begin{solution}
 令柱体质量为 $m$，柱心到槽心的距离
@@ -1105,3 +1020,74 @@ Noether 量为
 \]
 因此时间平移、空间平移和空间转动分别对应能量、总动量和总角动量守恒。
 \end{solution}
+
+% Keep the publisher appendix answers as a chapter-end cross-check so the
+% chapter opener leads directly into the exercises rather than a full-page answer box.
+\clearpage
+\begin{oddanswers}
+\textbf{答案 3.1：} 按拉格朗日方程求解后，结果与习题 1.17、1.20、1.21 的答案一致。
+
+\textbf{答案 3.2：}
+\[
+R\ddot\theta=R\omega_0^2\sin\theta\cos\theta-g\sin\theta.
+\]
+
+\textbf{答案 3.3：} 链全部离开桌边时
+\[
+\boxed{v=\frac{\sqrt{3gl}}{2}}.
+\]
+
+\textbf{答案 3.4：}
+\[
+\dot\theta=\sqrt{\frac{6g(\sin\alpha-\sin\theta)}{l(1+3\cos^2\theta)}},
+\qquad \dot x_O=0.
+\]
+
+\textbf{答案 3.5：} 质点到 $B$ 点时
+\[
+\dot\phi_B=\frac{I\omega_0}{I+mR^2},\qquad
+u_B=\sqrt{2Rg+\frac{I\omega_0^2R^2}{I+mR^2}};
+\]
+到 $C$ 点时 $\dot\phi_C=\omega_0$、$u_C=2\sqrt{Rg}$。
+
+\textbf{答案 3.6：} 小幅运动周期为 $\pi\sqrt{6(R-r)/g}$。
+
+\textbf{答案 3.7：}
+\[
+\begin{aligned}
+F_r&=m(\ddot r-r\dot\theta^2-r\dot\varphi^2\sin^2\theta),\\
+F_\theta&=m(r\ddot\theta+2\dot r\dot\theta-r\dot\varphi^2\sin\theta\cos\theta),\\
+F_\varphi&=m(r\sin\theta\,\ddot\varphi+2\dot r\sin\theta\,\dot\varphi+2r\cos\theta\,\dot\theta\dot\varphi).
+\end{aligned}
+\]
+
+\textbf{答案 3.8--3.9：} 选题面所示两个广义坐标后，直接由 Euler--Lagrange 方程得到正文列出的两组耦合运动方程。
+
+\textbf{答案 3.10：} $\ddot\theta+\omega_0^2\sin\theta=0$。
+
+\textbf{答案 3.11：} $q(t)=\frac{g}{2\omega_0^2}(\cosh\omega_0t-\cos\omega_0t)$。
+
+\textbf{答案 3.12：} 小振动频率为 $\sqrt{g/l}$。
+
+\textbf{答案 3.13--3.15：} 采用对应广义坐标写出拉格朗日方程；冲击形式为
+\[
+\left(\frac{\partial L}{\partial\dot q_\alpha}\right)_+-
+\left(\frac{\partial L}{\partial\dot q_\alpha}\right)_-=S_\alpha.
+\]
+
+\textbf{答案 3.16：} $\frac{\mathrm d}{\mathrm dt}(m\vect v)=e(\vect E+\vect v\times\vect B)$。
+
+\textbf{答案 3.17：} $\frac{\mathrm d}{\mathrm dt}\left(\frac{m_0\vect v}{\sqrt{1-v^2/c^2}}\right)=\vect F$。
+
+\textbf{答案 3.18：} $m\ddot{\vect r}-e(\vect v-\vect V)\times\vect B=0$，且 $M\dot{\vect V}+e(\vect v-\vect V)\times\vect B=0$。
+
+\textbf{答案 3.19：} $\cos\theta=2/3$。
+
+\textbf{答案 3.20：} 若抛物线写为 $y=x^2/(2a)$，则法向压力为
+\[
+\boxed{N=m\bigl(v_0^2+2gy_0+ga\bigr)\kappa},
+\]
+因此在同一条轨道上 $N$ 与曲率 $\kappa$ 成正比。
+
+\textbf{答案 3.21：} 时间平移、空间平移和空间转动分别给出能量、总动量和总角动量守恒。
+\end{oddanswers}

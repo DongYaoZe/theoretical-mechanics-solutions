@@ -1,0 +1,14 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 6.6; archived from solutions/ch06.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.65,>=Stealth]
+  \draw[fill=gray!15] (-2,-0.35) rectangle (2,0.35);
+  \draw[thick] (0,0.35)--(0,2.0);
+  \draw[->] (0,1.1)--(1.15,1.1) node[right] {$F$};
+  \draw[<->] (0,-0.7)--(1.7,-0.7) node[midway,below] {$R$};
+  \node at (0,-1.15) {均匀压力分布};
+\end{tikzpicture}
+\caption{习题 6.6 的轴承示意图}
+\end{figure}

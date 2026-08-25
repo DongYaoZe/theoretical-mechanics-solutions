@@ -1,0 +1,15 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 6.7; archived from solutions/ch06.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick,fill=gray!18] (-0.9,0) circle (0.85);
+  \draw[thick,fill=gray!18] (0.9,0) circle (0.85);
+  \draw[->] (-0.9,0)--(-0.9,0.8) node[left] {$\omega_1$};
+  \draw[->] (0.9,0)--(0.9,-0.8) node[right] {$\omega_2$};
+  \draw[dashed] (-0.05,-1.1)--(-0.05,1.1);
+  \node at (0,-1.35) {接触处无滑动};
+\end{tikzpicture}
+\caption{习题 6.7 的接触圆柱示意图}
+\end{figure}

@@ -1,0 +1,22 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 2.4; archived from solutions/ch02.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.62,>=Stealth]
+  \draw[thick] (-2.7,2.8)--(2.7,2.8);
+  \foreach \y/\name in {2.1/A,1.15/B,0.2/C,-0.75/D}{
+    \draw[fill=gray!15] (0,\y) circle (0.38);
+    \node[right] at (0.42,\y) {\name};
+  }
+  \draw[thick] (-2.7,2.8)--(-2.7,-1.2);
+  \draw[thick] (-2.7,2.8)--(0,2.8)--(0,1.53);
+  \draw[thick] (0,0.77)--(0,0.58)--(0,0.2);
+  \draw[thick] (0,-0.18)--(0,-0.37)--(0,-0.75);
+  \draw[thick] (0,-1.13)--(0,-1.65);
+  \draw[->] (0,-1.65)--(0,-2.25) node[below] {$F$};
+  \draw[fill=gray!25] (-0.38,-1.2) rectangle (0.38,-1.55);
+  \node at (0,-1.38) {$P$};
+\end{tikzpicture}
+\caption{习题 2.4 的滑车组示意图}
+\end{figure}

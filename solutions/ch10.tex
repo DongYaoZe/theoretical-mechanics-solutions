@@ -1,46 +1,4 @@
 \chapter{非线性力学初步}
-\begin{oddanswers}
-\textbf{答案 10.1：} 运动方程为
-\[
-m\left(1+\frac{x^2}{4a^2}\right)\ddot x+\frac{mx\dot x^2}{4a^2}-m\omega^2x+\frac{mgx}{2a}=0.
-\]
-原点在 $\omega<\sqrt{g/(2a)}$ 时为椭圆点，反之为双曲点。
-
-\textbf{答案 10.2：} 平衡点为 $(0,0)$；$\varepsilon>0$ 时该平衡点不稳定。
-
-\textbf{答案 10.3：} 对 §5.1 的两组同步初态 $\theta_1(0)=\theta_2(0)=30^\circ$ 或 $60^\circ$，始终有 $\theta_1=\theta_2$；取截面 $\theta_2=0,\dot\theta_2>0$ 时，每组轨道各对应一个 Poincar\'e 不动点。
-
-\textbf{答案 10.4：} $F_3$ 的普通不动点为
-\[
-x=0,\qquad x=1-1/\mu\approx0.7388,
-\]
-均不稳定；在 $\mu=1+\sqrt8$ 还有三个二重不动点
-\[
-x\approx0.1599,\ 0.5144,\ 0.9563,
-\]
-其乘子 $(F_3)'=+1$，处于鞍结分岔的中性临界状态。
-
-\textbf{答案 10.5：} 由变换 $u=-(v^2+v_x)$ 将 KdV 方程化为修正的 KdV 方程。
-
-\textbf{答案 10.6：} 可取守恒密度
-\[
-\rho_1=u,\qquad \rho_2=\frac12u^2,\qquad \rho_3=\frac12(u_x^2+u^4),
-\]
-其中前两个守恒流为
-\[
-j_1=-2u^3+u_{xx},\qquad
-j_2=-\frac32u^4+uu_{xx}-\frac12u_x^2.
-\]
-
-\textbf{答案 10.7：}
-\[
-u(x,t)=2\alpha\,\mathrm{sech}[2\alpha(x-4\beta t)]
-\exp\{2i[\beta x+2(\alpha^2-\beta^2)t]\}
-\]
-可直接代入 $iu_t+u_{xx}+2|u|^2u=0$ 验证。
-
-\end{oddanswers}
-
 \begin{exercise}\label{ex:10.1}轴为竖直面、顶点在下的抛物线形金属丝以角速度 $\omega$ 绕轴转动，光滑小环在金属丝上滑动。求运动方程及平衡点稳定性。\end{exercise}\begin{solution}
 以抛物线的横坐标 $x$ 为广义坐标，竖直坐标为
 \[
@@ -311,3 +269,48 @@ u(x,t)=2\alpha\,\operatorname{sech}[2\alpha(x-4\beta t)]
 \]
 确为非线性薛定谔方程的单孤子解。其包络以速度 $4\beta$ 平移，峰值振幅为 $2|\alpha|$；$\beta=0$ 时得到静止包络孤子。
 \end{solution}
+
+% Keep the publisher appendix answers as a chapter-end cross-check so the
+% chapter opener leads directly into the exercises rather than a full-page answer box.
+\clearpage
+\begin{oddanswers}
+\textbf{答案 10.1：} 运动方程为
+\[
+m\left(1+\frac{x^2}{4a^2}\right)\ddot x+\frac{mx\dot x^2}{4a^2}-m\omega^2x+\frac{mgx}{2a}=0.
+\]
+原点在 $\omega<\sqrt{g/(2a)}$ 时为椭圆点，反之为双曲点。
+
+\textbf{答案 10.2：} 平衡点为 $(0,0)$；$\varepsilon>0$ 时该平衡点不稳定。
+
+\textbf{答案 10.3：} 对 §5.1 的两组同步初态 $\theta_1(0)=\theta_2(0)=30^\circ$ 或 $60^\circ$，始终有 $\theta_1=\theta_2$；取截面 $\theta_2=0,\dot\theta_2>0$ 时，每组轨道各对应一个 Poincar\'e 不动点。
+
+\textbf{答案 10.4：} $F_3$ 的普通不动点为
+\[
+x=0,\qquad x=1-1/\mu\approx0.7388,
+\]
+均不稳定；在 $\mu=1+\sqrt8$ 还有三个二重不动点
+\[
+x\approx0.1599,\ 0.5144,\ 0.9563,
+\]
+其乘子 $(F_3)'=+1$，处于鞍结分岔的中性临界状态。
+
+\textbf{答案 10.5：} 由变换 $u=-(v^2+v_x)$ 将 KdV 方程化为修正的 KdV 方程。
+
+\textbf{答案 10.6：} 可取守恒密度
+\[
+\rho_1=u,\qquad \rho_2=\frac12u^2,\qquad \rho_3=\frac12(u_x^2+u^4),
+\]
+其中前两个守恒流为
+\[
+j_1=-2u^3+u_{xx},\qquad
+j_2=-\frac32u^4+uu_{xx}-\frac12u_x^2.
+\]
+
+\textbf{答案 10.7：}
+\[
+u(x,t)=2\alpha\,\mathrm{sech}[2\alpha(x-4\beta t)]
+\exp\{2i[\beta x+2(\alpha^2-\beta^2)t]\}
+\]
+可直接代入 $iu_t+u_{xx}+2|u|^2u=0$ 验证。
+
+\end{oddanswers}

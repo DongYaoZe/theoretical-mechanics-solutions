@@ -1,63 +1,4 @@
 \chapter{正则变换、哈密顿--雅可比方程}
-\begin{oddanswers}
-\textbf{答案 9.1：} $U_1=q\arcsin(qe^Q)+e^{-Q}\sqrt{1-q^2e^{2Q}}$。
-
-\textbf{答案 9.2：} 由给定正则变换直接验算泊松括号。
-
-\textbf{答案 9.3：} $\alpha=1/2,\ \beta=2$。
-
-\textbf{答案 9.4：} 由母函数的四类形式求对应正则变换。
-
-\textbf{答案 9.5：} $U_3=\sum_{\alpha=1}^s[P_\alpha(q_\alpha-1+\ln P_\alpha)-e^{-P_\alpha}]$。
-
-\textbf{答案 9.6：} $U_4=-\sum_{\alpha=1}^s(P_\alpha-p_\alpha)\ln(P_\alpha-p_\alpha)$。
-
-\textbf{答案 9.7：}
-\[
-\begin{aligned}
-Q_1&=\ln\frac{p_1+4q_2}{4}-2q_1,&P_1&=-\frac12(p_1+4q_2),\\
-Q_2&=\frac12\ln\frac{p_2+4q_1}{4}-\frac12q_2,&P_2&=-2(p_2+4q_1).
-\end{aligned}
-\]
-
-\textbf{答案 9.8：}
-\[
-\begin{aligned}
-Q_1&=\frac1{2p_1p_2^2-q_1}-p_1,&P_1&=q_1-2p_1p_2^2,\\
-Q_2&=\frac1{2p_1^2p_2-q_2}-p_2,&P_2&=q_2-2p_1^2p_2.
-\end{aligned}
-\]
-
-\textbf{答案 9.9：} $Q_1=q_1\cos\omega t+q_2\sin\omega t$，$Q_2=-q_1\sin\omega t+q_2\cos\omega t$，$Q_3=q_3$，动量作同样旋转。
-
-\textbf{答案 9.10：} 第三类正则变换为 $P=\sqrt2p+q/\sqrt2$，母函数 $U_2(p,Q,t)=-\sqrt2pQ-Q^2/2\sqrt2$。
-
-\textbf{答案 9.11--9.12：} 用哈密顿--雅可比方程研究重力场中的抛体问题和定点运动。
-
-\textbf{答案 9.13：} $\sqrt{k_1/m},\sqrt{k_2/m},\sqrt{k_3/m}$。
-
-\textbf{答案 9.14：} $\sqrt{k/m}$。
-
-\textbf{答案 9.15--9.16：} 按作用量与角动量定义展开教材 §9.3 末尾的公式。
-
-\textbf{答案 9.17：}
-\[
-\frac1{2m}\left[\left(\frac{\partial S}{\partial x}\right)^2+\left(\frac{\partial S}{\partial y}\right)^2+\left(\frac{\partial S}{\partial z}\right)^2\right]+V+\frac{\partial S}{\partial t}=0,
-\]
-并有 $x=v_xt+x_0,y=v_yt+y_0,z=v_zt+z_0$。
-
-\textbf{答案 9.18：} 对
-$V=a/r^2-bz/r^3=(a-b\cos\theta)/r^2$，
-\[
-S=-Et+W,
-\]
-\[
-W=C_3\varphi+\int\sqrt{2mE-\frac{C_2}{r^2}}\,dr
-+\int\sqrt{C_2+2mb\cos\theta-\frac{C_3^2}{\sin^2\theta}-2ma}\,d\theta.
-\]
-
-\end{oddanswers}
-
 \begin{exercise}\label{ex:9.1}验证给定正则变换并求母函数 $U_1(q,Q)$。\end{exercise}\begin{solution}
 原题给出的变换为
 \[
@@ -891,3 +832,65 @@ W=C_3\varphi
 \]
 这里 $E$ 为总能量，$C_2,C_3$ 为分离常数；结果与原书附录所列积分形式一致。
 \end{solution}
+
+% Keep the publisher appendix answers as a chapter-end cross-check so the
+% chapter opener leads directly into the exercises rather than a full-page answer box.
+\clearpage
+\begin{oddanswers}
+\textbf{答案 9.1：} $U_1=q\arcsin(qe^Q)+e^{-Q}\sqrt{1-q^2e^{2Q}}$。
+
+\textbf{答案 9.2：} 由给定正则变换直接验算泊松括号。
+
+\textbf{答案 9.3：} $\alpha=1/2,\ \beta=2$。
+
+\textbf{答案 9.4：} 由母函数的四类形式求对应正则变换。
+
+\textbf{答案 9.5：} $U_3=\sum_{\alpha=1}^s[P_\alpha(q_\alpha-1+\ln P_\alpha)-e^{-P_\alpha}]$。
+
+\textbf{答案 9.6：} $U_4=-\sum_{\alpha=1}^s(P_\alpha-p_\alpha)\ln(P_\alpha-p_\alpha)$。
+
+\textbf{答案 9.7：}
+\[
+\begin{aligned}
+Q_1&=\ln\frac{p_1+4q_2}{4}-2q_1,&P_1&=-\frac12(p_1+4q_2),\\
+Q_2&=\frac12\ln\frac{p_2+4q_1}{4}-\frac12q_2,&P_2&=-2(p_2+4q_1).
+\end{aligned}
+\]
+
+\textbf{答案 9.8：}
+\[
+\begin{aligned}
+Q_1&=\frac1{2p_1p_2^2-q_1}-p_1,&P_1&=q_1-2p_1p_2^2,\\
+Q_2&=\frac1{2p_1^2p_2-q_2}-p_2,&P_2&=q_2-2p_1^2p_2.
+\end{aligned}
+\]
+
+\textbf{答案 9.9：} $Q_1=q_1\cos\omega t+q_2\sin\omega t$，$Q_2=-q_1\sin\omega t+q_2\cos\omega t$，$Q_3=q_3$，动量作同样旋转。
+
+\textbf{答案 9.10：} 第三类正则变换为 $P=\sqrt2p+q/\sqrt2$，母函数 $U_2(p,Q,t)=-\sqrt2pQ-Q^2/2\sqrt2$。
+
+\textbf{答案 9.11--9.12：} 用哈密顿--雅可比方程研究重力场中的抛体问题和定点运动。
+
+\textbf{答案 9.13：} $\sqrt{k_1/m},\sqrt{k_2/m},\sqrt{k_3/m}$。
+
+\textbf{答案 9.14：} $\sqrt{k/m}$。
+
+\textbf{答案 9.15--9.16：} 按作用量与角动量定义展开教材 §9.3 末尾的公式。
+
+\textbf{答案 9.17：}
+\[
+\frac1{2m}\left[\left(\frac{\partial S}{\partial x}\right)^2+\left(\frac{\partial S}{\partial y}\right)^2+\left(\frac{\partial S}{\partial z}\right)^2\right]+V+\frac{\partial S}{\partial t}=0,
+\]
+并有 $x=v_xt+x_0,y=v_yt+y_0,z=v_zt+z_0$。
+
+\textbf{答案 9.18：} 对
+$V=a/r^2-bz/r^3=(a-b\cos\theta)/r^2$，
+\[
+S=-Et+W,
+\]
+\[
+W=C_3\varphi+\int\sqrt{2mE-\frac{C_2}{r^2}}\,dr
++\int\sqrt{C_2+2mb\cos\theta-\frac{C_3^2}{\sin^2\theta}-2ma}\,d\theta.
+\]
+
+\end{oddanswers}

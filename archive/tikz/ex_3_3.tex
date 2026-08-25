@@ -1,0 +1,18 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 3.3; archived from solutions/ch03.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.7,>=Stealth]
+  \draw[thick] (-2.2,0)--(1.0,0);
+  \draw[thick] (1.0,0)--(1.0,-2.0);
+  \foreach \x in {-1.9,-1.55,-1.2,-0.85,-0.5,-0.15,0.2,0.55,0.9}
+    \fill (\x,0) circle (0.07);
+  \foreach \y in {-0.3,-0.65,-1.0,-1.35,-1.7}
+    \fill (1.0,\y) circle (0.07);
+  \draw[<->] (-2.0,0.35)--(1.0,0.35) node[midway,above] {$l-x$};
+  \draw[<->] (1.35,0)--(1.35,-2.0) node[midway,right] {$x$};
+  \node at (-0.6,-0.35) {光滑桌面};
+\end{tikzpicture}
+\caption{习题 3.3 的均质链示意图}
+\end{figure}

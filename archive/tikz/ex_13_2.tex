@@ -1,0 +1,15 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 13.2; archived from solutions/ch13.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.7,>=Stealth]
+  \draw[thick] (0,0)--(0,2.0)--(4.3,2.0)--(4.3,0);
+  \fill[blue!12] (0,0)--(4.3,0)--(4.3,1.05)--(0,1.65)--cycle;
+  \draw[blue!70!black,thick] (0,1.65)--(4.3,1.05);
+  \draw[<->] (0,-0.35)--(4.3,-0.35) node[midway,below] {$L$};
+  \draw[->] (4.7,0.35)--(5.7,0.35) node[right] {$a_0$};
+  \node at (2.1,0.55) {水};
+\end{tikzpicture}
+\caption{习题 13.2 的加速水柜示意图}
+\end{figure}

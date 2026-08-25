@@ -1,0 +1,17 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 1.15; archived from solutions/ch01.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.7,>=Stealth]
+  \draw[thick] (-2.0,0)--(2.0,0);
+  \draw[fill=gray!12] (0,-0.08) circle (0.12);
+  \draw[thick] (-1.2,0)--(0,0)--(0,-1.55);
+  \fill (-1.2,0) circle (0.13);
+  \node[above] at (-1.2,0.12) {$m$};
+  \draw[->] (-1.2,0)--(-1.8,0) node[left] {$v$};
+  \draw[->] (0,-1.55)--(0,-2.15) node[below] {$a_0$};
+  \node at (1.2,0.3) {光滑桌面};
+\end{tikzpicture}
+\caption{习题 1.15 的穿孔桌面与下拉绳示意图}
+\end{figure}

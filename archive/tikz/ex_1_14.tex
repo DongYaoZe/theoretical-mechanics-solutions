@@ -1,0 +1,20 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 1.14; archived from solutions/ch01.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \coordinate (A) at (-1.35,0);
+  \coordinate (B) at (1.35,0);
+  \coordinate (C) at (0,1.55);
+  \coordinate (O) at (0,2.65);
+  \draw[thick] (A)--(B)--(C)--cycle;
+  \draw[thick] (O)--(A) (O)--(B) (O)--(C);
+  \draw[red!70!black,very thick] (A)--(B)--(C)--cycle;
+  \draw[->] (O)--(0,1.8) node[left] {$W$};
+  \draw (0.15,2.35) arc (-70:-30:0.32);
+  \node at (0.45,2.22) {$\theta$};
+  \node[red!70!black] at (0,-0.2) {绳圈};
+\end{tikzpicture}
+\caption{习题 1.14 的三脚架与地面绳圈示意图}
+\end{figure}

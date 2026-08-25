@@ -1,0 +1,16 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 6.16; archived from solutions/ch06.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.7,>=Stealth]
+  \draw[thick] (0,0) circle (1.05);
+  \draw[thick] (-0.35,0)--(0.35,0);
+  \draw[thick] (-0.35,0)--(-0.35,2.1);
+  \draw[thick] (0.35,0)--(0.35,2.1);
+  \draw[->] (1.45,1.0)--(1.45,0.1) node[right] {$\vect a$};
+  \draw[<->] (0,-1.35)--(0.35,-1.35) node[midway,below] {$r$};
+  \draw[<->] (-1.05,1.25)--(0,1.25) node[midway,above] {$R$};
+\end{tikzpicture}
+\caption{习题 6.16 的麦克斯韦滚摆示意图}
+\end{figure}

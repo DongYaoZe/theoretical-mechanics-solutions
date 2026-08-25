@@ -1,0 +1,19 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 5.3; archived from solutions/ch05.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.7,>=Stealth]
+  \draw[thick] (-2.2,0)--(2.2,0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-1.9,0)--(-0.75,0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-0.45,0)--(0.45,0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (0.75,0)--(1.9,0);
+  \fill (-0.6,0) circle (0.16);
+  \fill (0.6,0) circle (0.16);
+  \node at (-0.6,0.35) {$m$};
+  \node at (0.6,0.35) {$m$};
+  \draw[->] (-0.6,0)--(-0.05,0) node[above] {$x_1$};
+  \draw[->] (0.6,0)--(1.15,0) node[above] {$x_2$};
+\end{tikzpicture}
+\caption{习题 5.3 的三弹簧双质点示意图}
+\end{figure}

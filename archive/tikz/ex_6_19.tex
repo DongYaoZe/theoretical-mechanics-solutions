@@ -1,0 +1,17 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 6.19; archived from solutions/ch06.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (-1.8,0) arc (180:360:1.8 and 1.15);
+  \draw[dashed] (0,0)--(0,-1.15);
+  \fill (0,0.35) circle (0.11);
+  \draw[->] (0,0.35)--(0.75,0.05) node[right] {$v$};
+  \draw[->] (0,0.35)--(0,-0.3) node[left] {$mg$};
+  \draw[<->] (0.2,-1.15)--(1.8,-1.15) node[midway,below] {$R$};
+  \draw (0.3,-0.25) arc (-50:-15:0.38);
+  \node at (0.65,-0.3) {$\theta$};
+\end{tikzpicture}
+\caption{习题 6.19 的半圆柱滚动小球示意图}
+\end{figure}

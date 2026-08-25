@@ -1,0 +1,18 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 1.13; archived from solutions/ch01.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.78,>=Stealth]
+  \coordinate (L) at (-1.6,0);
+  \coordinate (T) at (0,1.25);
+  \coordinate (R) at (1.6,0);
+  \coordinate (B) at (0,-1.25);
+  \draw[thick] (L)--(T)--(R)--(B)--cycle;
+  \fill (L) circle (0.06) (T) circle (0.06) (R) circle (0.06) (B) circle (0.06);
+  \draw[->] (T)--(0,2.05) node[above] {$F$};
+  \draw[->] (B)--(0,-2.05) node[below] {$P$};
+  \node at (0.25,0) {$l$};
+\end{tikzpicture}
+\caption{习题 1.13 的铰接菱形示意图}
+\end{figure}

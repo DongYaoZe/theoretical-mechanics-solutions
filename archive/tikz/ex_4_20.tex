@@ -1,0 +1,16 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 4.20; archived from solutions/ch04.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.7,>=Stealth]
+  \draw[blue!60!black,thick] (-3,1.25) .. controls (-1.2,1.25) and (0.2,1.1) .. (1.1,0.25);
+  \draw[blue!60!black,thick] (-3,0.75) .. controls (-1.2,0.75) and (0.2,0.9) .. (1.1,0.25);
+  \draw[fill=gray!25] (1.1,0.25) circle (0.7);
+  \draw[dashed] (-2.6,0)--(1.1,0);
+  \draw[<->] (-1.7,0)--(-1.7,0.75) node[midway,left] {$l_{\mathrm{临界}}$};
+  \node at (1.1,-0.9) {行星};
+  \draw[->] (-2.8,1.25)--(-2.1,1.25) node[right] {$v_0$};
+\end{tikzpicture}
+\caption{习题 4.20 的临界瞄准距离示意图}
+\end{figure}

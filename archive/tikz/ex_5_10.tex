@@ -1,0 +1,23 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 5.10; archived from solutions/ch05.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.82,>=Stealth]
+  \coordinate (O) at (0,0);
+  \coordinate (X) at (2.4,0);
+  \coordinate (Y) at (0,2.4);
+  \draw[->] (-0.35,0)--(3.2,0) node[right] {$x$};
+  \draw[->] (0,-0.35)--(0,3.2) node[above] {$y$};
+  \fill (O) circle (0.055) node[below left] {$O$};
+  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (O)--(X);
+  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (O)--(Y);
+  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (X)--(Y);
+  \fill (X) circle (0.16) node[below right=2pt] {$m$};
+  \fill (Y) circle (0.16) node[above left=2pt] {$m$};
+  \node[below] at (1.2,-0.08) {$k,\ l$};
+  \node[left] at (-0.08,1.2) {$k,\ l$};
+  \node[above right] at (1.25,1.35) {$k,\ \sqrt2\,l$};
+\end{tikzpicture}
+\caption{习题 5.10 的两质点三弹簧示意图}
+\end{figure}

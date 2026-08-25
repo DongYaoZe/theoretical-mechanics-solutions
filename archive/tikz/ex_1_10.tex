@@ -1,0 +1,18 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 1.10; archived from solutions/ch01.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (0,0) circle (2.1);
+  \draw[fill=gray!20] (-0.72,-0.86) circle (0.52);
+  \draw[fill=gray!20] (0.72,-0.86) circle (0.52);
+  \draw[dashed] (0,0)--(-0.72,-0.86) (0,0)--(0.72,-0.86);
+  \draw[<->] (0.12,0.06)--(0.72,-0.86) node[midway,right] {$R-r$};
+  \draw[->] (-0.72,-0.86)--(-0.72,-1.65) node[below] {$P_1$};
+  \draw[->] (0.72,-0.86)--(0.72,-1.65) node[below] {$P_2$};
+  \draw (0.35,-0.45) arc (55:125:0.42);
+  \node at (0,-0.27) {$\varphi$};
+\end{tikzpicture}
+\caption{习题 1.10 的圆槽与两圆柱示意图}
+\end{figure}

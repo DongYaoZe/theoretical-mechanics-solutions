@@ -1,54 +1,4 @@
 \chapter{小振动}
-\begin{oddanswers}
-\textbf{答案 5.1：} 由习题 1.10 的平衡位置线性化得到小振动角频率。
-
-\textbf{答案 5.2：} $\omega=\sqrt{g/l+2ka^2/(ml^2)}$。
-
-\textbf{答案 5.3：} 简正坐标为 $x_1-x_2$、$x_1+x_2$，简正角频率为 $\sqrt{(k+2K)/m}$、$\sqrt{k/m}$。
-
-\textbf{答案 5.4：} 线性化后 $\omega=\sqrt{3g/(2l)}$，一般解
-\[
-\theta=A\cos\omega t+B\sin\omega t,\qquad x=C_0+C_1t-\frac l3\theta.
-\]
-对原题示例 $x(0)=0,\dot x(0)=1,\theta(0)=0.1,\dot\theta(0)=0$，
-\[
-\theta=0.1\cos\omega t,\qquad x=t+\frac l{30}(1-\cos\omega t).
-\]
-
-\textbf{答案 5.5：} 由两个广义坐标的线性化拉格朗日方程得到两组简正频率和振型。
-
-\textbf{答案 5.6：} 可取简正坐标
-\[
-Q_1=(M+m)\varphi+m\theta,\qquad Q_2=\varphi-\theta,
-\]
-对应
-\[
-\omega_1=\sqrt{\frac g{2R}},\qquad
-\omega_2=\sqrt{\frac{(M+m)g}{MR}}.
-\]
-
-\textbf{答案 5.7：} 四角由相同弹簧悬挂时，质心竖直模态和两个转动模态的角频率分别为
-\[
-\boxed{\omega_z=2\sqrt{\frac{k}{m}}},\qquad
-\boxed{\omega_x=\omega_y=2\sqrt{\frac{3k}{m}}}.
-\]
-
-\textbf{答案 5.8：} 由动能和势能的二次型写出线性化运动方程，并由特征方程求频率。
-
-\textbf{答案 5.9：}
-\[
-\boxed{\omega_1=\sqrt{\frac{2k}{m}},\qquad
-\omega_2=\sqrt{\frac{6k}{m}}}.
-\]
-
-\textbf{答案 5.10：} 取 $Q_1=x-y$、$Q_2=x+y$，则
-\[
-\boxed{\omega_1=\sqrt{\frac{k}{m}},\qquad
-\omega_2=\sqrt{\frac{2k}{m}}}.
-\]
-
-\end{oddanswers}
-
 \begin{exercise}\label{ex:5.1}
 求解习题 1.10 的小振动。
 \end{exercise}
@@ -102,23 +52,12 @@ V=V_0+\frac12 g\rho
 
 \begin{exercise}\label{ex:5.2}
 摆是由长为 $l$ 的刚性轻杆和固定于其末端、质量为 $m$ 的质点组成。距悬挂点为 $a$ 处有两个劲度系数均为 $k$ 的弹簧连接在杆上。求小振动频率。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
-  \draw[thick] (0,2.35)--(0,0.15);
-  \fill (0,2.35) circle (0.07);
-  \draw[thick] (0,2.35)--(1.05,0.15);
-  \fill (1.05,0.15) circle (0.18);
-  \node[right] at (1.18,0.15) {$m$};
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-0.05,1.62)--(-1.25,1.62);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (0.35,1.62)--(1.55,1.62);
-  \draw[<->] (0.18,2.28)--(0.18,1.62) node[midway,right] {$a$};
-  \draw[<->] (-0.25,2.35)--(-0.25,0.15) node[midway,left] {$l$};
-  \node at (-1.45,1.62) {$k$};
-  \node at (1.75,1.62) {$k$};
-\end{tikzpicture}
-\caption{习题 5.2 的摆与对称弹簧示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.462.
+\begin{center}
+  \includegraphics[width=.46\linewidth]{figures/original_fig_5_2.png}
+
+  {\small 原书题 5.2 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}
 \begin{solution}
 以杆偏离竖直方向的小角 $\theta$ 为广义坐标。质点速度为 $l\dot\theta$，故
@@ -157,22 +96,12 @@ T_{\rm period}=\frac{2\pi}{\omega}.
 
 \begin{exercise}\label{ex:5.3}
 质量均为 $m$ 的两个质点由三个弹簧相连，求两质点水平方向的小振动。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.7,>=Stealth]
-  \draw[thick] (-2.2,0)--(2.2,0);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-1.9,0)--(-0.75,0);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-0.45,0)--(0.45,0);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (0.75,0)--(1.9,0);
-  \fill (-0.6,0) circle (0.16);
-  \fill (0.6,0) circle (0.16);
-  \node at (-0.6,0.35) {$m$};
-  \node at (0.6,0.35) {$m$};
-  \draw[->] (-0.6,0)--(-0.05,0) node[above] {$x_1$};
-  \draw[->] (0.6,0)--(1.15,0) node[above] {$x_2$};
-\end{tikzpicture}
-\caption{习题 5.3 的三弹簧双质点示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.462.
+\begin{center}
+  \includegraphics[width=.72\linewidth]{figures/original_fig_5_3.png}
+
+  {\small 原书题 5.3 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}
 \begin{solution}
 设两质点相对平衡位置向右的位移分别为 $x_1,x_2$。两侧弹簧的劲度系数为 $k$，中间弹簧为 $K$。则
@@ -449,21 +378,12 @@ V_r=\frac12A_r^2\omega_r^2\cos^2(\omega_rt+\phi_r).
 
 \begin{exercise}\label{ex:5.9}
 两根轻弹簧下端悬挂一细棒，棒长为 $l$、质量为 $m$，两弹簧自然长度和劲度系数均为 $l_0,k$。求棒在竖直平面内的小振动。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
-  \draw[thick] (-1.8,2.6)--(1.8,2.6);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-1.0,2.6)--(-1.0,1.0);
-  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (1.0,2.6)--(1.0,1.0);
-  \draw[thick,fill=gray!20] (-1.45,0.8) rectangle (1.45,1.0);
-  \fill (0,0.9) circle (0.07);
-  \node at (0,0.5) {$m$};
-  \draw[<->] (-1.45,0.3)--(1.45,0.3) node[midway,below] {$l$};
-  \node[left] at (-1.1,1.8) {$k,l_0$};
-  \node[right] at (1.1,1.8) {$k,l_0$};
-\end{tikzpicture}
-\caption{习题 5.9 的双弹簧悬棒示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.462.
+\begin{center}
+  \includegraphics[width=.55\linewidth]{figures/original_fig_5_9.png}
+
+  {\small 原书题 5.9 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}
 \begin{solution}
 以棒的水平平衡位置为基准，取质心竖直位移 $y$（向下为正）和棒绕质心的小转角 $\theta$ 为广义坐标。静伸长已由重力平衡条件吸收，因此二次小振动势能只需考虑相对平衡位置的伸长量。
@@ -500,26 +420,12 @@ m\ddot y+2ky=0,
 \end{solution}
 
 \begin{exercise}\label{ex:5.10}两个质量均为 $m$ 的质点分别被限制在互相垂直的 $x$ 轴和 $y$ 轴上运动。每个质点各由一根劲度系数为 $k$ 的弹簧连接到原点，两质点之间再由第三根同样的弹簧连接；平衡时两轴向弹簧长均为 $l$，斜弹簧长为 $\sqrt2\,l$。求平衡位置附近的小振动频率和一般运动。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.82,>=Stealth]
-  \coordinate (O) at (0,0);
-  \coordinate (X) at (2.4,0);
-  \coordinate (Y) at (0,2.4);
-  \draw[->] (-0.35,0)--(3.2,0) node[right] {$x$};
-  \draw[->] (0,-0.35)--(0,3.2) node[above] {$y$};
-  \fill (O) circle (0.055) node[below left] {$O$};
-  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (O)--(X);
-  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (O)--(Y);
-  \draw[decorate,decoration={coil,segment length=4pt,amplitude=2.3pt}] (X)--(Y);
-  \fill (X) circle (0.16) node[below right=2pt] {$m$};
-  \fill (Y) circle (0.16) node[above left=2pt] {$m$};
-  \node[below] at (1.2,-0.08) {$k,\ l$};
-  \node[left] at (-0.08,1.2) {$k,\ l$};
-  \node[above right] at (1.25,1.35) {$k,\ \sqrt2\,l$};
-\end{tikzpicture}
-\caption{习题 5.10 的两质点三弹簧示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.462.
+\begin{center}
+  \includegraphics[width=.48\linewidth]{figures/original_fig_5_10.png}
+
+  {\small 原书题 5.10 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}
 \begin{solution}
 扫描页原图实际包含两个质量均为 $m$ 的质点：一个只能沿 $x$ 轴运动，另一个只能沿 $y$ 轴运动；它们分别由一根弹簧与原点 $O$ 相连，并由第三根弹簧彼此相连。三根弹簧劲度系数均为 $k$。平衡时两轴向弹簧长均为 $l$，斜弹簧长为 $\sqrt2\,l$。令 $x,y$ 分别为两个质点从平衡位置沿正 $x$、正 $y$ 方向的位移。
@@ -577,3 +483,56 @@ y={}&-C_1\cos(\omega_1t+\phi_1)+C_2\cos(\omega_2t+\phi_2).
 \]
 低频模态中两质点反相运动、斜弹簧在线性阶不伸缩；高频模态中两质点同相远离原点，斜弹簧也参与回复。
 \end{solution}
+
+% Keep the publisher appendix answers as a chapter-end cross-check so the
+% chapter opener leads directly into the exercises rather than a full-page answer box.
+\clearpage
+\begin{oddanswers}
+\textbf{答案 5.1：} 由习题 1.10 的平衡位置线性化得到小振动角频率。
+
+\textbf{答案 5.2：} $\omega=\sqrt{g/l+2ka^2/(ml^2)}$。
+
+\textbf{答案 5.3：} 简正坐标为 $x_1-x_2$、$x_1+x_2$，简正角频率为 $\sqrt{(k+2K)/m}$、$\sqrt{k/m}$。
+
+\textbf{答案 5.4：} 线性化后 $\omega=\sqrt{3g/(2l)}$，一般解
+\[
+\theta=A\cos\omega t+B\sin\omega t,\qquad x=C_0+C_1t-\frac l3\theta.
+\]
+对原题示例 $x(0)=0,\dot x(0)=1,\theta(0)=0.1,\dot\theta(0)=0$，
+\[
+\theta=0.1\cos\omega t,\qquad x=t+\frac l{30}(1-\cos\omega t).
+\]
+
+\textbf{答案 5.5：} 由两个广义坐标的线性化拉格朗日方程得到两组简正频率和振型。
+
+\textbf{答案 5.6：} 可取简正坐标
+\[
+Q_1=(M+m)\varphi+m\theta,\qquad Q_2=\varphi-\theta,
+\]
+对应
+\[
+\omega_1=\sqrt{\frac g{2R}},\qquad
+\omega_2=\sqrt{\frac{(M+m)g}{MR}}.
+\]
+
+\textbf{答案 5.7：} 四角由相同弹簧悬挂时，质心竖直模态和两个转动模态的角频率分别为
+\[
+\boxed{\omega_z=2\sqrt{\frac{k}{m}}},\qquad
+\boxed{\omega_x=\omega_y=2\sqrt{\frac{3k}{m}}}.
+\]
+
+\textbf{答案 5.8：} 由动能和势能的二次型写出线性化运动方程，并由特征方程求频率。
+
+\textbf{答案 5.9：}
+\[
+\boxed{\omega_1=\sqrt{\frac{2k}{m}},\qquad
+\omega_2=\sqrt{\frac{6k}{m}}}.
+\]
+
+\textbf{答案 5.10：} 取 $Q_1=x-y$、$Q_2=x+y$，则
+\[
+\boxed{\omega_1=\sqrt{\frac{k}{m}},\qquad
+\omega_2=\sqrt{\frac{2k}{m}}}.
+\]
+
+\end{oddanswers}

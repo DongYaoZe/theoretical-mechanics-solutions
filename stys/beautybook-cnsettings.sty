@@ -392,7 +392,18 @@
 ]{Proofstyle}
 \declaretheorem[style=Proofstyle,numbered=no,name={\sffamily\bfseries 证明}]{Proof}
 \renewenvironment{proof}{\begin{Proof} }{\end{Proof}}
-\declaretheorem[style=Proofstyle,numbered=no,name={\sffamily\bfseries 解}]{solution}
+% Ordinary exercise solutions are not formal proofs.  A QED square at the far
+% right after every answer looked like a stray layout marker in the compiled
+% book, so use the same typography without the proof-ending symbol.
+\declaretheoremstyle[
+   spaceabove=3pt,spacebelow=3pt,
+   headfont=\normalfont\sffamily\bfseries,
+   notefont=\normalfont\bfseries,notebraces={(}{)},
+   bodyfont=\normalfont,
+   postheadspace=.5em,
+   headpunct={.}
+]{Solutionstyle}
+\declaretheorem[style=Solutionstyle,numbered=no,name={\sffamily\bfseries 解}]{solution}
 % /* -------------------------------------------------------------------------- */
 
 % /* ------------------------------- 第三套定理系统定制窗口 ------------------------------ */

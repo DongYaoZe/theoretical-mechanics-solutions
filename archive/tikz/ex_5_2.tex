@@ -1,0 +1,20 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 5.2; archived from solutions/ch05.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (0,2.35)--(0,0.15);
+  \fill (0,2.35) circle (0.07);
+  \draw[thick] (0,2.35)--(1.05,0.15);
+  \fill (1.05,0.15) circle (0.18);
+  \node[right] at (1.18,0.15) {$m$};
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-0.05,1.62)--(-1.25,1.62);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (0.35,1.62)--(1.55,1.62);
+  \draw[<->] (0.18,2.28)--(0.18,1.62) node[midway,right] {$a$};
+  \draw[<->] (-0.25,2.35)--(-0.25,0.15) node[midway,left] {$l$};
+  \node at (-1.45,1.62) {$k$};
+  \node at (1.75,1.62) {$k$};
+\end{tikzpicture}
+\caption{习题 5.2 的摆与对称弹簧示意图}
+\end{figure}

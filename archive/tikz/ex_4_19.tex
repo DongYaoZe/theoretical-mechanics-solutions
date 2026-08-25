@@ -1,0 +1,21 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 4.19; archived from solutions/ch04.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (0,0) circle (0.95);
+  \fill[blue!5] (0,0) circle (0.95);
+  \draw[dashed] (0,0)--(-0.68,0.67);
+  \draw[blue!65!black,thick,->] (-3.0,1.15)--(-0.68,0.67);
+  \draw[blue!65!black,thick] (-0.68,0.67)--(0.68,0.15);
+  \draw[blue!65!black,thick,->] (0.68,0.15)--(2.8,1.25);
+  \draw[dashed] (0,0)--(0.68,0.15);
+  \node at (0,-1.22) {$V=-V_0$};
+  \node at (1.8,-0.35) {$V=0$};
+  \draw[<->] (0,0)--(0.93,0) node[midway,below] {$a$};
+  \node[above left] at (-1.85,1.02) {$v$};
+  \node[above right] at (1.75,0.78) {$\theta$};
+\end{tikzpicture}
+\caption{习题 4.19 的球形有限深势阱散射示意图}
+\end{figure}

@@ -1,0 +1,19 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 1.21; archived from solutions/ch01.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (-1.4,2.5)--(1.4,2.5);
+  \draw[fill=gray!15] (0,1.9) circle (0.35);
+  \draw[thick] (-0.35,1.9)--(-0.35,0.5);
+  \draw[thick] (0.35,1.9)--(0.35,1.0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (0.35,1.0)--(0.35,0.05);
+  \draw[thick,fill=gray!22] (-0.62,0.05) rectangle (0.62,-0.25);
+  \node at (0,-0.1) {$m$};
+  \draw[thick] (0.35,0.05)--(0.35,-0.65);
+  \draw[thick] (-0.65,-0.65)--(0.65,-0.65);
+  \node[right] at (0.5,0.5) {$k$};
+\end{tikzpicture}
+\caption{习题 1.21 的滑轮—弹簧系统示意图}
+\end{figure}

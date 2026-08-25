@@ -1,0 +1,27 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 13.9; archived from solutions/ch13.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.78,>=Stealth]
+  % inverted saline bottle/reservoir
+  \draw[thick,rounded corners=2pt] (-1.3,0.2) rectangle (1.3,3.6);
+  \fill[blue!10] (-1.25,0.25) rectangle (1.25,3.15);
+  \draw[blue!60!black,thick] (-1.25,3.15)--(1.25,3.15);
+  \node at (0,2.0) {生理盐水};
+  % air tube from top, open lower end A
+  \draw[thick] (-0.55,4.25)--(-0.55,1.25);
+  \draw[thick] (-0.75,4.25)--(-0.35,4.25);
+  \draw[thick] (-0.7,1.25)--(-0.4,1.25);
+  \fill (-0.55,1.25) circle (0.045) node[left] {$A$};
+  \draw[->] (-0.95,4.05)--(-0.62,4.05) node[left] {空气};
+  % outlet tubing to B
+  \draw[thick] (0.65,0.2)--(0.65,-0.55)--(2.35,-0.55)--(2.35,-1.45);
+  \fill (2.35,-1.45) circle (0.045) node[right] {$B$};
+  \draw[->] (2.35,-1.45)--(2.35,-2.0) node[below] {$v$};
+  \draw[<->] (1.75,1.25)--(1.75,-1.45) node[midway,right] {$H$};
+  \draw[dashed] (-0.55,1.25)--(1.75,1.25);
+  \draw[dashed] (1.75,-1.45)--(2.35,-1.45);
+\end{tikzpicture}
+\caption{习题 13.9 的静脉滴注恒压头装置示意图}
+\end{figure}

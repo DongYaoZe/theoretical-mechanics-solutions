@@ -1,0 +1,18 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 5.9; archived from solutions/ch05.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (-1.8,2.6)--(1.8,2.6);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (-1.0,2.6)--(-1.0,1.0);
+  \draw[decorate,decoration={coil,segment length=3pt,amplitude=2pt}] (1.0,2.6)--(1.0,1.0);
+  \draw[thick,fill=gray!20] (-1.45,0.8) rectangle (1.45,1.0);
+  \fill (0,0.9) circle (0.07);
+  \node at (0,0.5) {$m$};
+  \draw[<->] (-1.45,0.3)--(1.45,0.3) node[midway,below] {$l$};
+  \node[left] at (-1.1,1.8) {$k,l_0$};
+  \node[right] at (1.1,1.8) {$k,l_0$};
+\end{tikzpicture}
+\caption{习题 5.9 的双弹簧悬棒示意图}
+\end{figure}

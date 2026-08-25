@@ -1,102 +1,4 @@
 \chapter{刚体力学}
-\begin{oddanswers}
-\textbf{答案 6.1--6.2：} 由平行轴定理和惯量主轴定义证明。
-
-\textbf{答案 6.3：}
-\[
-\mat I_O=\operatorname{diag}\left(\frac{m(b^2+c^2)}5,\frac{m(c^2+a^2)}5,\frac{m(a^2+b^2)}5\right).
-\]
-
-\textbf{答案 6.4：}
-\[
-\mat I_O=\operatorname{diag}\left(\frac{ma^2}{12},\frac{mb^2}{12},\frac{m(a^2+b^2)}{12}\right).
-\]
-
-\textbf{答案 6.5：} $ma^2b^2/[6(a^2+b^2)]$。
-
-\textbf{答案 6.6：} $\frac23\mu FR$。
-
-\textbf{答案 6.7：}
-\[
-\omega_1=\frac{(M_1R_1\Omega_1-M_2R_2\Omega_2)}{(M_1+M_2)R_1},\quad
-\omega_2=\frac{(M_2R_2\Omega_2-M_1R_1\Omega_1)}{(M_1+M_2)R_2}.
-\]
-
-\textbf{答案 6.8：} $\mu\ge1/2$，$F=mg/2$。
-
-\textbf{答案 6.9：} $2\pi\sqrt{2a/(3g\sin\theta)}$。
-
-\textbf{答案 6.10：} $m(a^2-b^2)\omega_0^2ab/[12(a^2+b^2)^{3/2}]$。
-
-\textbf{答案 6.11：}
-\[
-\dot\theta=\sqrt{\frac{3g}{l}\sin\theta},\qquad
-\boxed{\theta_0=\arctan\frac\mu2}.
-\]
-
-\textbf{答案 6.12：}
-\[
-\boxed{\ddot\varphi=\frac{2g}{11R}},\qquad
-\boxed{\mu\ge\frac4{21}}.
-\]
-
-\textbf{答案 6.13：} 支承力分量为
-\[
-F_x=\frac34mg\sin\theta_0\cos\theta_0,\qquad
-F_y=mg\left(1-\frac34\cos^2\theta_0\right),
-\]
-并由 $|F_x|\le\mu F_y$ 得不滑条件。
-
-\textbf{答案 6.14：} $t=2v_0/(7\mu g)$；平动动能占 $25/49$，转动动能占 $10/49$，损失 $2/7$。
-
-\textbf{答案 6.15：} 在距地面高度 $(7/5)R$ 处水平敲击小球。
-
-\textbf{答案 6.16：} $2g/[3+MR^2/(M+m)r^2]$；轴突出部分质量可忽略时为 $2g/(2+R^2/r^2)$。
-
-\textbf{答案 6.17：} $\arcsin[(2/3)\sin\theta_0]$。
-
-\textbf{答案 6.18：} $\sqrt{10g(R-r)/7}$。
-
-\textbf{答案 6.19：} 无滑滚动结束角 $\theta_1$ 满足
-\[
-2\sin\theta_1+\mu(10-17\cos\theta_1)=0.
-\]
-随后既滑又滚，脱离角 $\theta_2$ 满足正文给出的指数关系式。
-
-\textbf{答案 6.20：} §6.3 例 3 的小振动为
-\[
-\theta=\theta_0\cos\omega t,\qquad
-X=-\frac{3mR\cos\alpha}{5M+3m}\theta_0(\cos\omega t-1),
-\]
-\[
-\omega^2=\frac{3g(5M+3m)\cos\alpha}{(5M+3m)R(\sin^2\alpha+3\cos^2\alpha)-9mR\cos^2\alpha}.
-\]
-
-\textbf{答案 6.21：} $I\omega v/(Rl)$。
-
-\textbf{答案 6.22：} 利用式 (6.2.16)、(6.4.2) 与 (6.1.25) 证明。
-
-\textbf{答案 6.23：} $\dot\varphi=2\omega$。
-
-\textbf{答案 6.24：} 由欧拉动力学方程分别推出角动量守恒和动能守恒。
-
-\textbf{答案 6.25：} 稳定性由 $4I_1mgh/I_3^2\omega_3^2$ 与 1 的大小关系决定。
-
-\textbf{答案 6.26：} 对称轴与子午线夹角满足 $I_1\ddot\varphi+I_3\dot\psi\Omega\cos\lambda\sin\varphi=0$。
-
-\textbf{答案 6.27：} 横向冲量为 $I$、力臂为 $d$ 时，快速自转陀螺的最大偏角近似
-\[
-\boxed{\theta_{\max}\simeq2\arctan\!\frac{Id}{I_3\omega_3}}
-\]
-（小冲量时约为 $2Id/(I_3\omega_3)$）。
-
-\textbf{答案 6.28：} 对称重陀螺的章动方程可写为
-\[
-I_1\ddot\theta=mgh\sin\theta-\dot\varphi\left(I_3\omega_3\sin\theta-I_1\dot\varphi\sin\theta\cos\theta\right).
-\]
-
-\end{oddanswers}
-
 \begin{exercise}\label{ex:6.1}试证平行轴定理 $I_{ij}=I'_{ij}+I^0_{ij}$。\end{exercise}\begin{solution}
 设质心为 $C$，从 $O$ 指向 $C$ 的位移为 $\vect a$。对任一质量元，用 $\vect\rho$ 表示它相对质心的位置，于是
 \[
@@ -213,17 +115,12 @@ I_d=\frac{1}{a^2+b^2}\left(
 当 $a=b$ 时得到 $I_d=ma^2/12$，与正方形板内任一过中心主对角方向的结果相符。
 \end{solution}
 \begin{exercise}\label{ex:6.6}平端枢轴轴承中压力均匀分布，求摩擦力的力矩。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.65,>=Stealth]
-  \draw[fill=gray!15] (-2,-0.35) rectangle (2,0.35);
-  \draw[thick] (0,0.35)--(0,2.0);
-  \draw[->] (0,1.1)--(1.15,1.1) node[right] {$F$};
-  \draw[<->] (0,-0.7)--(1.7,-0.7) node[midway,below] {$R$};
-  \node at (0,-1.15) {均匀压力分布};
-\end{tikzpicture}
-\caption{习题 6.6 的轴承示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.463.
+\begin{center}
+  \includegraphics[width=.42\linewidth]{figures/original_fig_6_6.png}
+
+  {\small 原书题 6.6 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}\begin{solution}
 设轴端面半径为 $R$，总压力为 $F$，且压力在圆面上均匀分布，则单位面积压力
 \[
@@ -249,18 +146,7 @@ M=2\pi\mu p\int_0^R r^2\,\mathrm dr
 方向与轴的相对转动方向相反。
 \end{solution}
 \begin{exercise}\label{ex:6.7}两个匀质圆柱分别绕平行自身轴旋转并互相接触，求达到稳定状态后的最终角速度。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
-  \draw[thick,fill=gray!18] (-0.9,0) circle (0.85);
-  \draw[thick,fill=gray!18] (0.9,0) circle (0.85);
-  \draw[->] (-0.9,0)--(-0.9,0.8) node[left] {$\omega_1$};
-  \draw[->] (0.9,0)--(0.9,-0.8) node[right] {$\omega_2$};
-  \draw[dashed] (-0.05,-1.1)--(-0.05,1.1);
-  \node at (0,-1.35) {接触处无滑动};
-\end{tikzpicture}
-\caption{习题 6.7 的接触圆柱示意图}
-\end{figure}
+% 原书题 6.7 未配图；旧版近似 TikZ 示意图已归档至 archive/tikz/ex_6_7.tex，不再排入正文。
 \end{exercise}\begin{solution}
 把两圆柱从同一侧观察，并把题给的初始转向取为角速度正方向。均匀实心圆柱关于自身轴的转动惯量为
 \[
@@ -417,18 +303,12 @@ N=\frac34mg\cos\theta.
 这也表明附录中根式对应的是 $\dot\theta$，而不是角加速度。
 \end{solution}
 \begin{exercise}\label{ex:6.12}匀质圆盘竖直站立且附有质点，求放手瞬间角加速度和不滑动条件。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
-  \draw[thick] (0,0) circle (1.25);
-  \draw[fill=black] (0.55,0.55) circle (0.07) node[right] {$M$};
-  \draw[dashed] (0,0)--(0.55,0.55);
-  \fill (0,0) circle (0.04) node[below left] {$C$};
-  \draw (-1.7,-1.28)--(1.7,-1.28);
-  \draw[->] (0,1.55)--(0,2.1) node[above] {$\vect g$};
-\end{tikzpicture}
-\caption{习题 6.12 的圆盘与附着质点示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.464.
+\begin{center}
+  \includegraphics[width=.42\linewidth]{figures/original_fig_6_12.png}
+
+  {\small 原书题 6.12 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}\begin{solution}
 设圆盘半径为 $R$，圆盘与附着质点的质量均为 $M$。放手瞬间附着质点位于圆心同高处，即它相对圆心的半径 $R/2$ 水平。若接触点不滑动，地面接触点 $P$ 可作为该瞬间的转动中心。
 
@@ -580,19 +460,12 @@ b=\frac{I}{mR}=\frac{2R}{5}.
 此时平动与转动冲量恰好满足滚动约束，接触点在敲击后瞬间相对地面静止。
 \end{solution}
 \begin{exercise}\label{ex:6.16}求麦克斯韦滚摆轮轴下降阶段或上升阶段的加速度。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.7,>=Stealth]
-  \draw[thick] (0,0) circle (1.05);
-  \draw[thick] (-0.35,0)--(0.35,0);
-  \draw[thick] (-0.35,0)--(-0.35,2.1);
-  \draw[thick] (0.35,0)--(0.35,2.1);
-  \draw[->] (1.45,1.0)--(1.45,0.1) node[right] {$\vect a$};
-  \draw[<->] (0,-1.35)--(0.35,-1.35) node[midway,below] {$r$};
-  \draw[<->] (-1.05,1.25)--(0,1.25) node[midway,above] {$R$};
-\end{tikzpicture}
-\caption{习题 6.16 的麦克斯韦滚摆示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.464.
+\begin{center}
+  \includegraphics[width=.34\linewidth]{figures/original_fig_6_16.png}
+
+  {\small 原书题 6.16 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}\begin{solution}
 设轮的质量为 $M$、轴的质量为 $m$，总质量为 $M+m$，绳绕在半径为 $r$ 的轴上。下降阶段取向下为正，设两根绳的总张力为 $T$，轮轴质心加速度为 $a$，角加速度为 $\alpha$。平动和绕质心转动方程为
 \[
@@ -695,20 +568,12 @@ mg(R-r)=\frac12mv^2+\frac12I_C\omega^2
 当 $r\to R$ 时球心几乎没有下降，所得速度趋于零；当 $r\ll R$ 时退化为常见的实心球滚下高度 $R$ 的结果。
 \end{solution}
 \begin{exercise}\label{ex:6.19}粗糙半圆柱上小球从最高点滚下，求脱离圆柱的位置。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
-  \draw[thick] (-1.8,0) arc (180:360:1.8 and 1.15);
-  \draw[dashed] (0,0)--(0,-1.15);
-  \fill (0,0.35) circle (0.11);
-  \draw[->] (0,0.35)--(0.75,0.05) node[right] {$v$};
-  \draw[->] (0,0.35)--(0,-0.3) node[left] {$mg$};
-  \draw[<->] (0.2,-1.15)--(1.8,-1.15) node[midway,below] {$R$};
-  \draw (0.3,-0.25) arc (-50:-15:0.38);
-  \node at (0.65,-0.3) {$\theta$};
-\end{tikzpicture}
-\caption{习题 6.19 的半圆柱滚动小球示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.464.
+\begin{center}
+  \includegraphics[width=.52\linewidth]{figures/original_fig_6_19.png}
+
+  {\small 原书题 6.19 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}\begin{solution}
 设小球质量为 $m$、半径为 $r$，半圆柱半径为 $R$，并记球心轨道半径
 \[
@@ -1173,3 +1038,104 @@ I_3\omega_3\sin\theta
 \]
 这就是题目所要求由式 (6.5.1) 导出的运动方程。
 \end{solution}
+
+% Keep the publisher appendix answers as a chapter-end cross-check so the
+% chapter opener leads directly into the exercises rather than a full-page answer box.
+\clearpage
+\begin{oddanswers}
+\textbf{答案 6.1--6.2：} 由平行轴定理和惯量主轴定义证明。
+
+\textbf{答案 6.3：}
+\[
+\mat I_O=\operatorname{diag}\left(\frac{m(b^2+c^2)}5,\frac{m(c^2+a^2)}5,\frac{m(a^2+b^2)}5\right).
+\]
+
+\textbf{答案 6.4：}
+\[
+\mat I_O=\operatorname{diag}\left(\frac{ma^2}{12},\frac{mb^2}{12},\frac{m(a^2+b^2)}{12}\right).
+\]
+
+\textbf{答案 6.5：} $ma^2b^2/[6(a^2+b^2)]$。
+
+\textbf{答案 6.6：} $\frac23\mu FR$。
+
+\textbf{答案 6.7：}
+\[
+\omega_1=\frac{(M_1R_1\Omega_1-M_2R_2\Omega_2)}{(M_1+M_2)R_1},\quad
+\omega_2=\frac{(M_2R_2\Omega_2-M_1R_1\Omega_1)}{(M_1+M_2)R_2}.
+\]
+
+\textbf{答案 6.8：} $\mu\ge1/2$，$F=mg/2$。
+
+\textbf{答案 6.9：} $2\pi\sqrt{2a/(3g\sin\theta)}$。
+
+\textbf{答案 6.10：} $m(a^2-b^2)\omega_0^2ab/[12(a^2+b^2)^{3/2}]$。
+
+\textbf{答案 6.11：}
+\[
+\dot\theta=\sqrt{\frac{3g}{l}\sin\theta},\qquad
+\boxed{\theta_0=\arctan\frac\mu2}.
+\]
+
+\textbf{答案 6.12：}
+\[
+\boxed{\ddot\varphi=\frac{2g}{11R}},\qquad
+\boxed{\mu\ge\frac4{21}}.
+\]
+
+\textbf{答案 6.13：} 支承力分量为
+\[
+F_x=\frac34mg\sin\theta_0\cos\theta_0,\qquad
+F_y=mg\left(1-\frac34\cos^2\theta_0\right),
+\]
+并由 $|F_x|\le\mu F_y$ 得不滑条件。
+
+\textbf{答案 6.14：} $t=2v_0/(7\mu g)$；平动动能占 $25/49$，转动动能占 $10/49$，损失 $2/7$。
+
+\textbf{答案 6.15：} 在距地面高度 $(7/5)R$ 处水平敲击小球。
+
+\textbf{答案 6.16：} $2g/[3+MR^2/(M+m)r^2]$；轴突出部分质量可忽略时为 $2g/(2+R^2/r^2)$。
+
+\textbf{答案 6.17：} $\arcsin[(2/3)\sin\theta_0]$。
+
+\textbf{答案 6.18：} $\sqrt{10g(R-r)/7}$。
+
+\textbf{答案 6.19：} 无滑滚动结束角 $\theta_1$ 满足
+\[
+2\sin\theta_1+\mu(10-17\cos\theta_1)=0.
+\]
+随后既滑又滚，脱离角 $\theta_2$ 满足正文给出的指数关系式。
+
+\textbf{答案 6.20：} §6.3 例 3 的小振动为
+\[
+\theta=\theta_0\cos\omega t,\qquad
+X=-\frac{3mR\cos\alpha}{5M+3m}\theta_0(\cos\omega t-1),
+\]
+\[
+\omega^2=\frac{3g(5M+3m)\cos\alpha}{(5M+3m)R(\sin^2\alpha+3\cos^2\alpha)-9mR\cos^2\alpha}.
+\]
+
+\textbf{答案 6.21：} $I\omega v/(Rl)$。
+
+\textbf{答案 6.22：} 利用式 (6.2.16)、(6.4.2) 与 (6.1.25) 证明。
+
+\textbf{答案 6.23：} $\dot\varphi=2\omega$。
+
+\textbf{答案 6.24：} 由欧拉动力学方程分别推出角动量守恒和动能守恒。
+
+\textbf{答案 6.25：} 稳定性由 $4I_1mgh/I_3^2\omega_3^2$ 与 1 的大小关系决定。
+
+\textbf{答案 6.26：} 对称轴与子午线夹角满足 $I_1\ddot\varphi+I_3\dot\psi\Omega\cos\lambda\sin\varphi=0$。
+
+\textbf{答案 6.27：} 横向冲量为 $I$、力臂为 $d$ 时，快速自转陀螺的最大偏角近似
+\[
+\boxed{\theta_{\max}\simeq2\arctan\!\frac{Id}{I_3\omega_3}}
+\]
+（小冲量时约为 $2Id/(I_3\omega_3)$）。
+
+\textbf{答案 6.28：} 对称重陀螺的章动方程可写为
+\[
+I_1\ddot\theta=mgh\sin\theta-\dot\varphi\left(I_3\omega_3\sin\theta-I_1\dot\varphi\sin\theta\cos\theta\right).
+\]
+
+\end{oddanswers}

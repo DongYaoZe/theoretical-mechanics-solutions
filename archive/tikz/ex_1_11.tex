@@ -1,0 +1,16 @@
+% Archived approximate TikZ redraw. Not included in the active book.
+% Exercise 1.11; archived from solutions/ch01.tex.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.75,>=Stealth]
+  \draw[thick,fill=gray!12] (-1.35,0) arc (180:360:1.35 and 0.72) -- cycle;
+  \draw[thick,fill=gray!22] (-1.35,0) arc (180:0:1.35 and 0.72) -- cycle;
+  \draw[thick] (-1.35,0) arc (180:360:1.35 and 0.72);
+  \draw[red!70!black,very thick] (-1.1,0.12) arc (180:360:1.1 and 0.58);
+  \node at (0,-0.95) {光滑桌面};
+  \node[red!70!black] at (0,0.7) {绳};
+  \draw[<->] (-1.35,-0.3)--(1.35,-0.3) node[midway,below] {$2R$};
+\end{tikzpicture}
+\caption{习题 1.11 的两半球与腰部绳圈示意图}
+\end{figure}

@@ -1,55 +1,4 @@
 \chapter{达朗贝尔原理}
-\begin{oddanswers}
-\textbf{答案 2.1：} 本题为方法题，分别将各系统的理想约束和虚位移代入虚功方程即可；对应数值答案见第一章各题。
-
-\textbf{答案 2.2：} \[
-Q=\frac P2\cot\alpha.
-\]
-
-\textbf{答案 2.3：} 垂直于曲柄的推力为
-\[
-(P-p)\pi R^2\sin\psi\left(1+\frac{r\cos\psi}{\sqrt{l^2-r^2\sin^2\psi}}\right).
-\]
-
-\textbf{答案 2.4：} 四个滑轮的情形为
-\[
-F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
-\]
-
-\textbf{答案 2.5：} \[
-\theta=\arctan\frac{(Q-P)l}{(P+Q)\sqrt{R^2-l^2}}.
-\]
-
-\textbf{答案 2.6：} \[
-\frac{l+W/(2\pi k\tan\alpha)}{2\tan\alpha}.
-\]
-
-\textbf{答案 2.7：} \begin{enumerate}
-  \item $\cos\theta=\sqrt[3]{d/l}$；
-  \item $R\sin\theta+l\cos^3\theta=d$ 的根。
-\end{enumerate}
-
-\textbf{答案 2.8：} 放置第四个球使绳中张力增大，张力为 $\sqrt6 P/18$。
-
-\textbf{答案 2.9：} 杆与水平面的夹角满足
-\[
-\cos\theta=\frac{L+\sqrt{L^2+128R^2}}{16R},
-\]
-条件为 $L\le4R$。
-
-\textbf{答案 2.10：} 当 $6mg<ka$ 时，$\varphi=\arcsin(6mg/ka)$；否则 $\varphi=\pi/2$。
-
-\textbf{答案 2.11：} 原书答案为
-\[
-\frac{\sqrt{3(l_2^2\cos\alpha-l_1^2\sin\alpha)g}}
-{2(l_2^3-l_1^3)\sin\alpha\cos\alpha}.
-\]
-
-\textbf{答案 2.12：} 本题为方法题，分别对两系统写出惯性力与约束力的虚功方程；结果与第一章对应答案一致。
-
-\end{oddanswers}
-
-
 题面依据附录印刷页 441--443 的截图转录，答案依据原书答案页 463--464 转录。
 
 
@@ -217,25 +166,12 @@ F_t=(P-p)\pi R^2\sin\psi
 
 \begin{exercise}\label{ex:2.4}
 一组滑车由定滑轮 $A$ 与动滑轮 $B,C,D$ 组成。为支持重力 $P$ 的物体，应以多大的力 $F$ 施于绳端？每个动滑轮重为 $p$，摩擦力均可不计，并试对 $n$ 个动滑轮推广。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.62,>=Stealth]
-  \draw[thick] (-2.7,2.8)--(2.7,2.8);
-  \foreach \y/\name in {2.1/A,1.15/B,0.2/C,-0.75/D}{
-    \draw[fill=gray!15] (0,\y) circle (0.38);
-    \node[right] at (0.42,\y) {\name};
-  }
-  \draw[thick] (-2.7,2.8)--(-2.7,-1.2);
-  \draw[thick] (-2.7,2.8)--(0,2.8)--(0,1.53);
-  \draw[thick] (0,0.77)--(0,0.58)--(0,0.2);
-  \draw[thick] (0,-0.18)--(0,-0.37)--(0,-0.75);
-  \draw[thick] (0,-1.13)--(0,-1.65);
-  \draw[->] (0,-1.65)--(0,-2.25) node[below] {$F$};
-  \draw[fill=gray!25] (-0.38,-1.2) rectangle (0.38,-1.55);
-  \node at (0,-1.38) {$P$};
-\end{tikzpicture}
-\caption{习题 2.4 的滑车组示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.455.
+\begin{center}
+  \includegraphics[width=.36\linewidth]{figures/original_fig_2_4.png}
+
+  {\small 原书题 2.4 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}
 \begin{solution}
 
@@ -265,23 +201,12 @@ T_1=\frac{P}{2^n}
 
 \begin{exercise}\label{ex:2.5}
 光滑钢丝弯成半径为 $R$ 的半圆并竖直放置，钢丝上穿着两个质点，重量分别为 $P,Q$，两质点由长为 $2l$ 的不可伸长轻绳连接。求平衡时绳与水平面所成角 $\theta$。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
-  \draw[thick] (0,0) arc (0:180:1.7);
-  \draw[dashed] (-1.7,0)--(1.7,0);
-  \fill (-1.15,1.25) circle (0.11);
-  \fill (1.15,1.25) circle (0.11);
-  \draw[thick] (-1.15,1.25)--(1.15,1.25);
-  \node[left] at (-1.15,1.25) {$P$};
-  \node[right] at (1.15,1.25) {$Q$};
-  \draw[<->] (-1.15,1.55)--(1.15,1.55) node[midway,above] {$2l$};
-  \draw (0.45,0.1) arc (10:35:0.5);
-  \node at (0.7,0.25) {$\theta$};
-  \draw[<->] (0,-0.15)--(1.7,-0.15) node[midway,below] {$R$};
-\end{tikzpicture}
-\caption{习题 2.5 的半圆钢丝与双质点示意图}
-\end{figure}
+% Original textbook scan crop; source PDF physical p.455.
+\begin{center}
+  \includegraphics[width=.58\linewidth]{figures/original_fig_2_5.png}
+
+  {\small 原书题 2.5 配图（扫描件）。符号、几何关系和标注直接以原图为准，不再用近似 TikZ 重绘替代。}
+\end{center}
 \end{exercise}
 \begin{solution}
 
@@ -289,7 +214,13 @@ T_1=\frac{P}{2^n}
 \[
 h=OM=\sqrt{R^2-l^2}.
 \]
-取弦与水平面的夹角为 $\theta$，沿弦方向的单位矢量为 $(\cos\theta,\sin\theta)$，向上的法向单位矢量为 $(-\sin\theta,\cos\theta)$。于是弦两端的高度可写成
+取弦与水平面的夹角为 $\theta$。沿弦方向和向上的法向单位矢量分别写成
+\[
+\boldsymbol e_t=(\cos\theta,\sin\theta),
+\qquad
+\boldsymbol e_n=(-\sin\theta,\cos\theta).
+\]
+于是弦两端的高度可写成
 \[
 y_P=h\cos\theta-l\sin\theta,
 \qquad
@@ -322,7 +253,11 @@ V=P y_P+Q y_Q
 \end{exercise}
 \begin{solution}
 
-设弹性圈所在水平截面到锥尖的竖直距离为 $h$。圆锥半顶角为 $\alpha$，故该截面的半径为 $h\tan\alpha$，弹性圈此时的长度为
+设弹性圈所在水平截面到锥尖的竖直距离为 $h$。圆锥半顶角为 $\alpha$，因此该截面的半径为
+\[
+r=h\tan\alpha.
+\]
+弹性圈此时的长度为
 \[
 L=2\pi h\tan\alpha.
 \]
@@ -440,21 +375,7 @@ N\frac1{\sqrt3}=\frac{P}{3\sqrt2}.
 
 \begin{exercise}\label{ex:2.9}
 光滑半球形碗是固定的，均质杆长为 $L$，斜靠在碗边，杆的下端为碗所承托、上端伸出碗外。求平衡位置，并讨论可能平衡条件。
-\begin{figure}[ht]
-\centering
-\begin{tikzpicture}[scale=0.72,>=Stealth]
-  \draw[thick] (-1.8,0) arc (180:360:1.8 and 1.25);
-  \draw[thick] (-1.8,0)--(1.8,0);
-  \draw[thick] (-0.8,-0.75)--(1.3,1.55);
-  \fill (-0.8,-0.75) circle (0.07);
-  \fill (1.3,1.55) circle (0.07);
-  \draw[->] (0.25,0.4)--(0.25,-0.35) node[below] {$mg$};
-  \draw (0.15,0.1) arc (50:78:0.35);
-  \node at (0.05,0.45) {$\theta$};
-  \node at (0,-1.55) {光滑半球形碗};
-\end{tikzpicture}
-\caption{习题 2.9 的半球形碗与均质杆示意图}
-\end{figure}
+% 原书题 2.9 未配图；旧版近似 TikZ 示意图已归档至 archive/tikz/ex_2_9.tex，不再排入正文。
 \end{exercise}
 \begin{solution}
 
@@ -650,3 +571,56 @@ x=C_1\cos\left(\sqrt{\frac{k}{m}}t+C_2\right)-\frac{mg}{k}}.
 \]
 质点围绕静平衡位置 $x=-mg/k$ 作角频率 $\sqrt{k/m}$ 的简谐振动。
 \end{solution}
+
+% Keep the publisher appendix answers as a chapter-end cross-check so the
+% chapter opener leads directly into the exercises rather than a full-page answer box.
+\clearpage
+\begin{oddanswers}
+\textbf{答案 2.1：} 本题为方法题，分别将各系统的理想约束和虚位移代入虚功方程即可；对应数值答案见第一章各题。
+
+\textbf{答案 2.2：} \[
+Q=\frac P2\cot\alpha.
+\]
+
+\textbf{答案 2.3：} 垂直于曲柄的推力为
+\[
+(P-p)\pi R^2\sin\psi\left(1+\frac{r\cos\psi}{\sqrt{l^2-r^2\sin^2\psi}}\right).
+\]
+
+\textbf{答案 2.4：} 四个滑轮的情形为
+\[
+F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
+\]
+
+\textbf{答案 2.5：} \[
+\theta=\arctan\frac{(Q-P)l}{(P+Q)\sqrt{R^2-l^2}}.
+\]
+
+\textbf{答案 2.6：} \[
+\frac{l+W/(2\pi k\tan\alpha)}{2\tan\alpha}.
+\]
+
+\textbf{答案 2.7：} \begin{enumerate}
+  \item $\cos\theta=\sqrt[3]{d/l}$；
+  \item $R\sin\theta+l\cos^3\theta=d$ 的根。
+\end{enumerate}
+
+\textbf{答案 2.8：} 放置第四个球使绳中张力增大，张力为 $\sqrt6 P/18$。
+
+\textbf{答案 2.9：} 杆与水平面的夹角满足
+\[
+\cos\theta=\frac{L+\sqrt{L^2+128R^2}}{16R},
+\]
+条件为 $L\le4R$。
+
+\textbf{答案 2.10：} 当 $6mg<ka$ 时，$\varphi=\arcsin(6mg/ka)$；否则 $\varphi=\pi/2$。
+
+\textbf{答案 2.11：} 原书答案为
+\[
+\frac{\sqrt{3(l_2^2\cos\alpha-l_1^2\sin\alpha)g}}
+{2(l_2^3-l_1^3)\sin\alpha\cos\alpha}.
+\]
+
+\textbf{答案 2.12：} 本题为方法题，分别对两系统写出惯性力与约束力的虚功方程；结果与第一章对应答案一致。
+
+\end{oddanswers}
