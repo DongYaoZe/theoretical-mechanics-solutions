@@ -23,7 +23,7 @@
 | 8 | 力学变分原理 | 8.1--8.9 | `solutions/ch08.tex` |
 | 9 | 正则变换、哈密顿--雅可比方程 | 9.1--9.18 | `solutions/ch09.tex` |
 | 10 | 非线性力学初步 | 10.1--10.7 | `solutions/ch10.tex` |
-| 11 | 弹性体 | 11.1--11.11 | `solutions/ch11.tex` |
+| 11 | 弹性体 | 11.1--11.12 | `solutions/ch11.tex` |
 | 12 | 流体运动学 | 12.1--12.4 | `solutions/ch12.tex` |
 | 13 | 流体动力学 | 13.1--13.19 | `solutions/ch13.tex` |
 
