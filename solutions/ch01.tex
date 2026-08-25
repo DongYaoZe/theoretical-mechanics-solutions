@@ -260,6 +260,22 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 \begin{exercise}\label{ex:1.13}
 四根等长的轻杆，由铰链连接为菱形。力 $F$ 将一对顶角拉紧，作用于另一对顶角的力 $P$ 应为多大才得平衡？
 
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.78,>=Stealth]
+  \coordinate (L) at (-1.6,0);
+  \coordinate (T) at (0,1.25);
+  \coordinate (R) at (1.6,0);
+  \coordinate (B) at (0,-1.25);
+  \draw[thick] (L)--(T)--(R)--(B)--cycle;
+  \fill (L) circle (0.06) (T) circle (0.06) (R) circle (0.06) (B) circle (0.06);
+  \draw[->] (T)--(0,2.05) node[above] {$F$};
+  \draw[->] (B)--(0,-2.05) node[below] {$P$};
+  \node at (0.25,0) {$l$};
+\end{tikzpicture}
+\caption{习题 1.13 的铰接菱形示意图}
+\end{figure}
+
 \end{exercise}
 \begin{solution}
 \end{solution}
