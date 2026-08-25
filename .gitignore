@@ -1,0 +1,34 @@
+# Build environments provide fonts; do not vendor local font bundles.
+/fonts/
+
+# Local cloud-build cache / broker metadata
+/.texpage/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+/_minted*/
+
+# Compiled/release artifacts and local scratch files
+/*.pdf
+/*.zip
+/build/*
+!/build/.gitkeep
+/_tmp*/
+/_audit*/
+/_visual*/
+
+# Source scans and OCR intermediates must stay outside this repository.
+/sources/*.pdf
+/sources/*.djvu
+/sources/*.txt
