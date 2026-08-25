@@ -29,15 +29,393 @@ p_2=\frac{YS_1(l_1+l_2)\alpha(t-t_0)}{l_1S_2+l_2S_1}.
 \textbf{答案 11.12：} $e_{11}=e_{22}=-\rho gz/Y$，$e_{33}=\rho gz/Y$；$p_{11}=p_{22}=0$，$p_{33}=\rho gz$，其余分量为零。
 \end{oddanswers}
 
-\begin{exercise}\label{ex:11.1}铜的极限强度为 $4\times10^2\,\mathrm{N/mm^2}$、密度为 $9\times10^{-3}\,\mathrm{kg/cm^3}$，求悬垂铜丝或竖立铜棒的最大长度。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.2}铜杆长 $60\,\mathrm{cm}$、钢杆长 $40\,\mathrm{cm}$，截面均为 $3\,\mathrm{cm^2}$，两杆衔接后两端受 $5\times10^3\,\mathrm N$ 力，求杆中应力及总缩短量。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.3}铁轨在 $15^\circ\mathrm C$ 铺设，到 $-10^\circ\mathrm C$ 时不能伸缩，求轨中应力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.4}两段钢杆焊接后两端固定，温度改变时求复合杆中的应力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.5}均质重杆上端悬挂，在自重作用下求长度和体积变化，并讨论自由下落时的情况。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.6}铜条长 $1\,\mathrm m$、质量 $2\,\mathrm{kg}$，绕一端以 $2\,\mathrm{rad/s}$ 匀速转动，求各处张力和伸长。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.7}天平横梁长 $2l=250\,\mathrm{mm}$，截面为矩形，求最大弛垂度。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.8}长为 $a+b$ 的轻杆两端支承，在距一端 $a$ 处载有负荷 $P$，求最大弛垂度。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.9}长为 $l$ 的杆受弯曲力矩 $M$，计算杆中储存的总能量。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.10}空心圆杆内半径为外半径的一半，求扭转力矩作用下最大切应力，并与实心杆比较。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.11}长为 $l$ 的杆受扭转力矩 $M$，计算杆中储存的总能量。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:11.12}给定杆的形变函数，描绘变形、求应变张量和应力张量，并验证平衡方程及边界条件。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:11.1}铜的极限强度为 $4\times10^2\,\mathrm{N/mm^2}$、密度为 $9\times10^{-3}\,\mathrm{kg/cm^3}$，求悬垂铜丝或竖立铜棒的最大长度。\end{exercise}\begin{solution}
+设杆的截面积为 $S$，材料密度为 $\rho$。先考虑悬垂铜丝，并从自由下端向上量坐标 $x$。在距下端 $x$ 的截面处，截面以下铜丝的重量为
+\[
+F(x)=\rho Sxg,
+\]
+所以该处的张应力为
+\[
+p(x)=\frac{F(x)}{S}=\rho gx.
+\]
+应力在最上端 $x=L$ 处最大。若只以材料的极限强度 $p_{\rm lim}$ 作为破坏条件，则
+\[
+\rho gL\le p_{\rm lim},\qquad
+L_{\max}=\frac{p_{\rm lim}}{\rho g}.
+\]
+换成 SI 单位，
+\[
+p_{\rm lim}=4\times10^2\,\mathrm{N/mm^2}=4\times10^8\,\mathrm{Pa},
+\qquad
+\rho=9\times10^{-3}\,\mathrm{kg/cm^3}=9\times10^3\,\mathrm{kg/m^3}.
+\]
+取 $g=10\,\mathrm{m/s^2}$，得到
+\[
+L_{\max}=\frac{4\times10^8}{(9\times10^3)(10)}
+=4.44\times10^3\,\mathrm m
+=\boxed{4.44\,\mathrm{km}}.
+\]
+竖立铜棒时底端承受其上全部自重，最大压应力同样为 $\rho gL$，故若忽略细长杆的屈曲失稳，只按材料极限强度判断，最大长度仍为上述数值。
+\end{solution}
+\begin{exercise}\label{ex:11.2}铜杆长 $60\,\mathrm{cm}$、钢杆长 $40\,\mathrm{cm}$，截面均为 $3\,\mathrm{cm^2}$，两杆衔接后两端受 $5\times10^3\,\mathrm N$ 力，求杆中应力及总缩短量。\end{exercise}\begin{solution}
+两杆串联且截面积相同，忽略接头质量后，杆内轴力处处等于外加压力
+\[
+F=5\times10^3\,\mathrm N.
+\]
+截面积 $S=3\,\mathrm{cm^2}$，故两段中的压应力大小相同：
+\[
+|p|=\frac{F}{S}=\frac{5\times10^3}{3}
+=1.67\times10^3\,\mathrm{N/cm^2}.
+\]
+若取拉应力为正，则 $p=-1.67\times10^3\,\mathrm{N/cm^2}$。
+
+由本章材料表取铜和钢的杨氏模量分别为
+\[
+Y_{\rm Cu}=1.1\times10^{11}\,\mathrm{Pa},\qquad
+Y_{\rm st}=2.2\times10^{11}\,\mathrm{Pa}.
+\]
+各段缩短量为 $Fl/(SY)$，所以总缩短量
+\[
+\Delta l
+=\frac{F}{S}\left(\frac{l_{\rm Cu}}{Y_{\rm Cu}}+
+\frac{l_{\rm st}}{Y_{\rm st}}\right).
+\]
+代入 $S=3\times10^{-4}\,\mathrm{m^2}$、$l_{\rm Cu}=0.60\,\mathrm m$、$l_{\rm st}=0.40\,\mathrm m$，
+\[
+\Delta l
+=\frac{5\times10^3}{3\times10^{-4}}
+\left(\frac{0.60}{1.1\times10^{11}}+
+\frac{0.40}{2.2\times10^{11}}\right)
+=1.21\times10^{-4}\,\mathrm m.
+\]
+因此
+\[
+\boxed{|p|\simeq1.67\times10^3\,\mathrm{N/cm^2}},\qquad
+\boxed{\Delta l\simeq0.121\,\mathrm{mm}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:11.3}铁轨在 $15^\circ\mathrm C$ 铺设，到 $-10^\circ\mathrm C$ 时不能伸缩，求轨中应力。\end{exercise}\begin{solution}
+铁轨从 $15^\circ\mathrm C$ 冷却到 $-10^\circ\mathrm C$，温差
+\[
+\Delta T=-25^\circ\mathrm C.
+\]
+若铁轨可以自由伸缩，热应变为 $\alpha\Delta T$；现在两端受到约束，总纵向应变必须为零。取拉应力为正，机械应变为 $p/Y$，故
+\[
+\frac{p}{Y}+\alpha\Delta T=0,
+\qquad
+p=-Y\alpha\Delta T.
+\]
+代入
+\[
+Y=2\times10^5\,\mathrm{N/mm^2},\qquad
+\alpha=1.25\times10^{-5}\,{}^\circ\mathrm C^{-1},
+\]
+得到
+\[
+p=(2\times10^5)(1.25\times10^{-5})(25)
+=\boxed{62.5\,\mathrm{N/mm^2}}.
+\]
+由于温度降低而收缩受阻，该应力为张应力。
+\end{solution}
+\begin{exercise}\label{ex:11.4}两段钢杆焊接后两端固定，温度改变时求复合杆中的应力。\end{exercise}\begin{solution}
+设两段杆中的轴力为 $N$。焊接处没有外加轴向集中力，所以轴力连续，因而
+\[
+p_1=\frac{N}{S_1},\qquad p_2=\frac{N}{S_2}.
+\]
+记 $\Delta T=t-t_0$，取拉应力、伸长为正。每一段的总应变等于热应变和弹性应变之和：
+\[
+\varepsilon_i=\alpha\Delta T+\frac{p_i}{Y}.
+\]
+两端固定要求总长度不变，故
+\[
+l_1\left(\alpha\Delta T+\frac{N}{YS_1}\right)
++l_2\left(\alpha\Delta T+\frac{N}{YS_2}\right)=0.
+\]
+于是
+\[
+N=-\frac{Y\alpha\Delta T(l_1+l_2)S_1S_2}
+{l_1S_2+l_2S_1}.
+\]
+因此
+\[
+\boxed{p_1=-\frac{YS_2(l_1+l_2)\alpha(t-t_0)}
+{l_1S_2+l_2S_1}},
+\qquad
+\boxed{p_2=-\frac{YS_1(l_1+l_2)\alpha(t-t_0)}
+{l_1S_2+l_2S_1}}.
+\]
+若 $t>t_0$，两段均受压；若 $t<t_0$，两段均受拉。原书答案列出的是上述应力的大小。
+\end{solution}
+\begin{exercise}\label{ex:11.5}均质重杆上端悬挂，在自重作用下求长度和体积变化，并讨论自由下落时的情况。\end{exercise}\begin{solution}
+设杆长为 $l$、截面积为 $S$，总重为 $P$，泊松比为 $\sigma$。从上端向下取坐标 $x$，则截面 $x$ 以下部分的重量为
+\[
+T(x)=P\left(1-\frac{x}{l}\right),
+\]
+这也是该截面所承受的张力。于是纵向应变
+\[
+\varepsilon_{\parallel}(x)=\frac{T(x)}{SY}.
+\]
+杆的总伸长为
+\[
+\Delta l=\int_0^l\varepsilon_{\parallel}(x)\,dx
+=\frac{1}{SY}\int_0^l P\left(1-\frac{x}{l}\right)dx
+=\boxed{\frac{Pl}{2SY}}.
+\]
+
+单轴应力下两个横向应变均为 $-\sigma\varepsilon_{\parallel}$，所以体积应变为
+\[
+\frac{dV}{V}=\varepsilon_{\parallel}+2(-\sigma\varepsilon_{\parallel})
+=(1-2\sigma)\varepsilon_{\parallel}.
+\]
+对全杆积分，
+\[
+\Delta V
+=\int_0^l S(1-2\sigma)\frac{T(x)}{SY}\,dx
+=\boxed{\frac{Pl(1-2\sigma)}{2Y}}.
+\]
+
+自由下落时，各质元都以 $g$ 加速。在随杆自由下落的参考系中，重力与惯性力相消，不再需要内部应力来支持下方质元，因此准静态应力为零。忽略释放瞬间的弹性波动后，
+\[
+\boxed{\Delta l=0,\qquad \Delta V=0}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:11.6}铜条长 $1\,\mathrm m$、质量 $2\,\mathrm{kg}$，绕一端以 $2\,\mathrm{rad/s}$ 匀速转动，求各处张力和伸长。\end{exercise}\begin{solution}
+取 $x$ 为距固定端的距离，单位取米。铜条长 $L=1\,\mathrm m$、质量 $m=2\,\mathrm{kg}$，线密度
+\[
+\lambda=\frac{m}{L}=2\,\mathrm{kg/m}.
+\]
+在 $x$ 处切开铜条，截面张力必须为外侧 $x<r<L$ 各质元提供向心力。因此
+\[
+T(x)=\int_x^L\lambda\omega^2 r\,dr
+=\frac{\lambda\omega^2}{2}(L^2-x^2).
+\]
+代入 $L=1$、$\omega=2\,\mathrm{rad/s}$，得
+\[
+\boxed{T(x)=4(1-x^2)\,\mathrm N},\qquad 0\le x\le1.
+\]
+固定端张力最大为 $4\,\mathrm N$，自由端为零。
+
+若截面积为 $S$、杨氏模量为 $Y$，局部伸长应变为 $T(x)/(SY)$。故总伸长
+\[
+\Delta l=\int_0^1\frac{T(x)}{SY}\,dx
+=\frac{4}{SY}\int_0^1(1-x^2)\,dx
+=\boxed{\frac{8}{3SY}\,\mathrm m},
+\]
+其中 $S$、$Y$ 应采用相容的 SI 单位。
+\end{solution}
+\begin{exercise}\label{ex:11.7}天平横梁长 $2l=250\,\mathrm{mm}$，截面为矩形，求最大弛垂度。\end{exercise}\begin{solution}
+天平在最大载荷且左右平衡时具有关于中点的对称性，因此中点斜率为零；每一半横梁可等效看成长度
+\[
+l=125\,\mathrm{mm}
+\]
+的悬臂梁，在自由端承受载荷 $P=mg$。取 $g=10\,\mathrm{m/s^2}$，$m=0.500\,\mathrm{kg}$，故 $P=5\,\mathrm N$。
+
+矩形截面对水平中性轴的截面二次矩为
+\[
+I=\frac{ab^3}{12}
+=\frac{(8)(10^3)}{12}
+=6.667\times10^2\,\mathrm{mm^4}.
+\]
+悬臂梁端部集中力所造成的端点弛垂度为
+\[
+\delta_{\max}=\frac{Pl^3}{3YI}.
+\]
+代入 $Y=1.5\times10^5\,\mathrm{N/mm^2}$，
+\[
+\delta_{\max}
+=\frac{5(125)^3}{3(1.5\times10^5)(6.667\times10^2)}\,\mathrm{mm}
+=\boxed{0.0326\,\mathrm{mm}}.
+\]
+最大弛垂发生在横梁两端。
+\end{solution}
+\begin{exercise}\label{ex:11.8}长为 $a+b$ 的轻杆两端支承，在距一端 $a$ 处载有负荷 $P$，求最大弛垂度。\end{exercise}\begin{solution}
+记全长
+\[
+L=a+b,
+\]
+左端为 $A$，集中载荷 $P$ 作用在距左端 $a$ 处。由静力平衡，两端支反力为
+\[
+R_A=\frac{Pb}{L},\qquad R_B=\frac{Pa}{L}.
+\]
+取弛垂的大小为正。积分梁方程 $YI\,y''=M(x)$，并利用两端位移为零以及载荷处位移、斜率连续，可得左、右两段的弛垂曲线分别为
+\[
+y_<(x)=\frac{Pb\,x}{6YIL}\left(L^2-b^2-x^2\right),
+\qquad 0\le x\le a,
+\]
+\[
+y_>(x)=\frac{Pa(L-x)}{6YIL}
+\left[L^2-a^2-(L-x)^2\right],
+\qquad a\le x\le L.
+\]
+左段的极值条件为
+\[
+\frac{dy_<}{dx}=0
+\quad\Longrightarrow\quad
+x^2=\frac{L^2-b^2}{3}.
+\]
+这个极值点位于左段的条件是 $x\le a$，即 $a\ge b$。因此当 $a>b$ 时，最大弛垂位于载荷左侧，
+\[
+\boxed{\delta_{\max}
+=\frac{Pb\left(L^2-b^2\right)^{3/2}}
+{9\sqrt3\,YIL}}.
+\]
+同理，当 $a<b$ 时极值位于载荷右侧，交换 $a,b$ 得
+\[
+\boxed{\delta_{\max}
+=\frac{Pa\left(L^2-a^2\right)^{3/2}}
+{9\sqrt3\,YIL}}.
+\]
+当 $a=b$ 时最大弛垂恰在载荷处，两式连续地给出相同结果。
+\end{solution}
+\begin{exercise}\label{ex:11.9}长为 $l$ 的杆受弯曲力矩 $M$，计算杆中储存的总能量。\end{exercise}\begin{solution}
+在单纯弯曲中，弯矩沿杆长为常数 $M$。梁的曲率满足
+\[
+\kappa=\frac{1}{R}=\frac{M}{YI}.
+\]
+对长度为 $dx$ 的小段，其转角变化为 $d\theta=\kappa\,dx$。把弯矩从零准静态增加到 $M$，该小段所储存的弹性能为
+\[
+dU=\frac12 M\,d\theta
+=\frac12 M\kappa\,dx
+=\frac{M^2}{2YI}\,dx.
+\]
+沿全长积分，
+\[
+U=\int_0^l\frac{M^2}{2YI}\,dx
+=\boxed{\frac{M^2l}{2YI}}.
+\]
+这也可看作单位长度的弯曲应变能 $M^2/(2YI)$ 乘以杆长。
+\end{solution}
+\begin{exercise}\label{ex:11.10}空心圆杆内半径为外半径的一半，求扭转力矩作用下最大切应力，并与实心杆比较。\end{exercise}\begin{solution}
+设空心圆杆外半径为 $r$，内半径为 $r/2$。圆轴扭转时切应力沿半径成正比，且
+\[
+\tau(\rho)=\frac{M\rho}{J_p},
+\]
+其中截面的极惯性矩
+\[
+J_p=\frac{\pi}{2}\left(r^4-\left(\frac r2\right)^4\right)
+=\frac{15\pi r^4}{32}.
+\]
+最大切应力出现在外表面 $\rho=r$，故
+\[
+\boxed{\tau_{\max}=\frac{32M}{15\pi r^3}}.
+\]
+
+若与外半径同为 $r$ 的实心杆相比，实心杆
+\[
+\tau_{\max}^{(\mathrm{same\ outer})}=\frac{2M}{\pi r^3},
+\]
+所以
+\[
+\frac{\tau_{\max}}{\tau_{\max}^{(\mathrm{same\ outer})}}
+=\frac{16}{15}>1.
+\]
+固定外径时，空心杆的最大切应力略大。
+
+若改为与空心杆截面积相同的实心杆，等面积条件给出
+\[
+\pi R^2=\pi\left(r^2-\frac{r^2}{4}\right)
+=\frac{3\pi r^2}{4},
+\qquad R=\frac{\sqrt3}{2}r.
+\]
+于是
+\[
+\tau_{\max}^{(\mathrm{same\ area})}
+=\frac{2M}{\pi R^3}
+=\frac{16M}{3\sqrt3\,\pi r^3},
+\]
+从而
+\[
+\frac{\tau_{\max}}{\tau_{\max}^{(\mathrm{same\ area})}}
+=\frac{2\sqrt3}{5}<1.
+\]
+因此在用料相同的条件下，空心圆杆更能抵抗扭转。
+\end{solution}
+\begin{exercise}\label{ex:11.11}长为 $l$ 的杆受扭转力矩 $M$，计算杆中储存的总能量。\end{exercise}\begin{solution}
+按本章圆杆扭转公式，设实心圆杆半径为 $r$、切变模量为 $\eta$。若两端相对扭转角为 $\theta$，则
+\[
+M=\frac{\pi\eta r^4}{2l}\,\theta,
+\qquad
+\theta=\frac{2Ml}{\pi\eta r^4}.
+\]
+在线性弹性范围内，力矩与扭转角成正比，所以把力矩从零准静态增加到 $M$ 时所作的功有一半储存在杆中：
+\[
+U=\frac12M\theta.
+\]
+代入上式，
+\[
+\boxed{U=\frac{M^2l}{\pi\eta r^4}}.
+\]
+量纲上，$M^2l/(\eta r^4)$ 为力乘长度，确为能量量纲。
+\end{solution}
+\begin{exercise}\label{ex:11.12}给定杆的形变函数，描绘变形、求应变张量和应力张量，并验证平衡方程及边界条件。\end{exercise}\begin{solution}
+把题给形变函数看作位移分量
+\[
+u_x=\xi=-\frac{\sigma\rho g}{Y}xz,\qquad
+u_y=\eta=-\frac{\sigma\rho g}{Y}yz,
+\]
+\[
+u_z=\zeta=\frac{\rho g}{2Y}
+\left(z^2+\sigma x^2+\sigma y^2-l^2\right),
+\]
+其中 $\sigma$ 为泊松比，$\rho$ 为密度。由
+\[
+e_{ij}=\frac12\left(\frac{\partial u_i}{\partial x_j}
++\frac{\partial u_j}{\partial x_i}\right)
+\]
+求得
+\[
+e_{11}=\frac{\partial\xi}{\partial x}
+=-\frac{\sigma\rho gz}{Y},\qquad
+ e_{22}=-\frac{\sigma\rho gz}{Y},\qquad
+ e_{33}=\frac{\rho gz}{Y}.
+\]
+而
+\[
+e_{12}=\frac12\left(\frac{\partial\xi}{\partial y}
++\frac{\partial\eta}{\partial x}\right)=0,
+\]
+\[
+e_{13}=\frac12\left(\frac{\partial\xi}{\partial z}
++\frac{\partial\zeta}{\partial x}\right)
+=\frac12\left(-\frac{\sigma\rho gx}{Y}
++\frac{\sigma\rho gx}{Y}\right)=0,
+\]
+同理 $e_{23}=0$。因此
+\[
+\boxed{e_{11}=e_{22}=-\frac{\sigma\rho gz}{Y},\qquad
+ e_{33}=\frac{\rho gz}{Y}},
+\]
+其余应变分量均为零。
+
+各向同性材料的三维胡克定律为
+\[
+e_{11}=\frac{1}{Y}\left[p_{11}-\sigma(p_{22}+p_{33})\right]
+\]
+及其循环置换。取
+\[
+\boxed{p_{11}=p_{22}=0,\qquad p_{33}=\rho gz},
+\]
+立即得到上面的三个法向应变；由于切应变全为零，切应力也全为零，即
+\[
+\boxed{p_{12}=p_{21}=p_{13}=p_{31}=p_{23}=p_{32}=0}.
+\]
+
+现在验证平衡方程。取 $z$ 轴竖直向上，则单位体积重力为
+\[
+f_x=f_y=0,\qquad f_z=-\rho g.
+\]
+前两方向显然满足 $\partial_jp_{1j}=\partial_jp_{2j}=0$；竖直方向为
+\[
+\frac{\partial p_{31}}{\partial x}
++\frac{\partial p_{32}}{\partial y}
++\frac{\partial p_{33}}{\partial z}+f_z
+=0+0+\rho g-\rho g=0,
+\]
+故平衡方程成立。
+
+从几何上看，$z>0$ 时 $e_{11}=e_{22}<0$，截面越靠上横向收缩越明显；同时 $e_{33}>0$，纵向张伸也随高度增加。若原点取在杆的下端，侧表面的法向没有 $z$ 分量，因而侧面牵引为零；下端 $z=0$ 时 $p_{33}=0$，也是自由边界；上端所需支承牵引为
+\[
+t_z=p_{33}(l)=\rho gl,
+\]
+恰好承担整根杆的重量。故给定形变与悬垂重杆的平衡及边界条件一致。
+\end{solution}

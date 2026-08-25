@@ -25,12 +25,754 @@ S_2=\frac{p_xp_y}{m}+kxy,\quad S_3=\omega(xp_y-yp_x).
 \textbf{答案 7.9：} $H=(p_x^2+p_y^2)/(2m)-k/r$。
 \end{oddanswers}
 
-\begin{exercise}\label{ex:7.1}按哈密顿方式求解 1.17、1.20、1.21、6.16 以及 §6.3 中的例 2 和例 3。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:7.2}按哈密顿方式求解 3.2--3.14 题。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:7.3}按哈密顿方式研究有心力问题。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:7.4}按哈密顿方式研究对称刚体的定点运动。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:7.5}质点在势力场中运动，力场具有轴对称性。写出质点的哈密顿函数并说明其物理意义。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:7.6}根据专著中的电动力学观点，研究给定有心力作用下质点的定义势能、拉格朗日函数及哈密顿函数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:7.7}验算教材 §7.4 的例 1 和例 2 所给出的几个泊松括号。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:7.8}质量为 $m$ 的质点在二维简谐势 $V=kr^2/2$ 中运动，验证给定的哈密顿函数和守恒量关系。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:7.9}质量为 $m$ 的质点在引力势场 $V=-k/r$ 中运动，写出系统的哈密顿函数。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:7.1}按哈密顿方式求解 1.17、1.20、1.21、6.16 以及 §6.3 中的例 2 和例 3。\end{exercise}\begin{solution}
+本题的要点是先把约束消去，再作勒让德变换。下面各小题都取一组独立广义坐标，直接写出相应的哈密顿函数；由正则方程得到的运动方程与原题结果一致。
+
+\textbf{(1) 习题 1.17。} 设棱柱质量为 $M$，水平位移 $X$ 向右为正；令 $q$ 为 $m_1$ 沿左斜面向上（因而 $m_2$ 沿右斜面向下）的位移。记
+\[
+ A=M+m_1+m_2,\quad B=m_1\cos\alpha+m_2\cos\beta,\quad
+ C=m_1+m_2,\quad D=m_1\sin\alpha-m_2\sin\beta,
+\]
+以及 $\Delta=AC-B^2$。约束已经由 $q$ 自动满足，故
+\[
+ L=\frac12A\dot X^2+B\dot X\dot q+\frac12C\dot q^2-Dgq.
+\]
+正则动量
+\[
+ P=A\dot X+B\dot q,\qquad p=B\dot X+C\dot q
+\]
+给出
+\[
+ \boxed{H=\frac{CP^2-2BPp+Ap^2}{2\Delta}+Dgq}.
+\]
+于是 $\dot P=0,\ \dot p=-Dg$。再由速度--动量关系求导，得到
+\[
+ \boxed{\ddot X=\frac{BDg}{\Delta}},\qquad
+ \boxed{\ddot q=-\frac{ADg}{\Delta}}.
+\]
+这正是原书 1.17 的两个加速度：当 $D>0$ 时棱柱向右，而 $m_1$ 沿左斜面向下；若 $D<0$，方向同时反转。
+
+\textbf{(2) 习题 1.20。} 取 $x$ 轴竖直向下，$x_1,x_2$ 为两质点相对上端固定点的位置，两个弹簧的原长和劲度分别为 $(l_1,k_1)$、$(l_2,k_2)$。则
+\[
+ H=\frac{p_1^2}{2m_1}+\frac{p_2^2}{2m_2}
+ +\frac{k_1}{2}(x_1-l_1)^2
+ +\frac{k_2}{2}(x_2-x_1-l_2)^2-m_1gx_1-m_2gx_2.
+\]
+哈密顿方程等价于
+\[
+ \begin{aligned}
+ m_1\ddot x_1&=-k_1(x_1-l_1)+k_2(x_2-x_1-l_2)+m_1g,\\
+ m_2\ddot x_2&=-k_2(x_2-x_1-l_2)+m_2g.
+ \end{aligned}
+\]
+平衡位置为
+\[
+ x_{1e}=l_1+\frac{(m_1+m_2)g}{k_1},\qquad
+ x_{2e}=x_{1e}+l_2+\frac{m_2g}{k_2}.
+\]
+令 $\xi_i=x_i-x_{ie}$，简正频率由
+\[
+ m_1m_2\omega^4-\{m_2k_1+(m_1+m_2)k_2\}\omega^2+k_1k_2=0
+\]
+确定，即
+\[
+ \omega_{1,2}^2=
+ \frac{m_2k_1+(m_1+m_2)k_2
+ \mp\sqrt{[m_2k_1+(m_1+m_2)k_2]^2-4m_1m_2k_1k_2}}
+ {2m_1m_2}.
+\]
+相应模态振幅满足
+\[
+ (k_1+k_2-m_1\omega_i^2)A_i-k_2B_i=0.
+\]
+故 $x_1,x_2$ 是这两个简正振动加上述静态伸长的叠加，与附录答案一致。
+
+\textbf{(3) 习题 1.21。} 以质点向上的位移 $x$ 为坐标，原点取弹簧无伸缩时质点所在位置。绳长约束已消去，
+\[
+ \boxed{H=\frac{p^2}{2m}+\frac12kx^2+mgx}.
+\]
+故 $\dot x=p/m,\ \dot p=-kx-mg$，即
+\[
+ \ddot x+\frac{k}{m}x=-g,
+\]
+所以
+\[
+ \boxed{x=C_1\cos\!\left(\sqrt{k/m}\,t+C_2\right)-\frac{mg}{k}}.
+\]
+
+\textbf{(4) 习题 6.16。} 令轮轴质心向下位移为 $y$，总平动质量记作 $\mu=M+m$，轮轴对自身轴的转动惯量为 $I$。无滑动放绳约束为 $\dot y=r\dot\varphi$，故
+\[
+ H=\frac{p_y^2}{2(\mu+I/r^2)}-\mu gy,
+ \qquad
+ \ddot y=\frac{\mu g}{\mu+I/r^2}.
+\]
+按教材图示轮、轴的惯量相加，
+\[
+ I=\frac12\{MR^2+(M+m)r^2\},
+\]
+因而
+\[
+ \boxed{a=\frac{2g}{3+MR^2/[(M+m)r^2]}}.
+\]
+若轴的突出部分很短，其质量和相应惯量可略去，则 $\mu\simeq M,\ I\simeq MR^2/2$，于是
+\[
+ \boxed{a=\frac{2g}{2+R^2/r^2}},
+\]
+也与原书答案相同。
+
+\textbf{(5) §6.3 例 2。} 设大、小实心圆柱的质量、半径分别为 $(m_1,R_1)$、$(m_2,R_2)$，令 $a=R_1+R_2$，以小柱质心横坐标 $x$ 和两柱心连线偏离竖直方向的角 $\theta$ 为独立坐标。消去两个无滑动约束后，动能可写成
+\[
+ T=\frac12A\dot x^2+B(\theta)\dot x\dot\theta+rac12C(\theta)\dot\theta^2,
+\]
+其中
+\[
+ \begin{aligned}
+ A&=\frac32(m_1+m_2),\\
+ B&=-\frac a2\{m_2+(3m_1+m_2)\cos\theta\},\\
+ C&=a^2\!\left[\frac32m_1\cos^2\theta+m_2\sin^2\theta
+ +\frac12m_2(1+\cos\theta)^2\right].
+ \end{aligned}
+\]
+势能为 $V=m_2ga\cos\theta$。记 $D=AC-B^2$，则
+\[
+ \boxed{H=\frac{Cp_x^2-2Bp_xp_\theta+Ap_\theta^2}{2D}+m_2ga\cos\theta}.
+\]
+$x$ 是循环坐标。系统从静止释放时 $p_x=0$，所以
+\[
+ \dot x=\frac{a\{m_2+(3m_1+m_2)\cos\theta\}}{3(m_1+m_2)}\dot\theta.
+\]
+取 $x=0,\theta=0$ 为初态，积分得
+\[
+ \boxed{x=\frac{a}{3(m_1+m_2)}
+ [m_2\theta+(3m_1+m_2)\sin\theta]},\qquad
+ \boxed{y=a\cos\theta},
+\]
+即教材例 2 的结论。
+
+\textbf{(6) §6.3 例 3。} 球壳质量、半径为 $M,R$，内置均质棒质量 $m$、长度 $2R\sin\alpha$。令球心横坐标为 $X$，棒与水平线夹角为 $\theta$。棒质心到球心的距离恒为 $R\cos\alpha$。无滑动滚动约束消去球壳自转后
+\[
+ T=\frac12A\dot X^2+B(\theta)\dot X\dot\theta+rac12C\dot\theta^2,
+\]
+其中
+\[
+ A=\frac{5M+3m}{3},\quad
+ B=mR\cos\alpha\cos\theta,\quad
+ C=\frac{mR^2}{3}(\sin^2\alpha+3\cos^2\alpha),
+\]
+且（略去常数）$V=-mgR\cos\alpha\cos\theta$。于是 $D=AC-B^2$，
+\[
+ \boxed{H=\frac{CP_X^2-2BP_Xp_\theta+Ap_\theta^2}{2D}
+ -mgR\cos\alpha\cos\theta}.
+\]
+$X$ 循环；由静止初态有 $P_X=0$，从而
+\[
+ \dot X=-\frac{3mR\cos\alpha}{5M+3m}\cos\theta\,\dot\theta.
+\]
+若 $X(0)=0,\theta(0)=\theta_0$，则
+\[
+ X=\frac{3mR\cos\alpha}{5M+3m}(\sin\theta_0-\sin\theta).
+\]
+再用 $H=H(0)$ 消去 $p_\theta$，得到
+\[
+ \boxed{6g(5M+3m)(\cos\theta-\cos\theta_0)\cos\alpha
+ =R\dot\theta^2\!\left[(5M+3m)(\sin^2\alpha+3\cos^2\alpha)
+ -9m\cos^2\alpha\cos^2\theta\right]}.
+\]
+这就是 §6.3 例 3 的积分式。小振动时还得到
+\[
+ \omega^2=\frac{3(5M+3m)g\cos\alpha}
+ {R[(5M+3m)(\sin^2\alpha+3\cos^2\alpha)-9m\cos^2\alpha]},
+\]
+以及 $X\simeq-3mR\cos\alpha\,\theta_0(\cos\omega t-1)/(5M+3m)$，可作为哈密顿推导的复核。
+\end{solution}
+\begin{exercise}\label{ex:7.2}按哈密顿方式求解 3.2--3.14 题。\end{exercise}\begin{solution}
+逐题作勒让德变换。为了避免重复写同一条公式，下列各式中的 $p_i$ 均指与所列广义坐标共轭的正则动量；把 $H$ 代入 $\dot q_i=\partial H/\partial p_i,\ \dot p_i=-\partial H/\partial q_i$ 即得到原题的拉格朗日方程。
+
+\textbf{3.2 旋转圆环上的质点。} 令 $\theta$ 自圆环最低点量起，
+\[
+ \boxed{H=\frac{p_\theta^2}{2mR^2}
+ -\frac12mR^2\omega_0^2\sin^2\theta-mgR\cos\theta}.
+\]
+于是
+\[
+ R\ddot\theta=R\omega_0^2\sin\theta\cos\theta-g\sin\theta.
+\]
+若质点从最低点以“恰能到达最高点”的初速出发，则能量等于 $mgR$，故
+\[
+ \dot\theta=2\cos\frac\theta2
+ \sqrt{\frac gR+\omega_0^2\sin^2\frac\theta2}.
+\]
+从最低点到侧点 $B$（$\theta=\pi/2$）所需时间为
+\[
+ \boxed{t=\sqrt{\frac{R}{\omega_0^2R+g}}
+ \ln\!\left[\sqrt{\frac{\omega_0^2R+2g}{g}}
+ +\sqrt{\frac{\omega_0^2R+g}{g}}\right]}.
+\]
+平衡条件为 $\sin\theta(\omega_0^2R\cos\theta-g)=0$。若 $\omega_0<\sqrt{g/R}$，最低点稳定，
+$\Omega=\sqrt{(g-\omega_0^2R)/R}$；若 $\omega_0>\sqrt{g/R}$，稳定位置满足
+$\cos\theta_e=g/(\omega_0^2R)$，且
+\[
+ \Omega=\sqrt{\omega_0^2-\frac{g^2}{\omega_0^2R^2}}.
+\]
+故临界角速度为 $\boxed{\omega_c=\sqrt{g/R}}$。
+
+\textbf{3.3 均质链。} 设线密度为 $\lambda$，垂下长度为 $x$。不可伸长性使整条链的速率均为 $\dot x$，
+\[
+ \boxed{H=\frac{p_x^2}{2\lambda l}-\frac12\lambda gx^2}.
+\]
+初态 $x=l/2,\dot x=0$。由能量守恒，在 $x=l$ 时
+\[
+ \frac12\lambda l v^2-\frac12\lambda gl^2=-\frac18\lambda gl^2,
+\]
+故
+\[
+ \boxed{v=\frac{\sqrt{3gl}}{2}},
+\]
+与附录的排印结果一致。
+
+\textbf{3.4 光滑面上倾倒的均质杆。} 杆长 $2l$，令质心横坐标为 $X$，杆与水平面夹角为 $\theta$。下端的竖直约束给质心高度 $l\sin\theta$，于是
+\[
+ \boxed{H=\frac{P_X^2}{2m}
+ +\frac{3p_\theta^2}{2ml^2(1+3\cos^2\theta)}+mgl\sin\theta}.
+\]
+$P_X$ 守恒；由静止释放知 $P_X=0$。若初始角为 $\alpha$，能量积分给
+\[
+ \boxed{\dot\theta^2=
+ \frac{6g(\sin\alpha-\sin\theta)}{l(1+3\cos^2\theta)}},
+\qquad \dot X=0,
+\]
+且质心竖直速度为 $l\dot\theta\cos\theta$。
+
+\textbf{3.5 可转圆环与滑动质点。} 令 $\theta$ 为质点从环顶沿环量下的角，$\phi$ 为环绕竖直轴的方位角，环对该轴的惯量为 $I$。有
+\[
+ \boxed{H=\frac{p_\theta^2}{2mR^2}
+ +\frac{p_\phi^2}{2(I+mR^2\sin^2\theta)}+mgR\cos\theta}.
+\]
+$\phi$ 循环，故 $p_\phi=I\omega_0$。从顶点静止释放质点，在侧点 $B$，
+\[
+ \boxed{\dot\phi_B=\frac{I\omega_0}{I+mR^2}},\qquad
+ \boxed{v_{\rm rel,B}=\sqrt{2Rg+\frac{I\omega_0^2R^2}{I+mR^2}}}.
+\]
+在底点 $C$，$\sin\theta=0$，故 $\dot\phi_C=\omega_0$，并由能量守恒
+\[
+ \boxed{v_{\rm rel,C}=2\sqrt{Rg}}.
+\]
+
+\textbf{3.6 圆柱在圆柱形槽内无滑动滚动。} 令 $a=R-r$，$\varphi$ 为柱心相对槽底的角位移。实心柱 $I=mr^2/2$，无滑动给自转角速度 $a\dot\varphi/r$，于是
+\[
+ \boxed{H=\frac{p_\varphi^2}{3ma^2}+mga(1-\cos\varphi)}.
+\]
+小角度下
+\[
+ \ddot\varphi+\frac{2g}{3a}\varphi=0,
+\]
+故
+\[
+ \boxed{T=2\pi\sqrt{\frac{3(R-r)}{2g}}
+ =\pi\sqrt{\frac{6(R-r)}g}}.
+\]
+
+\textbf{3.7 球坐标中的质点。} 对一般势能 $V(r,\theta,\varphi)$，
+\[
+ \boxed{H=\frac{p_r^2}{2m}+\frac{p_\theta^2}{2mr^2}
+ +\frac{p_\varphi^2}{2mr^2\sin^2\theta}+V}.
+\]
+由正则方程消去动量，得到球坐标三个物理分量
+\[
+ \begin{aligned}
+ F_r&=m(\ddot r-r\dot\theta^2-r\dot\varphi^2\sin^2\theta),\\
+ F_\theta&=m(r\ddot\theta+2\dot r\dot\theta-r\dot\varphi^2\sin\theta\cos\theta),\\
+ F_\varphi&=m(r\sin\theta\,\ddot\varphi+2\dot r\sin\theta\,\dot\varphi
+ +2r\cos\theta\,\dot\theta\dot\varphi).
+ \end{aligned}
+\]
+这与直接作矢量分解所得运动方程相同。
+
+\textbf{3.8 圆环与滑动弦杆。} 记圆环内通过悬点 $O$ 的直径与竖直方向夹角为 $\theta$，棒质心到环心连线与竖直方向夹角为 $\varphi$，并令
+$h=\sqrt{R^2-l^2/4}$。消去端点在环上的几何约束后
+\[
+ T=\frac12A\dot\theta^2+B\dot\theta\dot\varphi+rac12C\dot\varphi^2,
+\]
+其中
+\[
+ A=(2M+m)R^2,\quad B=mRh\cos(\theta-\varphi),\quad
+ C=m\left(h^2+\frac{l^2}{12}\right).
+\]
+势能（以最低位置为基准只差常数）可取
+\[
+ V=-(M+m)gR\cos\theta-mgh\cos\varphi.
+\]
+因此，若 $D=AC-B^2$，
+\[
+ \boxed{H=\frac{Cp_\theta^2-2Bp_\theta p_\varphi+Ap_\varphi^2}{2D}+V}.
+\]
+正则方程化回速度形式即
+\[
+ \begin{aligned}
+ &(2M+m)R^2\ddot\theta+mRh\ddot\varphi\cos(\theta-\varphi)
+ +mRh\dot\varphi^2\sin(\theta-\varphi)+(M+m)gR\sin\theta=0,\\
+ &m\left(h^2+\frac{l^2}{12}\right)\ddot\varphi
+ +mRh\ddot\theta\cos(\theta-\varphi)-mRh\dot\theta^2\sin(\theta-\varphi)
+ +mgh\sin\varphi=0,
+ \end{aligned}
+\]
+与原书答案逐项相同。
+
+\textbf{3.9 弹簧悬挂的均质杆。} 取 $x$ 轴竖直向下，原点在弹簧上端，$\theta$ 为杆与竖直方向的夹角。杆长 $L$、质量 $M$。写成二次型
+\[
+ T=\frac12\begin{pmatrix}\dot x&\dot\theta\end{pmatrix}
+ \begin{pmatrix}
+ M&-\frac12ML\sin\theta\\
+ -\frac12ML\sin\theta&\frac13ML^2
+ \end{pmatrix}
+ \binom{\dot x}{\dot\theta},
+\]
+而
+\[
+ V=\frac12k(x-l)^2-Mgx-\frac12MgL\cos\theta.
+\]
+若把上式质量矩阵记为 $\mathsf M(\theta)$，则
+\[
+ \boxed{H=\frac12(p_x,p_\theta)\mathsf M^{-1}(\theta)
+ \binom{p_x}{p_\theta}+V}.
+\]
+哈密顿方程等价于
+\[
+ \begin{aligned}
+ 2L\ddot\theta-3\ddot x\sin\theta+3g\sin\theta&=0,\\
+ 2\ddot x-L\ddot\theta\sin\theta-L\dot\theta^2\cos\theta
+ +\frac{2k}{M}(x-l)-2g&=0,
+ \end{aligned}
+\]
+即附录所列方程。
+
+\textbf{3.10 绕环上一点的竖直轴转动的圆环。} 选取沿环的角坐标 $\theta$ 后，去掉只产生全微分的速度一次项，可取等价的约化拉格朗日函数
+\[
+ L'=\frac12mR^2\dot\theta^2+mR^2\omega_0^2\cos\theta.
+\]
+于是
+\[
+ \boxed{H'=\frac{p_\theta^2}{2mR^2}-mR^2\omega_0^2\cos\theta},
+\qquad
+ \boxed{\ddot\theta+\omega_0^2\sin\theta=0}.
+\]
+$H'$ 是该约化系统的积分，而不是质点在惯性系中的机械能。
+
+\textbf{3.11 转动细杆上的质点。} 令 $q$ 为质点沿杆从 $O$ 点量起的坐标，杆以恒角速度 $\omega_0$ 在竖直面内转动。取相位使重力在杆方向的分量为 $mg\cos\omega_0t$，则
+\[
+ \boxed{H(q,p,t)=\frac{p^2}{2m}-\frac12m\omega_0^2q^2-mgq\cos\omega_0t}.
+\]
+正则方程给
+\[
+ \ddot q-\omega_0^2q=g\cos\omega_0t.
+\]
+在 $q(0)=\dot q(0)=0$ 下
+\[
+ \boxed{q(t)=\frac{g}{2\omega_0^2}
+ (\cosh\omega_0t-\cos\omega_0t)}.
+\]
+这里 $H$ 显含时间，故不守恒。
+
+\textbf{3.12 三线悬环。} 设环半径为 $R$、质量为 $M$，绕竖直轴作小角度扭转 $\phi$。三根等长悬线的几何约束使环升高
+$z\simeq R^2\phi^2/(2l)$。又 $I_z=MR^2$，故二阶近似的哈密顿函数为
+\[
+ \boxed{H=\frac{p_\phi^2}{2MR^2}+\frac{MgR^2}{2l}\phi^2}.
+\]
+所以
+\[
+ \boxed{\ddot\phi+\frac gl\phi=0},\qquad
+ \boxed{\omega=\sqrt{g/l}}.
+\]
+
+\textbf{3.13 楔块、滚柱与摆球。} 令楔块向右位移为 $x$，圆柱沿倾角为 $\alpha$ 的斜面向下位移为 $s$，摆角 $\varphi$ 自竖直向下量起。质量依次为 $M,m_1,m_2$，摆长为 $l$。圆柱无滑动后，其自转已用 $\dot s/R$ 消去。以 $q=(x,s,\varphi)^T$，动能可写成
+\[
+ T=\frac12\dot q^{\,T}\mathsf M(q)\dot q,
+\]
+其中一种与上述正方向相容的质量矩阵为
+\[
+ \mathsf M=
+ \begin{pmatrix}
+ M+m_1+m_2&(m_1+m_2)\cos\alpha&m_2l\cos\varphi\\
+ (m_1+m_2)\cos\alpha&\frac32m_1+m_2&m_2l\cos(\alpha-\varphi)\\
+ m_2l\cos\varphi&m_2l\cos(\alpha-\varphi)&m_2l^2
+ \end{pmatrix}.
+\]
+（若把 $\varphi$ 的正方向反取，矩阵中相应混合项同时变号，物理结果不变。）势能为
+\[
+ V=-(m_1+m_2)gs\sin\alpha-m_2gl\cos\varphi.
+\]
+因此哈密顿函数最紧凑地写为
+\[
+ \boxed{H=\frac12p^T\mathsf M^{-1}(q)p+V(q)}.
+\]
+这三对正则方程就是原题三个耦合运动方程。作为核对，去掉摆球 $m_2=0$ 后立即得到
+\[
+ \boxed{\ddot x=-\frac{2m_1g\sin\alpha\cos\alpha}
+ {3(M+m_1)-2m_1\cos^2\alpha}},\qquad
+ \boxed{\ddot s=\frac{2(M+m_1)g\sin\alpha}
+ {3(M+m_1)-2m_1\cos^2\alpha}},
+\]
+大小与原书 3.13 的结果一致；$x$ 的符号只反映这里“向右为正”的约定。
+
+\textbf{3.14 球摆。} 取杆长为 $l$，$\theta$ 自竖直向下量起，$\varphi$ 为方位角，
+\[
+ \boxed{H=\frac{p_\theta^2}{2ml^2}
+ +\frac{p_\varphi^2}{2ml^2\sin^2\theta}+mgl(1-\cos\theta)}.
+\]
+$\varphi$ 循环，所以 $p_\varphi=J_z$ 守恒；$H=E$ 也守恒。因而
+\[
+ \dot\theta^2=\frac{2}{ml^2}[E-mgl(1-\cos\theta)]
+ -\frac{J_z^2}{m^2l^4\sin^2\theta},\qquad
+ \dot\varphi=\frac{J_z}{ml^2\sin^2\theta}.
+\]
+于是运动由两个一维积分给出：
+\[
+ t-t_0=\int_{\theta_0}^{\theta}
+ \frac{d\vartheta}{\sqrt{\frac{2}{ml^2}[E-mgl(1-\cos\vartheta)]
+ -\frac{J_z^2}{m^2l^4\sin^2\vartheta}}},
+\]
+并将 $d\varphi/d\theta=\dot\varphi/\dot\theta$ 再积分即可得到轨道。一般情形为椭圆积分；转折角由根号内表达式等于零确定。
+\end{solution}
+\begin{exercise}\label{ex:7.3}按哈密顿方式研究有心力问题。\end{exercise}\begin{solution}
+有心力运动始终位于由初始位置矢量和速度矢量张成的平面内。取平面极坐标 $(r,\varphi)$，势能记为 $V(r)$，则
+\[
+ L=\frac m2(\dot r^2+r^2\dot\varphi^2)-V(r),
+\]
+所以
+\[
+ p_r=m\dot r,\qquad p_\varphi=mr^2\dot\varphi.
+\]
+勒让德变换给出
+\[
+ \boxed{H(r,\varphi,p_r,p_\varphi)
+ =\frac{p_r^2}{2m}+\frac{p_\varphi^2}{2mr^2}+V(r)}.
+\]
+哈密顿正则方程为
+\[
+ \dot r=\frac{p_r}{m},\qquad
+ \dot\varphi=\frac{p_\varphi}{mr^2},\qquad
+ \dot p_r=\frac{p_\varphi^2}{mr^3}-V'(r),\qquad
+ \dot p_\varphi=0.
+\]
+因此
+\[
+ p_\varphi=J
+\]
+就是角动量，而 $H=E$ 是总能量。径向运动等价于一维有效势问题
+\[
+ E=\frac{p_r^2}{2m}+V_{\rm eff}(r),\qquad
+ V_{\rm eff}(r)=V(r)+\frac{J^2}{2mr^2}.
+\]
+消去时间即可得到轨道积分
+\[
+ \boxed{\varphi-\varphi_0=
+ \int_{r_0}^{r}\frac{J\,d\rho}
+ {\rho^2\sqrt{2m[E-V(\rho)]-J^2/\rho^2}}},
+\]
+积分号前的正负号按径向运动方向选取。转折点由 $E=V_{\rm eff}$ 决定；圆轨道还需
+$V_{\rm eff}'(r_0)=0$，其稳定性由 $V_{\rm eff}''(r_0)$ 的正负判定。这就是有心力问题的哈密顿形式。
+\end{solution}
+\begin{exercise}\label{ex:7.4}按哈密顿方式研究对称刚体的定点运动。\end{exercise}\begin{solution}
+取欧拉角 $(\varphi,\theta,\psi)$ 描述对称重刚体，$I_1=I_2=I$，$I_3$ 为对称轴转动惯量，质心到定点的距离为 $h$。令 $\theta$ 为对称轴与竖直向上方向的夹角，则
+\[
+ L=\frac I2(\dot\theta^2+\dot\varphi^2\sin^2\theta)
+ +\frac{I_3}{2}(\dot\psi+\dot\varphi\cos\theta)^2-mgh\cos\theta.
+\]
+三个正则动量为
+\[
+ p_\theta=I\dot\theta,\qquad
+ p_\psi=I_3(\dot\psi+\dot\varphi\cos\theta),
+\]
+\[
+ p_\varphi=I\dot\varphi\sin^2\theta+p_\psi\cos\theta.
+\]
+解出速度并作勒让德变换，得到
+\[
+ \boxed{H=\frac{p_\theta^2}{2I}
+ +\frac{(p_\varphi-p_\psi\cos\theta)^2}{2I\sin^2\theta}
+ +\frac{p_\psi^2}{2I_3}+mgh\cos\theta}.
+\]
+$\varphi,\psi$ 都是循环坐标，故
+\[
+ p_\varphi=\text{常数},\qquad p_\psi=\text{常数},
+\]
+分别对应竖直方向角动量及沿刚体对称轴的角动量。其余正则方程给出
+\[
+ \dot\theta=\frac{p_\theta}{I},\qquad
+ \dot\varphi=\frac{p_\varphi-p_\psi\cos\theta}{I\sin^2\theta},
+\]
+\[
+ \dot\psi=\frac{p_\psi}{I_3}-
+ \frac{(p_\varphi-p_\psi\cos\theta)\cos\theta}{I\sin^2\theta}.
+\]
+最后用 $H=E$ 把章动化为一维问题：
+\[
+ \frac I2\dot\theta^2+
+ \frac{(p_\varphi-p_\psi\cos\theta)^2}{2I\sin^2\theta}
+ +mgh\cos\theta
+ =E-\frac{p_\psi^2}{2I_3}.
+\]
+因此先由这个积分求 $\theta(t)$，再积分上面的 $\dot\varphi,\dot\psi$，即可得到进动、自转和章动。若改以竖直向下为 $\theta=0$，只需作 $\theta\mapsto\pi-\theta$，物理内容不变。
+\end{solution}
+\begin{exercise}\label{ex:7.5}质点在势力场中运动，力场具有轴对称性。写出质点的哈密顿函数并说明其物理意义。\end{exercise}\begin{solution}
+设转动系相对于惯性系以恒角速度
+$\boldsymbol\omega=\omega\,\mathbf e_z$ 转动，转动系坐标记为
+$\mathbf r'=(x',y',z')$。惯性系速度为
+\[
+ \mathbf v=\dot{\mathbf r}'+\boldsymbol\omega\times\mathbf r'.
+\]
+因势场绕 $z$ 轴对称，$V=V(\rho,z')$，$\rho=\sqrt{x'^2+y'^2}$。故
+\[
+ L=\frac m2\left|\dot{\mathbf r}'+\boldsymbol\omega\times\mathbf r'\right|^2-V.
+\]
+正则动量
+\[
+ \mathbf p'=\frac{\partial L}{\partial\dot{\mathbf r}'}
+ =m(\dot{\mathbf r}'+\boldsymbol\omega\times\mathbf r')
+\]
+恰等于惯性速度乘以 $m$，但以转动轴基矢表示。作勒让德变换得
+\[
+ \boxed{H=\frac{p_x'^2+p_y'^2+p_z'^2}{2m}
+ -\omega(x'p_y'-y'p_x')+V(\rho,z')}.
+\]
+即
+\[
+ H=E-\omega L_z.
+\]
+由于势场的轴对称性与 $\omega$ 的恒定性使这个 $H$ 不显含时间，所以
+\[
+ \boxed{\dot H=0}.
+\]
+若改用转动系相对速度表示，则
+\[
+ \boxed{H=\frac m2(\dot x'^2+\dot y'^2+\dot z'^2)
+ -\frac12m\omega^2(x'^2+y'^2)+V(\rho,z')}.
+\]
+第一项是相对运动动能，第二项可视为离心势能。因此 $H$ 是转动系中的 Jacobi 型积分；它守恒，但一般不等于惯性系中的机械能 $E$。这也解释了附录答案中特别强调的“$H$ 守恒但不是机械能”。
+\end{solution}
+\begin{exercise}\label{ex:7.6}根据专著中的电动力学观点，研究给定有心力作用下质点的定义势能、拉格朗日函数及哈密顿函数。\end{exercise}\begin{solution}
+以极坐标 $(\rho,\varphi)$ 描述运动。题给 Weber 型径向力为
+\[
+ F(\rho)=\frac1{\rho^2}\left(1-\frac{\dot\rho^2}{c^2}
+ +\frac{2\rho\ddot\rho}{c^2}\right).
+\]
+含速度的广义势能必须满足
+\[
+ Q_\rho=-\frac{\partial U}{\partial\rho}
+ +\frac{d}{dt}\frac{\partial U}{\partial\dot\rho}=F(\rho).
+\]
+取
+\[
+ \boxed{U(\rho,\dot\rho)=\frac1\rho+rac{\dot\rho^2}{c^2\rho}},
+\]
+直接计算即得
+\[
+ -U_\rho+\frac d{dt}U_{\dot\rho}
+ =\frac1{\rho^2}-\frac{\dot\rho^2}{c^2\rho^2}
+ +\frac{2\ddot\rho}{c^2\rho},
+\]
+正好等于题给力。于是
+\[
+ \boxed{L=\frac m2(\dot\rho^2+\rho^2\dot\varphi^2)
+ -\frac1\rho-\frac{\dot\rho^2}{c^2\rho}}.
+\]
+正则动量为
+\[
+ p_\rho=\left(m-\frac{2}{c^2\rho}\right)\dot\rho,
+ \qquad p_\varphi=m\rho^2\dot\varphi.
+\]
+在 $mc^2\rho\ne2$ 的区域可反解速度，得到
+\[
+ \boxed{H=\frac{p_\varphi^2}{2m\rho^2}
+ +\frac{c^2\rho\,p_\rho^2}{2(mc^2\rho-2)}+\frac1\rho}.
+\]
+这与原书答案页 467 的三个式子逐项一致。$\varphi$ 为循环坐标，故 $p_\varphi$ 守恒；$H$ 也因不显含时间而守恒。$mc^2\rho=2$ 时速度--动量变换退化，不能直接使用上述哈密顿形式。
+\end{solution}
+\begin{exercise}\label{ex:7.7}验算教材 §7.4 的例 1 和例 2 所给出的几个泊松括号。\end{exercise}\begin{solution}
+采用教材的泊松括号约定
+\[
+ [f,g]=\sum_i\left(\frac{\partial f}{\partial q_i}
+ \frac{\partial g}{\partial p_i}-
+ \frac{\partial f}{\partial p_i}\frac{\partial g}{\partial q_i}\right).
+\]
+
+\textbf{例 1 的式 (8)。} 令机械动量为 $\mathbf K=(K_x,K_y,K_z)$，角动量
+$\mathbf L=\mathbf r\times\mathbf K$。由基本括号
+$[x_i,K_j]=\delta_{ij}$，可直接得到
+\[
+ [L_i,K_j]=\epsilon_{ijk}K_k.
+\]
+例如
+\[
+ [L_x,K_y]=[yK_z-zK_y,K_y]=K_z,
+\]
+而
+\[
+ [K_y,L_x]=-K_z.
+\]
+循环置换即得教材式 (8) 的全部关系：
+\[
+ \begin{gathered}
+ [K_y,L_x]=[L_y,K_x]=-K_z,\qquad
+ [K_x,L_z]=[L_x,K_z]=-K_y,\\
+ [K_z,L_y]=[L_z,K_y]=-K_x,\\
+ [K_x,L_x]=[K_y,L_y]=[K_z,L_z]=0.
+ \end{gathered}
+\]
+
+\textbf{例 2 的式 (4)。} 电磁场中
+\[
+ H=\frac{(\mathbf p-e\mathbf A)^2}{2m}+e\phi,
+ \qquad
+ \mathbf v=\frac{\mathbf p-e\mathbf A}{m}.
+\]
+以 $\boldsymbol\pi=\mathbf p-e\mathbf A$ 记机械动量，则
+\[
+ [\pi_i,\pi_j]
+ =e(\partial_iA_j-\partial_jA_i)
+ =e\epsilon_{ijk}B_k.
+\]
+所以
+\[
+ \boxed{[v_y,v_z]=\frac e{m^2}B_x},\qquad
+ \boxed{[v_z,v_x]=\frac e{m^2}B_y},\qquad
+ \boxed{[v_x,v_y]=\frac e{m^2}B_z}.
+\]
+这里没有假定磁场均匀；$\mathbf B=\nabla\times\mathbf A$ 即可。两组结果都只依赖正则基本括号，因此也检验了教材例题中的符号约定。
+\end{solution}
+\begin{exercise}\label{ex:7.8}质量为 $m$ 的质点在二维简谐势 $V=kr^2/2$ 中运动，验证给定的哈密顿函数和守恒量关系。\end{exercise}\begin{solution}
+记 $\omega=\sqrt{k/m}$，泊松括号取 $[x,p_x]=[y,p_y]=1$。先写出四个量：
+\[
+ \begin{aligned}
+ S_0&=\frac{p_x^2+p_y^2}{2m}+\frac k2(x^2+y^2),\\
+ S_1&=\frac{p_x^2-p_y^2}{2m}+\frac k2(x^2-y^2),\\
+ S_2&=\frac{p_xp_y}{m}+kxy,\\
+ S_3&=\omega(xp_y-yp_x).
+ \end{aligned}
+\]
+逐项求偏导。例如
+\[
+ [S_0,S_1]
+ =kx\frac{p_x}{m}+ky\left(-\frac{p_y}{m}\right)
+ -\frac{p_x}{m}kx-rac{p_y}{m}(-ky)=0.
+\]
+其余两项同样给出
+\[
+ \boxed{[S_0,S_i]=0\quad(i=1,2,3)},
+\]
+所以 $S_1,S_2,S_3$ 都是运动积分。
+
+再直接计算三者之间的括号：
+\[
+ \begin{aligned}
+ [S_1,S_2]
+ &=2\omega^2(xp_y-yp_x)=2\omega S_3,\\
+ [S_2,S_3]&=2\omega S_1,\\
+ [S_3,S_1]&=2\omega S_2.
+ \end{aligned}
+\]
+因此
+\[
+ \boxed{[S_1,S_2]=2\omega S_3,\quad
+ [S_2,S_3]=2\omega S_1,\quad
+ [S_3,S_1]=2\omega S_2}.
+\]
+最后验证代数恒等式。令
+$A=(p_x^2/m+kx^2)$、$B=(p_y^2/m+ky^2)$，则
+$S_0=(A+B)/2$、$S_1=(A-B)/2$，所以
+\[
+ S_0^2-S_1^2=AB.
+\]
+另一方面
+\[
+ \begin{aligned}
+ S_2^2+S_3^2
+ &=\left(\frac{p_xp_y}{m}+kxy\right)^2
+ +\frac{k}{m}(xp_y-yp_x)^2\\
+ &=\left(\frac{p_x^2}{m}+kx^2\right)
+ \left(\frac{p_y^2}{m}+ky^2\right)=AB.
+ \end{aligned}
+\]
+故
+\[
+ \boxed{S_0^2=S_1^2+S_2^2+S_3^2}.
+\]
+三组泊松括号和这个二次关系均与题面要求一致。
+\end{solution}
+\begin{exercise}\label{ex:7.9}质量为 $m$ 的质点在引力势场 $V=-k/r$ 中运动，写出系统的哈密顿函数。\end{exercise}\begin{solution}
+题面在本地排版中只保留了第一句，但原书扫描页 453--454 的本题还有关于角动量和龙格--伦兹矢量的三问，下面一并完成。
+
+在轨道平面 $xy$ 内，$r=\sqrt{x^2+y^2}$，
+\[
+ \boxed{H=\frac{p_x^2+p_y^2}{2m}-\frac{k}{r}}.
+\]
+定义
+\[
+ J=xp_y-yp_x,
+\]
+以及龙格--伦兹矢量的两个分量
+\[
+ K_x=p_yJ-\frac{mkx}{r},\qquad
+ K_y=-p_xJ-\frac{mky}{r}.
+\]
+
+\textbf{(i) 守恒性。} 由
+\[
+ [J,p_x]=p_y,\quad [J,p_y]=-p_x,\quad [J,r]=0
+\]
+立即有 $[J,H]=0$。再以 $K_x$ 为例，利用乘积法则，
+\[
+ [p_yJ,H]=[p_y,H]J+p_y[J,H]
+ =-\frac{ky}{r^3}J,
+\]
+而
+\[
+ \left[\frac{x}{r},H\right]
+ =\frac1m\left(\frac{p_x}{r}-\frac{x(xp_x+yp_y)}{r^3}\right)
+ =-\frac{yJ}{mr^3}.
+\]
+两项正好相消，故
+\[
+ \boxed{[K_x,H]=0}.
+\]
+同理 $[K_y,H]=0$。因此
+\[
+ \boxed{[J,H]=[K_x,H]=[K_y,H]=0}.
+\]
+
+\textbf{(ii) 三个积分的泊松代数。} 由 $J$ 产生平面转动，
+\[
+ \boxed{[K_x,J]=-K_y},\qquad
+ \boxed{[K_y,J]=K_x}.
+\]
+对 $[K_x,K_y]$ 展开并整理，或用上述两式与 $K^2$ 恒等式求得
+\[
+ \boxed{[K_x,K_y]=-2mHJ}.
+\]
+对束缚态 $H=-|E|$，定义
+\[
+ L_1=\frac{K_x}{\sqrt{2m|E|}},\qquad
+ L_2=\frac{K_y}{\sqrt{2m|E|}},\qquad L_3=J.
+\]
+在固定能量面上
+\[
+ [L_1,L_2]=L_3,\qquad [L_2,L_3]=L_1,\qquad [L_3,L_1]=L_2,
+\]
+与三维角动量分量的泊松括号完全同型。
+
+\textbf{(iii) 二次关系。} 展开 $K_x^2+K_y^2$，用
+$p_x^2+p_y^2=2m(H+k/r)$ 以及
+\[
+ (xp_y-yp_x)^2=r^2(p_x^2+p_y^2)-(xp_x+yp_y)^2
+\]
+化简，得到经典恒等式
+\[
+ \boxed{K_x^2+K_y^2=m^2k^2+2mHJ^2}.
+\]
+在 $H=-|E|$ 时移项并除以 $2m|E|$：
+\[
+ \boxed{\frac{K_x^2}{2m|E|}+\frac{K_y^2}{2m|E|}+J^2
+ =\frac{mk^2}{2|E|}}.
+\]
+这正是原书扫描页 454 所要求证明的最后关系。
+\end{solution}

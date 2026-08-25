@@ -1160,66 +1160,468 @@ v=\sqrt{0.031}\,\mathrm{m/s}\approx0.176\,\mathrm{m/s}.
 单摆必须振幅很小才是作谐振动。如果要求不论振幅大小总是作谐振动，质点应放在什么样的曲线上？
 \end{exercise}
 \begin{solution}
+设曲线最低点为弧长原点，以沿曲线的有向弧长为 $s$，竖直向上的坐标为 $y$。重力在切线方向的分量给出
+\[
+ m\ddot s=-mg\frac{\mathrm dy}{\mathrm ds}.
+\]
+若希望任意振幅都满足同一个谐振方程
+\[
+ \ddot s+\omega^2s=0,
+\]
+就必须有
+\[
+ \frac{\mathrm dy}{\mathrm ds}=\frac{\omega^2}{g}s,
+ \qquad
+ y=\frac{\omega^2}{2g}s^2,
+\]
+其中取最低点 $s=y=0$。令
+\[
+ s=\frac{g}{\omega^2}\sin\theta,
+\]
+则
+\[
+ y=\frac{g}{4\omega^2}(1-\cos2\theta).
+\]
+又由 $\mathrm ds^2=\mathrm dx^2+\mathrm dy^2$，在一支曲线上
+\[
+ \frac{\mathrm dx}{\mathrm d\theta}
+ =\frac{g}{\omega^2}\cos^2\theta,
+\]
+积分并令最低点 $x=0$，得到
+\[
+ \boxed{
+ x=\frac{g}{4\omega^2}(2\theta+\sin2\theta),\qquad
+ y=\frac{g}{4\omega^2}(1-\cos2\theta)
+ }.
+\]
+另一支关于最低点对称。这正是尖点朝上的摆线；因此摆线具有等时性，振动角频率为 $\omega$，不需要小振幅近似。
 \end{solution}
 
 \begin{exercise}\label{ex:1.24}
 小船以初速 $v_0$ 行进，撤去动力后受与船速成正比的阻力。问速度如何变化，何时停下，停车前通过多少路程？
 \end{exercise}
 \begin{solution}
+设阻力大小为 $kv$，方向与速度相反。沿船的运动方向列 Newton 方程
+\[
+ m\frac{\mathrm dv}{\mathrm dt}=-kv,
+ \qquad v(0)=v_0,
+\]
+故
+\[
+ \boxed{v(t)=v_0e^{-(k/m)t}}.
+\]
+于是对任意有限 $t$ 都有 $v(t)>0$，理想模型中小船只是在 $t\to\infty$ 时渐近静止，并不存在有限的“停车时刻”。位移为
+\[
+ x(t)=\int_0^t v(\tau)\,\mathrm d\tau
+ =\frac{mv_0}{k}\left(1-e^{-(k/m)t}\right),
+\]
+所以停车前的极限路程为
+\[
+ \boxed{x_{\max}=\frac{mv_0}{k}}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:1.25}
 用细线悬挂 $0.1\,\mathrm{kg}$ 的球，线与竖直方向成 $\theta_0$，放手作摆动。细线最多承受 $0.2\,\mathrm{kg}$，求 $\theta_0$ 最大值。
 \end{exercise}
 \begin{solution}
+设摆长为 $l$、摆球质量为 $m=0.1\,\mathrm{kg}$。张力在最低点最大。由机械能守恒，摆球从 $\theta_0$ 处静止释放，到最低点时
+\[
+ \frac12mv^2=mgl(1-\cos\theta_0),
+ \qquad
+ v^2=2gl(1-\cos\theta_0).
+\]
+最低点的径向方程为
+\[
+ T-mg=m\frac{v^2}{l},
+\]
+故
+\[
+ T=mg\bigl(3-2\cos\theta_0\bigr).
+\]
+细线最多承受相当于 $0.2\,\mathrm{kg}$ 重物的拉力，即 $T_{\max}=0.2g=2mg$。于是
+\[
+ 3-2\cos\theta_0\le2,
+ \qquad \cos\theta_0\ge\frac12.
+\]
+因此
+\[
+ \boxed{\theta_{0,\max}=60^\circ}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:1.26}
 飞车从高度 $h$ 的 $A$ 点沿光滑轨道下滑，在 $B$ 点进入竖直圆形轨道，轨道在 $C$ 点中断，飞车作抛物线运动后在 $E$ 点重新进入圆形轨道。求适当的 $h$ 及使 $h$ 尽可能小时的 $\alpha$。
 \end{exercise}
 \begin{solution}
+按原书图，圆轨道半径为 $R$，且 $\angle COD=\angle DOE=\alpha$；以最低点 $B$ 为重力势能零点。点 $C,E$ 等高，其高度均为
+\[
+ y_C=y_E=R(1+\cos\alpha).
+\]
+设飞车离开 $C$ 时速率为 $v_C$。切线与水平线的夹角为 $\alpha$，从 $C$ 抛出后回到同一高度 $E$ 的飞行时间为
+\[
+ t=\frac{2v_C\sin\alpha}{g}.
+\]
+而 $C,E$ 的水平间距为 $2R\sin\alpha$，故
+\[
+ 2R\sin\alpha=v_C\cos\alpha\,t
+ =\frac{2v_C^2\sin\alpha\cos\alpha}{g},
+\]
+从而
+\[
+ v_C^2=\frac{gR}{\cos\alpha}.
+\]
+从 $A$ 到 $C$ 机械能守恒：
+\[
+ mgh=mgR(1+\cos\alpha)+\frac12mv_C^2.
+\]
+所以所需高度为
+\[
+ \boxed{h=R(1+\cos\alpha)+\frac{R}{2\cos\alpha}}.
+\]
+令 $c=\cos\alpha$，则 $h/R=1+c+1/(2c)$。极小条件
+\[
+ 1-\frac{1}{2c^2}=0
+\]
+给出 $c=1/\sqrt2$，即
+\[
+ \boxed{\alpha=45^\circ},\qquad
+ \boxed{h_{\min}=R(1+\sqrt2)}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:1.27}
 光滑细钢丝弯成尖点朝上的摆线，质点穿在钢丝上，求运动；若钢丝粗糙，摩擦系数为 $\mu$，再求运动。
 \end{exercise}
 \begin{solution}
+原书给出的摆线参数式为
+\[
+ x=a(\theta+\sin\theta),\qquad
+ y=a(1-\cos\theta),
+\]
+取最低点为 $\theta=0$，尖点为 $\theta=\pi$。先讨论光滑情形。由
+\[
+ \frac{\mathrm ds}{\mathrm d\theta}
+ =\sqrt{\left(\frac{\mathrm dx}{\mathrm d\theta}\right)^2+
+        \left(\frac{\mathrm dy}{\mathrm d\theta}\right)^2}
+ =2a\cos\frac\theta2
+\]
+可得从最低点量起的弧长
+\[
+ s=4a\sin\frac\theta2.
+\]
+重力的切向分量为
+\[
+ m\ddot s=-mg\frac{\mathrm dy}{\mathrm ds}
+ =-mg\sin\frac\theta2=-\frac{mg}{4a}s.
+\]
+故
+\[
+ \boxed{\ddot s+\frac{g}{4a}s=0},\qquad
+ \boxed{\omega=\sqrt{\frac{g}{4a}}}.
+\]
+因此即使振幅不小，质点仍作严格的谐振动，这就是摆线的等时性。
+
+若钢丝粗糙，则干摩擦破坏等时性，运动必须按速度方向分段处理。以质点从尖点 $\theta=\pi$ 向 $\theta$ 减小方向运动为例，曲率半径
+\[
+ \rho=4a\cos\frac\theta2,
+\]
+法向力大小为
+\[
+ N=m\left(g\cos\frac\theta2+\frac{v^2}{\rho}\right).
+\]
+沿运动方向列方程，并用
+\[
+ v=-2a\cos\frac\theta2\,\dot\theta
+\]
+消去时间。令 $u=v^2$，得到一阶方程
+\[
+ \frac{\mathrm du}{\mathrm d\theta}-\mu u
+ =2ag\{\mu(1+\cos\theta)-\sin\theta\}.
+\]
+其通解为
+\[
+ u=C e^{\mu\theta}
+ +2ag\left[
+ \frac{2\mu\sin\theta+(1-\mu^2)\cos\theta}{1+\mu^2}-1
+ \right].
+\]
+若按原书答案取质点从尖点 $\theta=\pi$ 出发，并给一个趋于零的初速度使其向下运动，则 $u(\pi)=0$，所以
+\[
+ \boxed{
+ v^2=\frac{4ag}{1+\mu^2}e^{\mu\theta-\mu\pi}
+ +2ag\left[
+ \frac{2\mu\sin\theta+(1-\mu^2)\cos\theta}{1+\mu^2}-1
+ \right]
+ }.
+\]
+一旦速度反向，摩擦项也随之反号，应以转向点为新的初始点继续积分。因此粗糙钢丝上的运动不再是谐振动，振幅逐次衰减，并可能最终停住。
 \end{solution}
 
 \begin{exercise}\label{ex:1.28}
 塔顶上许多弹子以相同初速同时向四面八方散去，问任一时刻这些弹子联成怎样的曲面？
 \end{exercise}
 \begin{solution}
+忽略空气阻力。设发射点位置为 $\mathbf r_0$，所有弹子的初速度大小同为 $v_0$，但方向由单位矢量 $\mathbf n$ 任意取值。任一弹子的运动为
+\[
+ \mathbf r(t)=\mathbf r_0+v_0t\,\mathbf n+\frac12\mathbf g\,t^2,
+ \qquad |\mathbf n|=1,
+\]
+其中 $\mathbf g$ 竖直向下。于是
+\[
+ \left|\mathbf r-\left(\mathbf r_0+\frac12\mathbf g\,t^2\right)\right|
+ =v_0t.
+\]
+所以在给定时刻 $t$，所有弹子位于同一个球面上：
+\[
+ \boxed{\text{球心以加速度 }g\text{ 自由下落，球面半径为 }v_0t}.
+\]
+该结论只描述尚未与地面或其他物体碰撞的理想抛体。
 \end{solution}
 
 \begin{exercise}\label{ex:1.29}
 以加速度 $a_0$ 行驶的车厢中有一单摆，手扶摆绳使其竖直向下，放手后求摆的运动，已知 $a_0\ll g$。
 \end{exercise}
 \begin{solution}
+在随车厢平动的非惯性系中，除重力外还要加上大小为 $ma_0$、方向与车厢加速度相反的惯性力。等效重力大小为
+\[
+ G=\sqrt{g^2+a_0^2},
+\]
+其方向相对竖直向后偏转
+\[
+ \beta=\arctan\frac{a_0}{g}.
+\]
+取摆绳相对竖直向下、朝车厢加速方向的偏角为 $\theta$，则精确方程可写成
+\[
+ \ddot\theta+\frac{G}{l}\sin(\theta+\beta)=0.
+\]
+因 $a_0\ll g$，有 $\beta\ll1$。令 $q=\theta+\beta$，在等效平衡方向附近线性化：
+\[
+ \ddot q+\frac{G}{l}q=0.
+\]
+释放时摆绳竖直，故 $\theta(0)=0$、$\dot\theta(0)=0$，即 $q(0)=\beta$、$\dot q(0)=0$。于是
+\[
+ \boxed{
+ \theta(t)=\arctan\frac{a_0}{g}
+ \left[
+ \cos\left(\sqrt{\frac{\sqrt{g^2+a_0^2}}{l}}\,t\right)-1
+ \right]
+ }.
+\]
+其负号方向表示摆球向车厢加速度的反方向偏转。若只保留 $a_0/g$ 的最低阶，
+\[
+ \theta(t)\simeq\frac{a_0}{g}
+ \left(\cos\sqrt{\frac gl}\,t-1\right).
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:1.30}
 电梯内桌面上有质量 $m_1$ 的物体，系在绳的一端，绳绕过轻滑轮悬挂质量 $m_2$ 的物体；桌面光滑，电梯以加速度 $a_0$ 上升。求加速度和绳张力。
 \end{exercise}
 \begin{solution}
+原书扫描题面给出了桌面与 $m_1$ 间的摩擦系数 $\mu$；本题当前转录的“桌面光滑”相当于最后令 $\mu=0$。先按原书完整条件求解。
+
+在随电梯上升的非惯性系中，等效重力加速度为
+\[
+ g_*=g+a_0
+\]
+并竖直向下。取 $m_2$ 向下、$m_1$ 向滑轮方向为正，并假定此时确实在滑动，则
+\[
+ \begin{aligned}
+ m_1a&=T-\mu m_1g_*,\\
+ m_2a&=m_2g_*-T.
+ \end{aligned}
+\]
+两式相加得
+\[
+ \boxed{
+ a=\frac{(m_2-\mu m_1)(g+a_0)}{m_1+m_2}
+ }.
+\]
+代回任一方程，绳张力为
+\[
+ \boxed{
+ T=\frac{m_1m_2(1+\mu)(g+a_0)}{m_1+m_2}
+ }.
+\]
+若严格采用当前转录的光滑桌面条件，只需令 $\mu=0$：
+\[
+ a=\frac{(m_2-m_1)(g+a_0)}{m_1+m_2},\qquad
+ T=\frac{2m_1m_2(g+a_0)}{m_1+m_2}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:1.31}
 等腰直角三角形 $ABC$ 的直角顶点在 $C$，三角形绕另一顶点 $A$ 以角速度 $\omega$ 转动。质点 $M$ 以不变的相对速度沿 $BC$ 运动，求其绝对速度和绝对加速度。
 \end{exercise}
 \begin{solution}
+按原书完整条件，$BC=l$，并且三角形转一周的时间内质点恰从 $B$ 匀速走到 $C$。因此相对三角形的速度大小为
+\[
+ u=\frac{l}{2\pi/\omega}=\frac{\omega l}{2\pi}.
+\]
+在 $B$ 点取 $x$ 轴沿 $BC$ 指向 $C$，$y$ 轴垂直于 $BC$。绝对速度由牵连速度与相对速度相加：
+\[
+ \mathbf v=\boldsymbol\omega\times\mathbf r_B+u\mathbf e_x.
+\]
+由于等腰直角三角形的两直角边均为 $l$，点 $B$ 绕 $A$ 转动产生的速度在 $BC$ 方向和垂直 $BC$ 方向的分量大小都为 $\omega l$。故在出发瞬间
+\[
+ \boxed{
+ v_{\parallel}=\omega l\left(1+\frac{1}{2\pi}\right),
+ \qquad |v_{\perp}|=\omega l
+ }.
+\]
+
+角速度恒定且相对速度恒定，所以
+\[
+ \mathbf a=oldsymbol\omega\times
+ (\boldsymbol\omega\times\mathbf r_B)
+ +2\boldsymbol\omega\times(u\mathbf e_x).
+\]
+第一项是牵连向心加速度，第二项是 Coriolis 加速度。分解到同一组轴上得到
+\[
+ \boxed{a_{\parallel}=\omega^2l},
+\]
+而垂直于 $BC$ 的分量为
+\[
+ \boxed{
+ a_{\perp}=\omega^2l\left(1\pm\frac1\pi\right)
+ }.
+\]
+这里正负号由三角形转向以及 $y$ 轴正方向的选取决定；Coriolis 项的大小恒为 $2\omega u=\omega^2l/\pi$。
 \end{solution}
 
 \begin{exercise}\label{ex:1.32}
 炮弹沿水平射道飞行，速度 $v_0=900\,\mathrm{m/s}$，射击处纬度 $60^\circ$，目标在 $18\,\mathrm{km}$ 外，求地球自转引起的偏差。
 \end{exercise}
 \begin{solution}
+把弹道近似为水平直线，并只保留地球自转角速度 $\Omega$ 的一阶效应。飞行时间为
+\[
+ t=\frac{L}{v_0}=\frac{1.8\times10^4}{900}=20\,\mathrm s.
+\]
+取当地东、北、上为 $(x,y,z)$ 轴，纬度为 $\varphi$，则
+\[
+ \boldsymbol\Omega=(0,\Omega\cos\varphi,\Omega\sin\varphi).
+\]
+在地球坐标系中的 Coriolis 加速度为
+\[
+ \mathbf a_C=-2\boldsymbol\Omega\times\mathbf v.
+\]
+对水平速度而言，它在弹道水平右侧方向的分量大小为
+\[
+ a_R=2\Omega v_0\sin\varphi,
+\]
+故水平侧偏
+\[
+ \Delta_R=\frac12a_Rt^2
+ =\Omega v_0t^2\sin\varphi.
+\]
+代入 $\Omega=7.292\times10^{-5}\,\mathrm{s^{-1}}$、$\varphi=60^\circ$ 得
+\[
+ \boxed{\Delta_R=22.73\,\mathrm m}.
+\]
+北半球向弹道右侧偏，南半球相反，向左侧偏。
+
+若以 $\theta$ 表示射击方向与正东方向的有向夹角，使东向速度分量为 $v_0\cos\theta$，则 Coriolis 加速度的竖直分量为
+\[
+ a_z=2\Omega v_0\cos\varphi\cos\theta,
+\]
+所以
+\[
+ \boxed{
+ \Delta_z=\Omega v_0t^2\cos\varphi\cos\theta
+ =13.13\cos\theta\,\mathrm m
+ }.
+\]
+正号表示向上；若射击方向的东向分量为负，则该式自然给出向下偏差。
 \end{solution}
 
 \begin{exercise}\label{ex:1.33}
 直管 $AB$ 长 $l$，以角速度 $\omega_0$ 绕固定点 $O$ 在水平面内转动。管内有一点从 $A$ 出发，求质点运动、管壁作用力及离管时间。
 \end{exercise}
 \begin{solution}
+按原书图和完整题面，$OA=R_1$、$OB=R_2$ 且 $OA\perp OB$，故
+\[
+ l^2=R_1^2+R_2^2.
+\]
+质点初始时在 $A$，相对管的速度为 $v'>0$，方向指向 $B$。
+
+取随管以角速度 $\omega_0$ 转动的坐标系，原点在 $O$，$x'$ 轴平行于管并以 $A\to B$ 为正。设
+\[
+ a=\frac{R_1^2}{l},\qquad
+ b=\frac{R_2^2}{l},\qquad
+ d=\frac{R_1R_2}{l}.
+\]
+则 $A,B$ 在 $x'$ 轴上的投影坐标分别为 $-a,b$，管线到 $O$ 的垂距为 $d$。沿管方向没有真实力，Coriolis 力又垂直于管，因此
+\[
+ \ddot x'=\omega_0^2x',
+ \qquad
+ x'(0)=-a,
+ \qquad
+ \dot x'(0)=v'.
+\]
+解为
+\[
+ \boxed{
+ x'(t)=\frac12\left(\frac{v'}{\omega_0}-a\right)e^{\omega_0t}
+ -\frac12\left(\frac{v'}{\omega_0}+a\right)e^{-\omega_0t}
+ }.
+\]
+随动基矢本身以 $\omega_0$ 转动，所以这同时给出了质点在惯性系中的运动；例如可写成
+\[
+ \mathbf r(t)=x'(t)\mathbf e_{x'}(t)-d\,\mathbf e_{y'}(t),
+\]
+其中 $\mathbf e_{x'},\mathbf e_{y'}$ 随管一起转动。
+
+由
+\[
+ \dot x'=\frac{\omega_0}{2}\left[
+ \left(\frac{v'}{\omega_0}-a\right)e^{\omega_0t}
+ +\left(\frac{v'}{\omega_0}+a\right)e^{-\omega_0t}
+ \right]
+\]
+可知存在临界初速
+\[
+ v'_c=\omega_0a=\frac{\omega_0R_1^2}{l}.
+\]
+若 $v'>v'_c$，质点从 $B$ 端离管。令 $x'(t_B)=b$，得到
+\[
+ \boxed{
+ t_B=\frac1{\omega_0}
+ \ln\frac{
+ b+\sqrt{b^2+(v'/\omega_0)^2-a^2}
+ }{v'/\omega_0-a}
+ }.
+\]
+若 $0<v'<v'_c$，质点先向 $B$ 运动、随后折返并从 $A$ 端离管；由 $x'(t_A)=-a$ 得
+\[
+ \boxed{
+ t_A=\frac1{\omega_0}
+ \ln\frac{a+v'/\omega_0}{a-v'/\omega_0}
+ }.
+\]
+临界情形 $v'=v'_c$ 时
+\[
+ x'(t)=-a e^{-\omega_0t},
+\]
+质点只渐近趋向 $x'=0$，理想模型中不从任一端离管。
+
+取侧壁法线的正向使初始反力为正，则管壁对质点的有符号侧向反力为
+\[
+ N_{\perp}=m\left(\omega_0^2d+2\omega_0\dot x'\right),
+\]
+即
+\[
+ \boxed{
+ N_{\perp}=m\omega_0^2\left[
+ d+\left(\frac{v'}{\omega_0}-a\right)e^{\omega_0t}
+ +\left(\frac{v'}{\omega_0}+a\right)e^{-\omega_0t}
+ \right]
+ }.
+\]
+质点对侧壁的作用力大小相同、方向相反；若上式变号，表示接触转移到另一侧壁，实际压力取其绝对值。竖直方向没有加速度，因此质点对管底的压力为
+\[
+ \boxed{N_z=mg}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:1.34}

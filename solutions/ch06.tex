@@ -341,7 +341,47 @@ F=\frac{m\omega_0^2ab\lvert a^2-b^2\rvert}
 \]
 本书取 $a>b$ 时可去掉绝对值，正好得到附录答案。两力均在板面内并垂直于 $AB$，方向彼此相反。这里按附录口径只计匀速转动造成的动载荷；若另计重力支承反力，应再按瞬时姿态叠加。
 \end{solution}
-\begin{exercise}\label{ex:6.11}均质杆置于水平桌面上，求倒下运动和开始滑动的角度。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:6.11}均质杆置于水平桌面上，求倒下运动和开始滑动的角度。\end{exercise}\begin{solution}
+设杆长为 $l$、质量为 $m$，桌边与杆的交点为 $O$。初始时杆有 $2l/3$ 伸出桌外，故质心 $C$ 在桌外一侧，且
+\[
+OC=\frac{2l}{3}-\frac l2=\frac l6.
+\]
+在尚未滑动的阶段，杆以桌边为瞬时定轴。令杆从水平位置向下转过角 $\theta$，则
+\[
+I_O=I_C+mOC^2=\frac{ml^2}{12}+m\left(\frac l6\right)^2=\frac{ml^2}{9}.
+\]
+由机械能守恒，质心下降 $(l/6)\sin\theta$，所以
+\[
+\frac12I_O\dot\theta^2=mg\frac l6\sin\theta,
+\qquad
+\boxed{\dot\theta=\sqrt{\frac{3g}{l}\sin\theta}}.
+\]
+再对 $O$ 取矩，得
+\[
+I_O\ddot\theta=mg\frac l6\cos\theta,
+\qquad
+\ddot\theta=\frac{3g}{2l}\cos\theta.
+\]
+为判断何时开始滑动，把桌边对杆的作用力分解为沿杆的摩擦力 $f$ 与垂直于杆的支持力 $N$。以沿杆向桌外为径向正方向、沿 $\theta$ 增大方向为切向正方向，质心加速度为
+\[
+\vect a_C=-\frac l6\dot\theta^2\vect e_r+\frac l6\ddot\theta\vect e_\theta.
+\]
+沿两方向列牛顿方程并代入上式可得作用力的大小
+\[
+f=\frac32mg\sin\theta,
+\qquad
+N=\frac34mg\cos\theta.
+\]
+故静摩擦能够维持定轴转动的条件为
+\[
+\frac fN=2\tan\theta\le \mu.
+\]
+等号首次成立时杆开始沿桌边滑动，因此
+\[
+\boxed{\theta_0=\arctan\frac\mu2}.
+\]
+这也表明附录中根式对应的是 $\dot\theta$，而不是角加速度。
+\end{solution}
 \begin{exercise}\label{ex:6.12}匀质圆盘竖直站立且附有质点，求放手瞬间角加速度和不滑动条件。
 \begin{figure}[ht]
 \centering
@@ -355,10 +395,156 @@ F=\frac{m\omega_0^2ab\lvert a^2-b^2\rvert}
 \end{tikzpicture}
 \caption{习题 6.12 的圆盘与附着质点示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.13}均质棒下端在粗糙地面上倒下，求瞬时作用力及不滑动的摩擦系数。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.14}小球被水平弹射后在粗糙面上运动，求无滑滚动时间和最终能量分配。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.15}怎样敲击静止小球可使它一开始就作无滑滚动？\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设圆盘半径为 $R$，圆盘与附着质点的质量均为 $M$。放手瞬间附着质点位于圆心同高处，即它相对圆心的半径 $R/2$ 水平。若接触点不滑动，地面接触点 $P$ 可作为该瞬间的转动中心。
+
+圆盘对 $P$ 的转动惯量为
+\[
+I_{P,\text{盘}}=\frac12MR^2+MR^2=\frac32MR^2,
+\]
+而质点到 $P$ 的距离平方为 $R^2+(R/2)^2=5R^2/4$，故
+\[
+I_P=\frac32MR^2+\frac54MR^2=\frac{11}{4}MR^2.
+\]
+放手瞬间圆盘本身的重力作用线通过 $P$，对 $P$ 无力矩；只有附着质点的重力产生力矩 $MgR/2$。于是
+\[
+I_P\ddot\varphi=Mg\frac R2,
+\qquad
+\boxed{\ddot\varphi=\frac{2g}{11R}}.
+\]
+
+还需检查这一无滑动假设所需的摩擦。取滚动方向为水平正向，放手瞬间 $\omega=0$。圆心的水平加速度为 $R\ddot\varphi$；系统质心位于圆心向质点一侧 $R/4$，故其加速度分量为
+\[
+a_{Gx}=R\ddot\varphi,
+\qquad
+a_{Gy}=-\frac R4\ddot\varphi.
+\]
+对总质量 $2M$ 列平动方程：
+\[
+f=2MR\ddot\varphi=\frac{4}{11}Mg,
+\]
+以及
+\[
+N-2Mg=2M\left(-\frac R4\ddot\varphi\right)
+=-\frac1{11}Mg,
+\qquad
+N=\frac{21}{11}Mg.
+\]
+因此必须有
+\[
+|f|\le\mu N
+\quad\Longrightarrow\quad
+\boxed{\mu\ge\frac4{21}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.13}均质棒下端在粗糙地面上倒下，求瞬时作用力及不滑动的摩擦系数。\end{exercise}\begin{solution}
+设棒长为 $l$、质量为 $m$，放手时与地面夹角为 $\theta_0$。若下端在放手瞬间不滑动，则可把下端 $O$ 看成瞬时定点。均质棒关于端点的转动惯量为
+\[
+I_O=\frac13ml^2.
+\]
+重力对 $O$ 的力矩为 $mg(l/2)\cos\theta_0$，故刚放手时
+\[
+\alpha=\frac{mg(l/2)\cos\theta_0}{I_O}
+=\frac{3g}{2l}\cos\theta_0.
+\]
+此时角速度尚为零，所以质心只有切向加速度。取水平方向沿棒倒下的一侧为正、竖直向上为正，质心坐标为
+\[
+x_C=\frac l2\cos\theta,
+\qquad
+y_C=\frac l2\sin\theta.
+\]
+在 $t=0$ 处由 $\dot\theta=0$、$\ddot\theta=-\alpha$ 得
+\[
+a_{Cx}=\frac34g\sin\theta_0\cos\theta_0,
+\qquad
+a_{Cy}=-\frac34g\cos^2\theta_0.
+\]
+设地面对棒的水平摩擦力为 $F$、竖直支持力为 $N$，由质心平动方程
+\[
+F=ma_{Cx},
+\qquad N-mg=ma_{Cy},
+\]
+于是
+\[
+\boxed{F=\frac34mg\sin\theta_0\cos\theta_0},
+\qquad
+\boxed{N=mg\left(1-\frac34\cos^2\theta_0\right)}.
+\]
+要使下端不滑动，必须满足 $F\le\mu N$，因此
+\[
+\boxed{\mu\ge
+\frac{3\sin\theta_0\cos\theta_0}{4-3\cos^2\theta_0}}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.14}小球被水平弹射后在粗糙面上运动，求无滑滚动时间和最终能量分配。\end{exercise}\begin{solution}
+设均质实心小球的质量、半径分别为 $m,R$，初速度为 $v_0$，初始角速度为零。滑动阶段动摩擦力大小为 $f=\mu mg$，方向与质心速度相反，因此
+\[
+\dot v=-\mu g.
+\]
+小球关于质心的转动惯量为 $I=2mR^2/5$，摩擦力矩使其角速度增大：
+\[
+I\dot\omega=fR
+\quad\Longrightarrow\quad
+\dot\omega=\frac{5\mu g}{2R}.
+\]
+故滑动阶段
+\[
+v=v_0-\mu gt,
+\qquad
+\omega=\frac{5\mu g}{2R}t.
+\]
+当接触点相对地面的速度第一次为零，即 $v=R\omega$ 时进入无滑滚动。于是
+\[
+v_0-\mu gt=\frac52\mu gt,
+\qquad
+\boxed{t=\frac{2v_0}{7\mu g}}.
+\]
+此时
+\[
+v=\frac57v_0,
+\qquad
+\omega=\frac{5v_0}{7R}.
+\]
+以初始动能 $E_0=mv_0^2/2$ 为单位，最终平动动能为
+\[
+\frac{\frac12mv^2}{E_0}=\frac{25}{49},
+\]
+转动动能为
+\[
+\frac{\frac12I\omega^2}{E_0}=\frac{10}{49}.
+\]
+因此摩擦耗散的能量比例为
+\[
+1-\frac{25+10}{49}=\frac27.
+\]
+即
+\[
+\boxed{E_{\rm tr}:E_0=\frac{25}{49},\quad
+E_{\rm rot}:E_0=\frac{10}{49},\quad
+\Delta E:E_0=\frac27}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.15}怎样敲击静止小球可使它一开始就作无滑滚动？\end{exercise}\begin{solution}
+设均质实心小球质量为 $m$、半径为 $R$。用一个水平冲量 $J$ 敲击小球，冲量作用线距球心的竖直距离为 $b$。碰撞时间极短，可忽略重力和地面普通力在这段时间内的冲量；敲击后
+\[
+mv=J,
+\qquad
+I\omega=Jb,
+\]
+其中 $I=2mR^2/5$。
+
+若一开始便无滑滚动，必须满足 $v=R\omega$。消去 $v,\omega,J$ 得
+\[
+\frac1m=\frac{Rb}{I},
+\qquad
+b=\frac{I}{mR}=\frac{2R}{5}.
+\]
+球心距地面的高度为 $R$，所以敲击点应在球心上方 $2R/5$ 处，即距地面
+\[
+\boxed{h=R+\frac{2R}{5}=\frac75R}.
+\]
+此时平动与转动冲量恰好满足滚动约束，接触点在敲击后瞬间相对地面静止。
+\end{solution}
 \begin{exercise}\label{ex:6.16}求麦克斯韦滚摆轮轴下降阶段或上升阶段的加速度。
 \begin{figure}[ht]
 \centering
@@ -373,9 +559,107 @@ F=\frac{m\omega_0^2ab\lvert a^2-b^2\rvert}
 \end{tikzpicture}
 \caption{习题 6.16 的麦克斯韦滚摆示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.17}梯子从光滑地面和墙面滑下，求上端离开墙面的位置。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.18}粗糙半球形碗内小球从碗边滚下，求经过碗底的速度。\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设轮的质量为 $M$、轴的质量为 $m$，总质量为 $M+m$，绳绕在半径为 $r$ 的轴上。下降阶段取向下为正，设两根绳的总张力为 $T$，轮轴质心加速度为 $a$，角加速度为 $\alpha$。平动和绕质心转动方程为
+\[
+(M+m)g-T=(M+m)a,
+\qquad
+Tr=I\alpha.
+\]
+绳与轴之间无滑动，所以
+\[
+a=r\alpha.
+\]
+消去 $T,\alpha$，得到麦克斯韦滚摆的一般加速度公式
+\[
+a=\frac{g}{1+I/[(M+m)r^2]}.
+\]
+按本题轮轴的质量分配，转动惯量为
+\[
+I=\frac12\left[MR^2+(M+m)r^2\right].
+\]
+代入即得
+\[
+\boxed{a=\frac{2g}{3+\dfrac{MR^2}{(M+m)r^2}}}.
+\]
+下降时该加速度向下；上升时速度向上而加速度仍向下，因此大小相同、起减速作用。
+
+若轴伸出轮面的部分很短，其质量可以忽略，轮轴的主要转动惯量可写成 $I=MR^2/2$，总质量亦可取为 $M$。于是
+\[
+\boxed{a=\frac{2g}{2+R^2/r^2}}.
+\]
+两个结果都满足 $r$ 越小则转动惯量效应越强、平动加速度越小这一极限检查。
+\end{solution}
+\begin{exercise}\label{ex:6.17}梯子从光滑地面和墙面滑下，求上端离开墙面的位置。\end{exercise}\begin{solution}
+设均质梯长为 $l$、质量为 $m$，与地面的夹角为 $\theta$，初始角为 $\theta_0$。在上下两端都保持接触时
+\[
+x_C=\frac l2\cos\theta,
+\qquad
+y_C=\frac l2\sin\theta.
+\]
+质心平动与绕质心转动的动能相加为
+\[
+T=\frac12m\frac{l^2}{4}\dot\theta^2
+ +\frac12\frac{ml^2}{12}\dot\theta^2
+ =\frac{ml^2}{6}\dot\theta^2.
+\]
+由机械能守恒
+\[
+\frac{ml^2}{6}\dot\theta^2+mg\frac l2\sin\theta
+=mg\frac l2\sin\theta_0,
+\]
+即
+\[
+\dot\theta^2=\frac{3g}{l}(\sin\theta_0-\sin\theta).
+\]
+拉格朗日方程给出
+\[
+\ddot\theta=-\frac{3g}{2l}\cos\theta.
+\]
+墙面对上端的支持力 $N_w$ 是系统唯一的水平外力，因此
+\[
+N_w=m\ddot x_C
+=m\left[-\frac l2\cos\theta\,\dot\theta^2
+       -\frac l2\sin\theta\,\ddot\theta\right].
+\]
+上端刚离开墙面时 $N_w=0$，故
+\[
+\dot\theta^2=\frac{3g}{2l}\sin\theta.
+\]
+与能量式联立：
+\[
+\frac{3g}{l}(\sin\theta_0-\sin\theta)
+=\frac{3g}{2l}\sin\theta,
+\]
+从而
+\[
+\boxed{\sin\theta=\frac23\sin\theta_0},
+\qquad
+\boxed{\theta=\arcsin\left(\frac23\sin\theta_0\right)}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.18}粗糙半球形碗内小球从碗边滚下，求经过碗底的速度。\end{exercise}\begin{solution}
+设碗的半径为 $R$，均质实心小球的半径、质量分别为 $r,m$。小球从碗边由静止开始无滑动滚下时，球心沿半径 $R-r$ 的圆弧运动；从碗边到碗底，球心下降的高度为
+\[
+h=R-r.
+\]
+静摩擦在无滑动滚动中不做功，所以机械能守恒。实心球
+\[
+I_C=\frac25mr^2,
+\qquad v=r\omega.
+\]
+故到达碗底时
+\[
+mg(R-r)=\frac12mv^2+\frac12I_C\omega^2
+=\frac12mv^2+\frac15mv^2
+=\frac7{10}mv^2.
+\]
+因此
+\[
+\boxed{v=\sqrt{\frac{10g(R-r)}7}}.
+\]
+当 $r\to R$ 时球心几乎没有下降，所得速度趋于零；当 $r\ll R$ 时退化为常见的实心球滚下高度 $R$ 的结果。
+\end{solution}
 \begin{exercise}\label{ex:6.19}粗糙半圆柱上小球从最高点滚下，求脱离圆柱的位置。
 \begin{figure}[ht]
 \centering
@@ -391,13 +675,467 @@ F=\frac{m\omega_0^2ab\lvert a^2-b^2\rvert}
 \end{tikzpicture}
 \caption{习题 6.19 的半圆柱滚动小球示意图}
 \end{figure}
-\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.20}按拉格朗日方式求解教材 §6.3 中例 2、例 3，并求例 3 的小振动解。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.21}轮船飞轮绕水平轴转动，轮船沿曲率半径为 $R$ 的航线运动，求两轴承上的动反作用力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.22}证明对称刚体无外力矩定点运动中角动量和角速度的进动关系。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.23}对称刚体 $I_1=I_2=2I_3$，求给定夹角下的进动角速度。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.24}由欧拉动力学方程推导角动量守恒式和动能守恒式。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.25}研究对称重刚体对称轴竖直向上的定点运动并判定稳定性。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.26}利用欧拉方程证明回转仪可指示南北方向。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.27}对称重刚体稳定旋转时施加冲量，求最大章动角近似值。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.28}由式 (6.5.1) 导出指定的刚体运动方程。\end{exercise}\begin{solution}\end{solution}
+\end{exercise}\begin{solution}
+设小球质量为 $m$、半径为 $r$，半圆柱半径为 $R$，并记球心轨道半径
+\[
+\rho=R+r.
+\]
+令 $\theta$ 为球心与圆柱轴连线相对竖直向上的夹角，从最高点起向下滚动时 $\theta$ 增大。小球为均质实心球，
+\[
+I_C=\frac25mr^2.
+\]
+
+\textbf{第一阶段：无滑滚动。}
+滚动约束为 $v=r\omega$。从最高点由静止出发，静摩擦不做功，故
+\[
+mg\rho(1-\cos\theta)
+=\frac12mv^2+\frac12I_C\omega^2
+=\frac7{10}mv^2,
+\]
+所以
+\[
+v^2=\frac{10}{7}g\rho(1-\cos\theta).
+\]
+沿径向列方程，圆柱支持力为
+\[
+N=mg\cos\theta-\frac{mv^2}{\rho}
+=\frac{mg}{7}(17\cos\theta-10).
+\]
+沿切向设静摩擦力 $f$ 指向上坡方向。由
+\[
+mg\sin\theta-f=m\dot v,
+\qquad
+fr=I_C\dot\omega,
+\qquad
+\dot v=r\dot\omega,
+\]
+得到
+\[
+\dot v=\frac57g\sin\theta,
+\qquad
+f=\frac27mg\sin\theta.
+\]
+因此随着 $\theta$ 增大，维持无滑滚动所需的 $f/N$ 不断增大。设在 $\theta=\theta_1$ 处达到极限静摩擦，则
+\[
+\frac27mg\sin\theta_1
+=\mu\frac{mg}{7}(17\cos\theta_1-10),
+\]
+即
+\[
+\boxed{2\sin\theta_1+\mu(10-17\cos\theta_1)=0}.
+\]
+此后接触点开始滑动，而球仍继续转动。
+
+\textbf{第二阶段：既滑又滚。}
+滑动后摩擦力大小为 $\mu N$，方向仍沿切线向上。令
+\[
+u(\theta)=v^2.
+\]
+径向方程仍给出
+\[
+N=mg\cos\theta-\frac{m u}{\rho}.
+\]
+切向方程为
+\[
+m\frac{dv}{dt}=mg\sin\theta-\mu N.
+\]
+又因 $v=\rho\dot\theta$，有
+\[
+\frac{dv}{dt}=\frac1{2\rho}\frac{du}{d\theta}.
+\]
+于是 $u$ 满足一阶线性方程
+\[
+\frac{du}{d\theta}-2\mu u
+=2g\rho(\sin\theta-\mu\cos\theta).
+\]
+在 $\theta_1$ 处速度由第一阶段连续，故
+\[
+u_1=\frac{10}{7}g\rho(1-\cos\theta_1).
+\]
+用积分因子 $e^{-2\mu\theta}$ 积分，并在脱离点 $\theta_2$ 使用 $N=0$，即
+\[
+u(\theta_2)=g\rho\cos\theta_2,
+\]
+再利用上面的 $\theta_1$ 条件化简，得到
+\[
+\boxed{
+\cos\theta_2+2\mu\sin\theta_2
+=\left[
+\cos\theta_1+
+\frac{2(17\mu^2-1)}{21\mu}\sin\theta_1
+\right]
+ e^{2\mu(\theta_2-\theta_1)} }.
+\]
+因此小球先在 $0\le\theta\le\theta_1$ 内无滑滚动，随后在 $\theta_1<\theta<\theta_2$ 内既滑又滚，并在满足上式的 $\theta_2$ 处与圆柱脱离。两阶段方程与原书附录答案一致，且 $R,r$ 只通过 $\rho$ 出现在中间量中，最终角度关系不含尺度。
+\end{solution}
+\begin{exercise}\label{ex:6.20}按拉格朗日方式求解教材 §6.3 中例 2、例 3，并求例 3 的小振动解。\end{exercise}\begin{solution}
+先把两例的无滑动约束写成可积分的运动学关系，消去从属坐标，只保留独立广义坐标。
+
+\textbf{例 2。} 记 $A=R_1+R_2$，以小圆柱质心横坐标 $x_2$ 及两圆柱质心连线偏离竖直方向的角 $\theta$ 为广义坐标。教材图 6--16 的几何关系及两处无滑动条件给出
+\[
+\begin{gathered}
+x_1=x_2-A\sin\theta,\qquad y_2=A\cos\theta,\\
+R_1\omega_1=-\dot x_2+A\cos\theta\,\dot\theta,\\
+R_2\omega_2=-\dot x_2+A(1+\cos\theta)\dot\theta.
+\end{gathered}
+\]
+因此所有从属速度都能用 $x_2,\theta$ 及其导数表示。将这些关系代入
+\[
+T=\frac12m_1\dot x_1^2+\frac14m_1R_1^2\omega_1^2
+ +\frac12m_2(\dot x_2^2+\dot y_2^2)+\frac14m_2R_2^2\omega_2^2,
+\qquad V=m_2gA\cos\theta,
+\]
+得到只含 $x_2,\theta$ 的拉格朗日函数 $L=T-V$。其中 $x_2$ 为可遗坐标，故
+\[
+p_{x_2}=\frac{\partial L}{\partial\dot x_2}
+=\frac32(m_1+m_2)\dot x_2
+-\frac{A}{2}\bigl[m_2+(3m_1+m_2)\cos\theta\bigr]\dot\theta
+\]
+为常数。初始时两柱静止，所以 $p_{x_2}=0$，积分并用 $x_2(0)=0,\theta(0)=0$ 得
+\[
+\boxed{
+ x_2=A\frac{m_2\theta+(3m_1+m_2)\sin\theta}{3(m_1+m_2)}},
+\qquad
+\boxed{y_2=A\cos\theta}.
+\]
+这与教材例 2 用 Newton--Euler 方程所得关系一致。
+
+\textbf{例 3。} 取球壳球心横坐标 $X$ 和棒与水平面的夹角 $\theta$ 为广义坐标，记 $c=\cos\alpha,s=\sin\alpha$。球壳无滑动给出 $\omega=\dot X/R$；棒质心坐标为
+\[
+x=X+Rc\sin\theta,\qquad y=-Rc\cos\theta,
+\]
+而棒对其中点的转动惯量为 $mR^2s^2/3$。于是
+\[
+L=\frac{5M+3m}{6}\dot X^2
+ +mRc\cos\theta\,\dot X\dot\theta
+ +\frac{mR^2}{6}(3c^2+s^2)\dot\theta^2
+ +mgRc\cos\theta .
+\]
+$X$ 也是可遗坐标。由初始静止条件，
+\[
+\frac{\partial L}{\partial\dot X}=0
+\quad\Longrightarrow\quad
+\dot X=-\frac{3mRc\cos\theta}{5M+3m}\dot\theta,
+\]
+故
+\[
+X=-\frac{3mRc}{5M+3m}(\sin\theta-\sin\theta_0).
+\]
+再用能量守恒，消去 $X$ 后得到
+\[
+\boxed{
+6g(5M+3m)(\cos\theta-\cos\theta_0)c
+=R\Bigl[(5M+3m)(3c^2+s^2)-9mc^2\cos^2\theta\Bigr]\dot\theta^2 }.
+\]
+这正是教材例 3 的结果。
+
+若 $\theta_0$ 很小，则在 $\theta=0$ 附近线性化，得到
+\[
+\ddot\theta+\omega^2\theta=0,
+\qquad
+\boxed{
+\omega^2=
+\frac{3g(5M+3m)\cos\alpha}
+{(5M+3m)R(\sin^2\alpha+3\cos^2\alpha)-9mR\cos^2\alpha}}.
+\]
+由 $\theta(0)=\theta_0,\dot\theta(0)=0$，
+\[
+\boxed{\theta=\theta_0\cos\omega t},
+\qquad
+\boxed{X=-\frac{3mR\cos\alpha}{5M+3m}\theta_0(\cos\omega t-1)}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.21}轮船飞轮绕水平轴转动，轮船沿曲率半径为 $R$ 的航线运动，求两轴承上的动反作用力。\end{exercise}\begin{solution}
+设飞轮对转轴的转动惯量为 $I$，自转角速度为 $\omega$，轮船速度为 $v$。飞轮角动量沿水平转轴，大小为
+\[
+L=I\omega.
+\]
+轮船沿半径 $R$ 的航线转弯时，船体绕竖直方向的角速度为
+\[
+\Omega=\frac{v}{R}.
+\]
+因此角动量矢量虽大小不变，却以角速度 $\Omega$ 改变方向。所需力矩为
+\[
+\vect M=\vect\Omega\times\vect L,
+\qquad |M|=I\omega\frac{v}{R}.
+\]
+两轴承相距 $l$，它们的附加反作用力大小相等、方向相反，形成力偶 $Fl=M$，所以每个轴承上的动反作用力大小为
+\[
+\boxed{F=\frac{I\omega v}{Rl}}.
+\]
+两力的方向由 $\vect\Omega\times\vect L$ 的方向决定；若飞轮自转或轮船转弯方向反向，两轴承附加反力也随之互换方向。
+\end{solution}
+\begin{exercise}\label{ex:6.22}证明对称刚体无外力矩定点运动中角动量和角速度的进动关系。\end{exercise}\begin{solution}
+令对称刚体的主转动惯量为 $I_1=I_2$、$I_3$，以 $x_3$ 为对称轴。无外力矩时 Euler 方程为
+\[
+I_1\dot\omega_1+(I_3-I_1)\omega_2\omega_3=0,
+\quad
+I_1\dot\omega_2+(I_1-I_3)\omega_3\omega_1=0,
+\quad
+\dot\omega_3=0.
+\]
+故
+\[
+\omega_1=A\cos(\nu t+a),\qquad
+\omega_2=A\sin(\nu t+a),
+\qquad
+|\nu|=\Omega=\frac{|I_3-I_1|}{I_1}|\omega_3|.
+\]
+
+(i) 角动量在本体主轴系中的分量为
+\[
+L_1=I_1\omega_1,\qquad L_2=I_1\omega_2,\qquad L_3=I_3\omega_3.
+\]
+因此 $L_3$ 不变，而 $(L_1,L_2)$ 与 $(\omega_1,\omega_2)$ 有完全相同的相位，故 $\vect L$ 在本体坐标系中也以角速度
+\[
+\boxed{\Omega=\frac{|I_3-I_1|}{I_1}|\omega_3|}
+\]
+绕对称轴进动。
+
+(ii) 再取空间坐标系的 $z$ 轴沿守恒的 $\vect L$。由于
+\[
+\cos\theta=\frac{L_3}{L}=\frac{I_3\omega_3}{L}
+\]
+为常数，故 $\dot\theta=0$。Euler 角运动学关系在 $\dot\theta=0$ 时给出
+\[
+\omega_\perp=\dot\varphi\sin\theta,\qquad
+\omega_3=\dot\psi+\dot\varphi\cos\theta.
+\]
+另一方面 $L\sin\theta=I_1\omega_\perp$，所以
+\[
+\boxed{\dot\varphi=\frac{L}{I_1}
+      =\frac{I_3\omega_3}{I_1\cos\theta}},
+\]
+并且
+\[
+\dot\psi=\omega_3-\dot\varphi\cos\theta
+=\frac{I_1-I_3}{I_1}\omega_3,
+\qquad
+\boxed{|\dot\psi|=\Omega}.
+\]
+
+(iii) 在空间中，$\vect\omega$ 与刚体对称轴一起绕固定的 $\vect L$ 作规则进动，故其进动角速度就是
+\[
+\boxed{\dot\varphi=\frac{I_3\omega_3}{I_1\cos\theta}}.
+\]
+若 $\alpha$ 是 $\vect\omega$ 与 $\vect L$ 的夹角，$\beta$ 是 $\vect\omega$ 与对称轴的夹角，则
+\[
+|\vect\omega\times\vect L|
+=|I_3-I_1|\,|\omega_\perp\omega_3|.
+\]
+利用 $\sin\beta=\omega_\perp/\omega$ 及 $\cos\theta=I_3\omega_3/L$，即得
+\[
+\boxed{
+\sin\alpha=\frac{|I_3-I_1|}{I_3}\sin\beta\cos\theta }.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.23}对称刚体 $I_1=I_2=2I_3$，求给定夹角下的进动角速度。\end{exercise}\begin{solution}
+无外力矩时取空间 $z$ 轴沿守恒角动量 $\vect L$。由上一题的规则进动关系
+\[
+\dot\varphi=\frac{I_3\omega_3}{I_1\cos\theta},
+\qquad
+\omega_3=\dot\psi+\dot\varphi\cos\theta.
+\]
+题给 $I_1=2I_3$，且对称轴与 $\vect L$ 的夹角为 $\theta=60^\circ$，所以
+\[
+\dot\varphi
+=\frac{I_3\omega_3}{2I_3(1/2)}=\omega_3.
+\]
+再代入第二式，
+\[
+\omega_3=\dot\psi+\frac12\dot\varphi
+=\dot\psi+\frac12\omega_3,
+\]
+从而
+\[
+\boxed{\dot\varphi=2\dot\psi}.
+\]
+这里 $\dot\psi$ 为绕刚体对称轴的自转角速度，$\dot\varphi$ 为对称轴绕角动量方向的进动角速度。
+\end{solution}
+\begin{exercise}\label{ex:6.24}由欧拉动力学方程推导角动量守恒式和动能守恒式。\end{exercise}\begin{solution}
+无外力矩时，在本体惯量主轴系中 Euler 方程为
+\[
+\begin{aligned}
+I_1\dot\omega_1+(I_3-I_2)\omega_2\omega_3&=0,\\
+I_2\dot\omega_2+(I_1-I_3)\omega_3\omega_1&=0,\\
+I_3\dot\omega_3+(I_2-I_1)\omega_1\omega_2&=0.
+\end{aligned}
+\]
+将三式分别乘以 $I_1\omega_1,I_2\omega_2,I_3\omega_3$ 后相加。混合项的系数为
+\[
+I_1(I_3-I_2)+I_2(I_1-I_3)+I_3(I_2-I_1)=0,
+\]
+故
+\[
+\frac12\frac{d}{dt}
+\left(I_1^2\omega_1^2+I_2^2\omega_2^2+I_3^2\omega_3^2\right)=0.
+\]
+括号内就是 $L^2$，于是
+\[
+\boxed{L^2=I_1^2\omega_1^2+I_2^2\omega_2^2+I_3^2\omega_3^2=\text{常数}}.
+\]
+
+再将三式分别乘以 $\omega_1,\omega_2,\omega_3$ 后相加。此时混合项系数
+\[
+(I_3-I_2)+(I_1-I_3)+(I_2-I_1)=0,
+\]
+因而
+\[
+\frac{d}{dt}\left[\frac12
+(I_1\omega_1^2+I_2\omega_2^2+I_3\omega_3^2)\right]=0.
+\]
+所以刚体转动动能守恒：
+\[
+\boxed{T=\frac12
+(I_1\omega_1^2+I_2\omega_2^2+I_3\omega_3^2)=\text{常数}}.
+\]
+前一式等价于无外力矩时空间角动量矢量守恒，后一式则是相应的机械能守恒。
+\end{solution}
+\begin{exercise}\label{ex:6.25}研究对称重刚体对称轴竖直向上的定点运动并判定稳定性。\end{exercise}\begin{solution}
+设支点到质心的距离为 $h$，$I_1=I_2$，$I_3$ 为对称轴转动惯量。讨论“睡眠陀螺”解：对称轴竖直向上，$\theta=0$，且刚体以角速度 $\omega_3$ 绕对称轴自转。
+
+对称重刚体的能量积分可写成一维有效势形式
+\[
+\frac12I_1\dot\theta^2+V_{\rm eff}(\theta)=E,
+\]
+其中
+\[
+V_{\rm eff}(\theta)
+=\frac{(L_z-L_3\cos\theta)^2}{2I_1\sin^2\theta}
+ +mgh\cos\theta+\frac{L_3^2}{2I_3}.
+\]
+在竖直向上的解上 $L_z=L_3=I_3\omega_3$。令 $\theta$ 为小量，则
+\[
+1-\cos\theta=\frac{\theta^2}{2}+O(\theta^4),
+\qquad
+\sin^2\theta=\theta^2+O(\theta^4),
+\]
+从而
+\[
+V_{\rm eff}(\theta)
+=V_{\rm eff}(0)
++\left(\frac{L_3^2}{8I_1}-\frac{mgh}{2}\right)\theta^2
++O(\theta^4).
+\]
+因此 $\theta=0$ 为局部极小值的条件是
+\[
+L_3^2>4I_1mgh.
+\]
+代入 $L_3=I_3\omega_3$，得到稳定条件
+\[
+\boxed{\frac{4I_1mgh}{I_3^2\omega_3^2}<1}.
+\]
+若
+\[
+\boxed{\frac{4I_1mgh}{I_3^2\omega_3^2}>1},
+\]
+则二次项为负，任意微小倾斜都会增长，竖直向上的转动不稳定；等号对应线性稳定性的临界情形。可见足够快的自转能够稳定本来处在重力势能极大的倒立姿态。
+\end{solution}
+\begin{exercise}\label{ex:6.26}利用欧拉方程证明回转仪可指示南北方向。\end{exercise}\begin{solution}
+设装置所在纬度为 $\lambda$，地球自转角速度为 $\Omega$。环的约束使刚体对称轴只能在水平轴面内转动。令 $\varphi$ 为对称轴与当地子午线的夹角，$\dot\psi$ 为刚体绕自身对称轴的快速自转角速度，并取 $I_1=I_2$、$I_3$ 为主转动惯量。
+
+在随地球转动的参考系中，角动量的主项为
+\[
+\vect L\simeq I_3\dot\psi\,\vect e_3+I_1\dot\varphi\,\vect e_z,
+\]
+其中 $\vect e_3$ 沿刚体对称轴，$\vect e_z$ 竖直。由
+\[
+\left(\frac{d\vect L}{dt}\right)_{\!\rm inertial}
+=\left(\frac{d\vect L}{dt}\right)_{\!\rm earth}
+ +\vect\Omega\times\vect L
+\]
+并取竖直分量，可得到与 Euler 方程相同的约束轴方程。由于环轴无摩擦，外力矩在竖直轴方向的分量为零；地球角速度的水平北向分量为 $\Omega\cos\lambda$，于是
+\[
+I_1\ddot\varphi
++I_3\dot\psi\,\Omega\cos\lambda\sin\varphi=0.
+\]
+因此
+\[
+\boxed{I_1\ddot\varphi
++I_3\dot\psi\,\Omega\cos\lambda\sin\varphi=0}.
+\]
+当 $|\dot\psi|\gg\Omega$ 且在稳定的子午线方向附近 $|\varphi|\ll1$ 时，
+\[
+\ddot\varphi+\omega_g^2\varphi=0,
+\qquad
+\omega_g^2=\frac{|I_3\dot\psi\,\Omega\cos\lambda|}{I_1}.
+\]
+稳定的子午线方向由自转方向决定。于是对称轴在该子午线方向两侧作小幅往复摆动，其平衡直线就是南北线；反转自转方向只会交换哪个有向方位稳定，不改变所指示的南北直线。
+\end{solution}
+\begin{exercise}\label{ex:6.27}对称重刚体稳定旋转时施加冲量，求最大章动角近似值。\end{exercise}\begin{solution}
+为避免与转动惯量符号混淆，先把题中冲量 $I$ 临时记作 $J$。冲量作用点距支点为 $d$，且冲量垂直于原来的竖直对称轴，所以它给予刚体的横向角冲量大小为
+\[
+\Delta L_\perp=Jd.
+\]
+冲量前刚体作稳定的快速自转，角动量近似沿对称轴，大小
+\[
+L_3=I_3\omega_3.
+\]
+冲量历时极短，重力冲量矩可以忽略，因此冲量刚结束时总角动量相对原竖直方向偏转一个角 $\beta$，满足
+\[
+\tan\beta=\frac{Jd}{I_3\omega_3}.
+\]
+此后在一次快速章动周期内，重力矩造成的角动量方向变化是高阶小量，可把 $\vect L$ 近似看作固定。对称轴则以近似不变的夹角 $\beta$ 绕 $\vect L$ 转动。刚受冲量时对称轴仍在原竖直方向；几何上它绕 $\vect L$ 转到圆锥的另一侧时，与原竖直方向的夹角达到最大值 $2\beta$。故
+\[
+\theta_{\max}\simeq2\beta
+=2\arctan\frac{Jd}{I_3\omega_3}.
+\]
+恢复题目把冲量记作 $I$ 的符号，
+\[
+\boxed{\theta_{\max}\simeq
+2\arctan\!\left(\frac{Id}{I_3\omega_3}\right)}.
+\]
+当 $Id\ll I_3\omega_3$ 时还可进一步写成 $\theta_{\max}\simeq2Id/(I_3\omega_3)$。
+\end{solution}
+\begin{exercise}\label{ex:6.28}由式 (6.5.1) 导出指定的刚体运动方程。\end{exercise}\begin{solution}
+式 (6.5.1) 对对称重刚体给出的前两条 Euler 方程可写为
+\[
+\begin{aligned}
+I_1\dot\omega_1+(I_3-I_1)\omega_2\omega_3
+ &=mgh\sin\theta\cos\psi,\\
+I_1\dot\omega_2+(I_1-I_3)\omega_3\omega_1
+ &=-mgh\sin\theta\sin\psi.
+\end{aligned}
+\]
+采用教材的 Euler 角约定，
+\[
+\omega_1=\dot\theta\cos\psi
+ +\dot\varphi\sin\theta\sin\psi,
+\qquad
+\omega_2=-\dot\theta\sin\psi
+ +\dot\varphi\sin\theta\cos\psi,
+\]
+以及
+\[
+\omega_3=\dot\psi+\dot\varphi\cos\theta.
+\]
+把第一条 Euler 方程乘 $\cos\psi$，第二条乘 $-\sin\psi$ 后相加。右端立即化为 $mgh\sin\theta$；左端利用
+\[
+\dot\omega_1\cos\psi-
+\dot\omega_2\sin\psi
+=\ddot\theta+\dot\varphi\dot\psi\sin\theta,
+\]
+和
+\[
+\omega_2\cos\psi+\omega_1\sin\psi
+=\dot\varphi\sin\theta,
+\]
+得到
+\[
+I_1\ddot\theta
++I_1\dot\varphi\dot\psi\sin\theta
++(I_3-I_1)\omega_3\dot\varphi\sin\theta
+=mgh\sin\theta.
+\]
+最后用 $\dot\psi=\omega_3-\dot\varphi\cos\theta$ 消去 $\dot\psi$，整理即得
+\[
+\boxed{
+I_1\ddot\theta
+=mgh\sin\theta
+-\dot\varphi\left(
+I_3\omega_3\sin\theta
+-I_1\dot\varphi\sin\theta\cos\theta
+\right)}.
+\]
+这就是题目所要求由式 (6.5.1) 导出的运动方程。
+\end{solution}

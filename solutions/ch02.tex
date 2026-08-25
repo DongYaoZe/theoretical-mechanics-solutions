@@ -58,18 +58,161 @@ F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
 用虚功原理求解习题 1.10、1.11、1.12、1.13 以及 1.14 等问题。
 \end{exercise}
 \begin{solution}
+
+本题要求把第 1 章的若干静力题改用虚功原理处理。理想约束的约束力在允许虚位移上不作功，因此只需选取一个能够描述构形变化的参数，并令所有主动力的虚功之和为零。
+
+\textbf{(1) 习题 1.10。} 设两圆柱半径均为 $r$，槽半径为 $R$，且 $P_1>P_2$。两柱中心到槽心的距离均为 $R-r$，又因两柱相切，若记
+\[
+\sin\theta=\frac{r}{R-r},
+\]
+则两柱中心对应的槽心角为 $2\theta$。取较轻的 $P_2$ 所在半径与水平线的夹角为 $\varphi$；于是 $P_1$ 所在半径与水平线的夹角为 $\varphi+2\theta$。若两柱整体绕槽心发生允许虚转角 $\delta\varphi$，两柱重力的虚功为
+\[
+\delta W=(R-r)\bigl[P_2\cos\varphi+P_1\cos(\varphi+2\theta)\bigr]\delta\varphi.
+\]
+平衡时 $\delta W=0$，故
+\[
+P_2\cos\varphi+P_1\cos(\varphi+2\theta)=0,
+\]
+即
+\[
+\boxed{\tan\varphi=\frac{P_2+P_1\cos2\theta}{P_1\sin2\theta}}.
+\]
+再分别解除一个槽面约束，沿相应法线取虚位移，可求得两柱对槽的压力；结果为
+\[
+\boxed{N_1=\frac{P_1\sin(\theta+\varphi)}{\cos\theta}},\qquad
+\boxed{N_2=\frac{P_2\sin(\theta+\varphi)}{\cos\theta}}.
+\]
+
+\textbf{(2) 习题 1.11。} 设整球质量为 $m$，每个半球重 $mg/2$。考察其中一个半球，并令它绕桌面接触点作一微小虚转角 $\delta\beta$。半球质心到剖面的距离为 $3R/8$，故重力对接触点的虚功矩为
+\[
+\frac{mg}{2}\frac{3R}{8}\,\delta\beta.
+\]
+腰部绳在该半球上两端张力的合力为 $2T$，作用线距桌面接触点为 $R$，其虚功与重力相反。因此
+\[
+2TR\,\delta\beta=\frac{mg}{2}\frac{3R}{8}\,\delta\beta,
+\]
+从而
+\[
+\boxed{T=\frac{3mg}{32}}.
+\]
+
+\textbf{(3) 习题 1.12。} 两棒始终保持左右对称，设每棒与水平面的夹角为 $\alpha$。悬挂质量 $M$ 的高度为 $l\sin\alpha$，两棒质心的总重力势能等价于质量 $m$ 位于同一高度 $l\sin\alpha$，故全部重力对虚转角 $\delta\alpha$ 的虚功为
+\[
+-(M+m)gl\cos\alpha\,\delta\alpha.
+\]
+绳的两端 $E,F$ 距各自下端均为 $l/n$，所以
+\[
+EF=2l\left(1-\frac1n\right)\cos\alpha.
+\]
+若暂时解除绳长约束，绳张力的总虚功为 $-T\,\delta(EF)$。于是
+\[
+-(M+m)gl\cos\alpha\,\delta\alpha
++2T l\frac{n-1}{n}\sin\alpha\,\delta\alpha=0,
+\]
+得到
+\[
+\boxed{T=\frac{(M+m)ng\cot\alpha}{2(n-1)}}.
+\]
+对任一棒再作力的平衡：光滑地面只给竖直支持力，因此下端 $A$ 的支持力为
+\[
+\boxed{N_A=\left(m+\frac M2\right)g}.
+\]
+上端 $B$ 受来自顶部连接处的竖直向下力 $Mg/2$，并受大小为 $T$ 的水平向外力。
+
+\textbf{(4) 习题 1.13。} 设菱形边长为 $l$，图中 $\alpha$ 为边与竖直对角线的夹角。两条对角线分别为
+\[
+y=2l\cos\alpha,\qquad x=2l\sin\alpha.
+\]
+对允许虚变形 $\delta\alpha$，两对外力的虚功为
+\[
+-F\,\delta y-P\,\delta x=0.
+\]
+代入 $\delta y=-2l\sin\alpha\,\delta\alpha$、$\delta x=2l\cos\alpha\,\delta\alpha$，得
+\[
+F\sin\alpha=P\cos\alpha,
+\]
+故
+\[
+\boxed{P=F\tan\alpha}.
+\]
+
+\textbf{(5) 习题 1.14。} 三脚架每条腿长 $l$，与竖直线夹角为 $\theta$。顶点高度
+\[
+h=l\cos\theta.
+\]
+三个着地点构成等边三角形，其外接圆半径为 $l\sin\theta$，故边长为 $\sqrt3l\sin\theta$，绳圈总长
+\[
+L_s=3\sqrt3l\sin\theta.
+\]
+解除绳长约束并取虚转角 $\delta\theta$，重物的虚功与绳张力的虚功满足
+\[
+-W\,\delta h-T\,\delta L_s=0.
+\]
+于是
+\[
+Wl\sin\theta\,\delta\theta
+-3\sqrt3Tl\cos\theta\,\delta\theta=0,
+\]
+从而
+\[
+\boxed{T=\frac{\sqrt3}{9}W\tan\theta}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:2.2}
 顶角为 $2\alpha$ 的劈劈 $B$ 劈入 $AC$ 之间，劈上受到力 $P$ 作用，问应以多大的力 $Q$ 才能抵住 $C$ 不动？各接触面光滑。
 \end{exercise}
 \begin{solution}
+
+取尖劈 $B$ 的竖直向下位移为 $\delta y>0$。尖劈半顶角为 $\alpha$，两接触面光滑；当尖劈下移时，左右两侧接触面沿法向保持接触。左边的 $A$ 固定，因此右边的 $C$ 必须向右移动。由几何关系，尖劈每下移 $\delta y$，两侧间距增加
+\[
+\delta x_C=2\tan\alpha\,\delta y.
+\]
+约束反力均不作虚功。力 $P$ 向下，力 $Q$ 向左，所以主动力虚功为
+\[
+P\,\delta y-Q\,\delta x_C=0.
+\]
+代入位移关系得
+\[
+P-2Q\tan\alpha=0,
+\]
+因此
+\[
+\boxed{Q=\frac P2\cot\alpha}.
+\]
+当 $\alpha$ 变小时，维持 $C$ 不动所需的 $Q$ 增大，符合尖劈的机械增益直观。
 \end{solution}
 
 \begin{exercise}\label{ex:2.3}
 内燃机以曲柄连杆机构运转，汽缸中气体压强为 $P$，大气压为 $p$，活塞为圆形、半径为 $R$。求气体推动活塞时连杆对曲柄的推力。
 \end{exercise}
 \begin{solution}
+
+设曲柄半径为 $r$、连杆长为 $l$，曲柄与汽缸轴线的夹角为 $\psi$。汽缸内外压强之差为 $P-p$，故作用在活塞上的净推力为
+\[
+F_p=(P-p)\pi R^2.
+\]
+若从曲柄中心沿汽缸轴线量活塞的位置，则曲柄连杆几何给出
+\[
+x=r\cos\psi+\sqrt{l^2-r^2\sin^2\psi}.
+\]
+因此
+\[
+\frac{\mathrm dx}{\mathrm d\psi}
+=-r\sin\psi
+-\frac{r^2\sin\psi\cos\psi}{\sqrt{l^2-r^2\sin^2\psi}}.
+\]
+令连杆通过曲柄所产生的等效切向力为 $F_t$。对虚转角 $\delta\psi$，活塞位移为 $\delta x=(\mathrm dx/\mathrm d\psi)\delta\psi$，而曲柄端切向位移为 $r\delta\psi$。虚功平衡给出
+\[
+F_p\,\delta x+F_t r\,\delta\psi=0.
+\]
+取切向推力的大小，得到
+\[
+\boxed{
+F_t=(P-p)\pi R^2\sin\psi
+\left(1+\frac{r\cos\psi}{\sqrt{l^2-r^2\sin^2\psi}}\right)}.
+\]
+这就是垂直于曲柄的有效推力；其与曲柄半径的乘积即瞬时转矩。
 \end{solution}
 
 \begin{exercise}\label{ex:2.4}
@@ -95,6 +238,29 @@ F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
 \end{figure}
 \end{exercise}
 \begin{solution}
+
+设共有 $n$ 个动滑轮，由上而下编号为 $1,2,\ldots,n$。记绕过第 $j$ 个动滑轮的那根绳的张力为 $T_j$；最上面的绳经定滑轮 $A$ 改变方向，所以自由端所施的力
+\[
+F=T_1.
+\]
+每个动滑轮重为 $p$。最下面的动滑轮同时承担物体 $P$，平衡条件为
+\[
+2T_n=P+p.
+\]
+对任一上方动滑轮 $j<n$，它向下除了承受自身重力 $p$，还承受下一根绳的张力 $T_{j+1}$，因而
+\[
+2T_j=p+T_{j+1}.
+\]
+由此逐级向上递推：
+\[
+T_1=\frac{P}{2^n}
++p\left(\frac12+\frac1{2^2}+\cdots+\frac1{2^n}\right).
+\]
+几何级数求和后
+\[
+\boxed{F=T_1=\frac P{2^n}+\left(1-\frac1{2^n}\right)p}.
+\]
+例如 $n=1$ 时 $F=(P+p)/2$，正是单个理想动滑轮的结果。
 \end{solution}
 
 \begin{exercise}\label{ex:2.5}
@@ -118,24 +284,158 @@ F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
 \end{figure}
 \end{exercise}
 \begin{solution}
+
+两质点在同一半径为 $R$ 的圆周上，轻绳是长度为 $2l$ 的弦。记弦中点为 $M$。由于半弦长为 $l$，圆心到弦的距离为
+\[
+h=OM=\sqrt{R^2-l^2}.
+\]
+取弦与水平面的夹角为 $\theta$，沿弦方向的单位矢量为 $(\cos\theta,\sin\theta)$，向上的法向单位矢量为 $(-\sin\theta,\cos\theta)$。于是弦两端的高度可写成
+\[
+y_P=h\cos\theta-l\sin\theta,
+\qquad
+y_Q=h\cos\theta+l\sin\theta.
+\]
+约束力不作虚功，平衡时重力势能
+\[
+V=P y_P+Q y_Q
+=(P+Q)h\cos\theta+(Q-P)l\sin\theta
+\]
+对 $\theta$ 取驻值。因此
+\[
+\frac{\mathrm dV}{\mathrm d\theta}
+=-(P+Q)h\sin\theta+(Q-P)l\cos\theta=0.
+\]
+所以
+\[
+\boxed{\tan\theta=
+\frac{(Q-P)l}{(P+Q)\sqrt{R^2-l^2}}},
+\]
+即
+\[
+\boxed{\theta=\arctan\frac{(Q-P)l}{(P+Q)\sqrt{R^2-l^2}}}.
+\]
+若 $P=Q$，则 $\theta=0$，弦水平，符合对称性。
 \end{solution}
 
 \begin{exercise}\label{ex:2.6}
 圆环的顶角为 $2\alpha$，底边为 $2a$，圆环上套着一弹性圈，重量为 $W$，自然长度为 $l$，劲度系数为 $k$。求弹性圈平衡时与锥尖的距离。
 \end{exercise}
 \begin{solution}
+
+设弹性圈所在水平截面到锥尖的竖直距离为 $h$。圆锥半顶角为 $\alpha$，故该截面的半径为 $h\tan\alpha$，弹性圈此时的长度为
+\[
+L=2\pi h\tan\alpha.
+\]
+其自然长度为 $l$，按胡克定律，圈中张力为
+\[
+T=k(L-l)=k(2\pi h\tan\alpha-l).
+\]
+取允许虚位移 $\delta h$。重力 $W$ 的虚功为 $W\delta h$；弹性圈长度变化
+\[
+\delta L=2\pi\tan\alpha\,\delta h,
+\]
+张力的虚功为 $-T\delta L$。平衡条件
+\[
+W\delta h-T\,2\pi\tan\alpha\,\delta h=0
+\]
+给出
+\[
+T=\frac{W}{2\pi\tan\alpha}.
+\]
+代回胡克定律，得
+\[
+2\pi h\tan\alpha
+=l+\frac{W}{2\pi k\tan\alpha}.
+\]
+所以弹性圈到锥尖的轴向距离为
+\[
+\boxed{
+h=\frac{l+W/(2\pi k\tan\alpha)}{2\pi\tan\alpha}}.
+\]
+量纲检查：分子为长度，分母为无量纲量，结果确为长度。
 \end{solution}
 
 \begin{exercise}\label{ex:2.7}
 长为 $2l$ 的均质杆一端搁在光滑墙上，杆身斜靠在与墙相距 $d$ 的光滑棱角上；另一问为杆靠在半径 $R$ 的光滑圆柱上。求杆与水平面夹角 $\theta$。
 \end{exercise}
 \begin{solution}
+
+设杆与水平面的夹角为 $\theta$，杆长为 $2l$，故质心距任一端均为 $l$。所有接触均光滑，约束反力不作虚功，只需令重力势能对允许构形取驻值。
+
+\textbf{(i) 光滑棱角距墙为 $d$。} 以棱角的高度为零势能基准。杆通过棱角，而左端在竖直墙上滑动。由直线几何，左端相对棱角的高度为 $-d\tan\theta$，故杆质心高度为
+\[
+y_G=l\sin\theta-d\tan\theta.
+\]
+于是
+\[
+\frac{\mathrm dy_G}{\mathrm d\theta}
+=l\cos\theta-d\sec^2\theta=0.
+\]
+整理得
+\[
+l\cos^3\theta=d,
+\]
+因此
+\[
+\boxed{\cos\theta=\sqrt[3]{\frac dl}}.
+\]
+
+\textbf{(ii) 光滑圆柱半径为 $R$，柱轴到墙的水平距离为 $d$。} 杆与圆柱相切。若仍取圆柱中心所在水平线为基准，则由“圆心到切线的距离为 $R$”可得墙上接触端的高度为
+\[
+y_A=R\sec\theta-d\tan\theta.
+\]
+故质心高度
+\[
+y_G=R\sec\theta-d\tan\theta+l\sin\theta.
+\]
+平衡条件
+\[
+\frac{\mathrm dy_G}{\mathrm d\theta}=0
+\]
+给出
+\[
+R\sec\theta\tan\theta-d\sec^2\theta+l\cos\theta=0.
+\]
+乘以 $\cos^2\theta$，得到
+\[
+\boxed{R\sin\theta+l\cos^3\theta=d}.
+\]
+平衡角为上式在几何允许范围内的根；当 $R\to0$ 时退化为第 (i) 问。
 \end{solution}
 
 \begin{exercise}\label{ex:2.8}
 三个完全一样的均质球放在光滑水平面上，彼此相切。用绳子在球心的高度绕第三球，将它们捆起来；又将第四个相同的球放在三球之上。求绳中张力 $T$，已知每个球重为 $P$。
 \end{exercise}
 \begin{solution}
+
+四个球的球心构成正四面体。设第四个上球与每个下球之间的法向力均为 $N$。从一个底面球心看向顶球球心，连线长为 $2R$；其水平投影等于底面正三角形外接圆半径 $2R/\sqrt3$，故该连线与竖直方向的方向余弦为
+\[
+\sqrt{1-\frac13}=\sqrt{\frac23}.
+\]
+由上球的竖直平衡，
+\[
+3N\sqrt{\frac23}=P,
+\]
+所以
+\[
+N=\frac{P}{\sqrt6}.
+\]
+对任一底球，来自上球的水平向外分力为
+\[
+N\frac1{\sqrt3}=\frac{P}{3\sqrt2}.
+\]
+绳绕三个相切底球形成等边三角形的外包络。对每个球，绳在圆周上包角为 $120^\circ$；恒张力 $T$ 的绳段对球的合力大小为
+\[
+2T\sin60^\circ=\sqrt3\,T,
+\]
+方向指向三球中心。水平平衡给出
+\[
+\sqrt3\,T=\frac{P}{3\sqrt2}.
+\]
+因此
+\[
+\boxed{T=\frac{P}{3\sqrt6}=\frac{\sqrt6}{18}P}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:2.9}
@@ -157,22 +457,196 @@ F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
 \end{figure}
 \end{exercise}
 \begin{solution}
+
+设半球形碗的半径为 $R$，杆与水平面的夹角为 $\theta$。在过杆与碗轴的竖直截面内，碗边是半径为 $R$ 的圆；杆从圆周上的碗边点进入碗内，下端又落在同一圆周上。因此杆在碗内的那一段是一条弦。若从碗边沿杆向下端量距离为 $s$，由弦的几何关系
+\[
+s=2R\cos\theta.
+\]
+杆的质心距下端为 $L/2$，故以碗边所在水平面为零高度，质心高度为
+\[
+y_G=\left(\frac L2-2R\cos\theta\right)\sin\theta.
+\]
+约束反力不作虚功，所以平衡时 $y_G$ 对 $\theta$ 取驻值：
+\[
+\frac{\mathrm dy_G}{\mathrm d\theta}
+=\frac L2\cos\theta-2R\cos2\theta=0.
+\]
+令 $c=\cos\theta$，使用 $\cos2\theta=2c^2-1$，得到
+\[
+8Rc^2-Lc-4R=0.
+\]
+取物理上 $c>0$ 的根，
+\[
+\boxed{
+\cos\theta=\frac{L+\sqrt{L^2+128R^2}}{16R}}.
+\]
+要存在实在的几何平衡位置，还需 $\cos\theta\le1$，即
+\[
+L+\sqrt{L^2+128R^2}\le16R.
+\]
+化简为
+\[
+\boxed{L\le4R}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:2.10}
 两个质量均为 $m$ 的质点系在弹簧两端，弹簧原长为 $a$、劲度系数为 $k$，装置在光滑水平面上。求平衡时夹角 $\varphi$。
 \end{exercise}
 \begin{solution}
+
+按原书题图，机构由六根等长均质杆组成，每根长 $a$、质量 $m$；上下两根杆水平，四根侧杆成左右对称的铰链机构，底杆位于光滑水平面上。弹簧连接两根下侧斜杆的中点，自然长度也为 $a$。设下侧斜杆与水平面的夹角为 $\varphi$。
+
+由对称几何，底杆和顶杆长度都为 $a$，左右中间铰点各向外伸出 $a\cos\varphi$。因此弹簧两端的距离为
+\[
+L_s=a(1+\cos\varphi),
+\]
+弹簧伸长量为
+\[
+\Delta L=L_s-a=a\cos\varphi.
+\]
+各杆质心的高度分别为：底杆为常数 $0$；两根下侧杆各为 $\tfrac a2\sin\varphi$；两根上侧杆各为 $\tfrac{3a}{2}\sin\varphi$；顶杆为 $2a\sin\varphi$。故与 $\varphi$ 有关的总重力势能为
+\[
+V_g=6mga\sin\varphi.
+\]
+弹性势能为
+\[
+V_s=\frac12ka^2\cos^2\varphi.
+\]
+平衡条件 $\mathrm d(V_g+V_s)/\mathrm d\varphi=0$ 给出
+\[
+a\cos\varphi\bigl(6mg-ka\sin\varphi\bigr)=0.
+\]
+非退化平衡位置满足
+\[
+\boxed{\sin\varphi=\frac{6mg}{ka}},
+\]
+所以当 $6mg<ka$ 时
+\[
+\boxed{\varphi=\arcsin\frac{6mg}{ka}}.
+\]
+若 $6mg\ge ka$，上述非退化根不存在，机构达到几何极限
+\[
+\boxed{\varphi=\frac\pi2}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:2.11}
 匀质直角 $AOB$ 的两腰互相垂直，可绕过 $O$ 点而垂直于 $AOB$ 平面的水平轴转动，同时又可绕过 $O$ 点的竖直轴转动。设绕竖直轴匀速转动，$OA$ 与竖直线夹角恒定为 $\alpha$，试用达朗贝尔原理求角速度。
 \end{exercise}
 \begin{solution}
+
+设直角尺两臂 $OA,OB$ 的长度分别为 $l_1,l_2$，线密度为 $\lambda$。取竖直向下为正方向；$OA$ 与竖直线的夹角为 $\alpha$，则 $OB$ 与竖直线的夹角为 $\pi/2-\alpha$。尺随竖直轴以恒角速度 $\omega$ 转动，而 $\alpha$ 保持不变。
+
+在随尺转动的参考系中，质元除重力外还受离心惯性力 $\omega^2\rho\,\mathrm dm$，其中 $\rho$ 是质元到竖直转轴的距离。对保持尺形状的虚转角 $\delta\alpha$ 使用达朗贝尔原理，等价于令“重力势能加离心势能”取驻值。
+
+对 $OA$ 上距 $O$ 为 $s$ 的质元，
+\[
+z=s\cos\alpha,\qquad \rho=s\sin\alpha;
+\]
+对 $OB$ 上距 $O$ 为 $s$ 的质元，
+\[
+z=s\sin\alpha,\qquad \rho=s\cos\alpha.
+\]
+因此可取有效势函数
+\[
+V_{\rm eff}
+=-\frac{\lambda g}{2}\bigl(l_1^2\cos\alpha+l_2^2\sin\alpha\bigr)
+-\frac{\lambda\omega^2}{6}
+\bigl(l_1^3\sin^2\alpha+l_2^3\cos^2\alpha\bigr).
+\]
+令 $\mathrm dV_{\rm eff}/\mathrm d\alpha=0$，得到
+\[
+\frac g2\bigl(l_1^2\sin\alpha-l_2^2\cos\alpha\bigr)
++\frac{\omega^2}{3}(l_2^3-l_1^3)\sin\alpha\cos\alpha=0.
+\]
+从而
+\[
+\omega^2=
+\frac{3g\bigl(l_2^2\cos\alpha-l_1^2\sin\alpha\bigr)}
+{2(l_2^3-l_1^3)\sin\alpha\cos\alpha}.
+\]
+所以
+\[
+\boxed{
+\omega=\sqrt{
+\frac{3g\bigl(l_2^2\cos\alpha-l_1^2\sin\alpha\bigr)}
+{2(l_2^3-l_1^3)\sin\alpha\cos\alpha}}
+}.
+\]
+根号内必须为正，这同时给出给定 $l_1,l_2,\alpha$ 时定角转动能够存在的必要条件。
 \end{solution}
 
 \begin{exercise}\label{ex:2.12}
 用达朗贝尔原理求解习题 1.17、1.21。
 \end{exercise}
 \begin{solution}
+
+达朗贝尔原理把动力学问题写成“主动力与惯性力的虚功之和为零”。以下分别处理习题 1.17 和 1.21。
+
+\textbf{(1) 习题 1.17。} 设棱柱质量为 $M$，水平位移 $X$ 向右为正。令 $s$ 增大表示 $m_1$ 沿左斜面向上运动，同时由于绳长不变，$m_2$ 沿右斜面向下运动相同距离。两斜面的倾角分别为 $\alpha,\beta$。于是
+\[
+\vect a_1=(\ddot X+\ddot s\cos\alpha,\ \ddot s\sin\alpha),
+\]
+\[
+\vect a_2=(\ddot X+\ddot s\cos\beta,\ -\ddot s\sin\beta).
+\]
+对整体取水平虚位移 $\delta X$，外力在水平方向的虚功为零，因此
+\[
+(M+m_1+m_2)\ddot X
++(m_1\cos\alpha+m_2\cos\beta)\ddot s=0.
+\tag{1}
+\]
+再取满足绳长约束的相对虚位移 $\delta s$。重力虚功为
+\[
+(m_2\sin\beta-m_1\sin\alpha)g\,\delta s,
+\]
+惯性力虚功给出
+\[
+-\Bigl[(m_1\cos\alpha+m_2\cos\beta)\ddot X
++(m_1+m_2)\ddot s\Bigr]\delta s.
+\]
+故
+\[
+(m_1\cos\alpha+m_2\cos\beta)\ddot X
++(m_1+m_2)\ddot s
+=(m_2\sin\beta-m_1\sin\alpha)g.
+\tag{2}
+\]
+记
+\[
+C=m_1\cos\alpha+m_2\cos\beta,
+\qquad
+D=(m_1+m_2)(M+m_1+m_2)-C^2.
+\]
+联立 (1)、(2)，得到棱柱向右的加速度
+\[
+\boxed{
+\ddot X=
+\frac{(m_1\sin\alpha-m_2\sin\beta)
+(m_1\cos\alpha+m_2\cos\beta)g}{D}}
+\]
+以及 $m_1$ 沿左斜面向上的相对加速度
+\[
+\boxed{
+\ddot s=
+\frac{(m_2\sin\beta-m_1\sin\alpha)
+(M+m_1+m_2)g}{D}}.
+\]
+若 $m_1\sin\alpha>m_2\sin\beta$，则 $\ddot s<0$，表示实际运动方向与所取 $s$ 正方向相反，即 $m_1$ 沿左斜面下滑。
+
+\textbf{(2) 习题 1.21。} 取质点的竖直向上位移为 $x$，原点选在弹簧无伸缩时质点所在的位置。由绳长不变，质点向下移动多少，弹簧就相应伸长多少，因此弹簧通过绳传给质点的回复力可写成 $-kx$。对任意虚位移 $\delta x$，达朗贝尔原理给出
+\[
+(-mg-kx-m\ddot x)\delta x=0.
+\]
+所以
+\[
+\ddot x+\frac{k}{m}x=-g.
+\]
+令 $\omega_0=\sqrt{k/m}$，通解为
+\[
+\boxed{
+x=C_1\cos\left(\sqrt{\frac{k}{m}}t+C_2\right)-\frac{mg}{k}}.
+\]
+质点围绕静平衡位置 $x=-mg/k$ 作角频率 $\sqrt{k/m}$ 的简谐振动。
 \end{solution}
