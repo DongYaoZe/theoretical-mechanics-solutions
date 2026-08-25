@@ -99,6 +99,23 @@ F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
 
 \begin{exercise}\label{ex:2.5}
 光滑钢丝弯成半径为 $R$ 的半圆并竖直放置，钢丝上穿着两个质点，重量分别为 $P,Q$，两质点由长为 $2l$ 的不可伸长轻绳连接。求平衡时绳与水平面所成角 $\theta$。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (0,0) arc (0:180:1.7);
+  \draw[dashed] (-1.7,0)--(1.7,0);
+  \fill (-1.15,1.25) circle (0.11);
+  \fill (1.15,1.25) circle (0.11);
+  \draw[thick] (-1.15,1.25)--(1.15,1.25);
+  \node[left] at (-1.15,1.25) {$P$};
+  \node[right] at (1.15,1.25) {$Q$};
+  \draw[<->] (-1.15,1.55)--(1.15,1.55) node[midway,above] {$2l$};
+  \draw (0.45,0.1) arc (10:35:0.5);
+  \node at (0.7,0.25) {$\theta$};
+  \draw[<->] (0,-0.15)--(1.7,-0.15) node[midway,below] {$R$};
+\end{tikzpicture}
+\caption{习题 2.5 的半圆钢丝与双质点示意图}
+\end{figure}
 \end{exercise}
 \begin{solution}
 \end{solution}
@@ -123,6 +140,21 @@ F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
 
 \begin{exercise}\label{ex:2.9}
 光滑半球形碗是固定的，均质杆长为 $L$，斜靠在碗边，杆的下端为碗所承托、上端伸出碗外。求平衡位置，并讨论可能平衡条件。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \draw[thick] (-1.8,0) arc (180:360:1.8 and 1.25);
+  \draw[thick] (-1.8,0)--(1.8,0);
+  \draw[thick] (-0.8,-0.75)--(1.3,1.55);
+  \fill (-0.8,-0.75) circle (0.07);
+  \fill (1.3,1.55) circle (0.07);
+  \draw[->] (0.25,0.4)--(0.25,-0.35) node[below] {$mg$};
+  \draw (0.15,0.1) arc (50:78:0.35);
+  \node at (0.05,0.45) {$\theta$};
+  \node at (0,-1.55) {光滑半球形碗};
+\end{tikzpicture}
+\caption{习题 2.9 的半球形碗与均质杆示意图}
+\end{figure}
 \end{exercise}
 \begin{solution}
 \end{solution}
