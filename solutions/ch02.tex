@@ -74,6 +74,25 @@ F=\frac P{2^n}+\left(1-\frac1{2^n}\right)p.
 
 \begin{exercise}\label{ex:2.4}
 一组滑车由定滑轮 $A$ 与动滑轮 $B,C,D$ 组成。为支持重力 $P$ 的物体，应以多大的力 $F$ 施于绳端？每个动滑轮重为 $p$，摩擦力均可不计，并试对 $n$ 个动滑轮推广。
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.62,>=Stealth]
+  \draw[thick] (-2.7,2.8)--(2.7,2.8);
+  \foreach \y/\name in {2.1/A,1.15/B,0.2/C,-0.75/D}{
+    \draw[fill=gray!15] (0,\y) circle (0.38);
+    \node[right] at (0.42,\y) {\name};
+  }
+  \draw[thick] (-2.7,2.8)--(-2.7,-1.2);
+  \draw[thick] (-2.7,2.8)--(0,2.8)--(0,1.53);
+  \draw[thick] (0,0.77)--(0,0.58)--(0,0.2);
+  \draw[thick] (0,-0.18)--(0,-0.37)--(0,-0.75);
+  \draw[thick] (0,-1.13)--(0,-1.65);
+  \draw[->] (0,-1.65)--(0,-2.25) node[below] {$F$};
+  \draw[fill=gray!25] (-0.38,-1.2) rectangle (0.38,-1.55);
+  \node at (0,-1.38) {$P$};
+\end{tikzpicture}
+\caption{习题 2.4 的滑车组示意图}
+\end{figure}
 \end{exercise}
 \begin{solution}
 \end{solution}
