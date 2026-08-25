@@ -149,12 +149,374 @@
 \caption{习题 6.19 的半圆柱滚动小球示意图}
 \end{figure}
 \end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.20}按拉格朗日方式求解教材 §6.3 中例 2、例 3，并求例 3 的小振动解。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.21}轮船飞轮绕水平轴转动，轮船沿曲率半径为 $R$ 的航线运动，求两轴承上的动反作用力。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.22}证明对称刚体无外力矩定点运动中角动量和角速度的进动关系。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.23}对称刚体 $I_1=I_2=2I_3$，求给定夹角下的进动角速度。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.24}由欧拉动力学方程推导角动量守恒式和动能守恒式。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.25}研究对称重刚体对称轴竖直向上的定点运动并判定稳定性。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.26}利用欧拉方程证明回转仪可指示南北方向。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.27}对称重刚体稳定旋转时施加冲量，求最大章动角近似值。\end{exercise}\begin{solution}\end{solution}
-\begin{exercise}\label{ex:6.28}由式 (6.5.1) 导出指定的刚体运动方程。\end{exercise}\begin{solution}\end{solution}
+\begin{exercise}\label{ex:6.20}按拉格朗日方式求解教材 §6.3 中例 2、例 3，并求例 3 的小振动解。\end{exercise}\begin{solution}
+先把两例的无滑动约束写成可积分的运动学关系，消去从属坐标，只保留独立广义坐标。
+
+\textbf{例 2。} 记 $A=R_1+R_2$，以小圆柱质心横坐标 $x_2$ 及两圆柱质心连线偏离竖直方向的角 $\theta$ 为广义坐标。教材图 6--16 的几何关系及两处无滑动条件给出
+\[
+\begin{gathered}
+x_1=x_2-A\sin\theta,\qquad y_2=A\cos\theta,\\
+R_1\omega_1=-\dot x_2+A\cos\theta\,\dot\theta,\\
+R_2\omega_2=-\dot x_2+A(1+\cos\theta)\dot\theta.
+\end{gathered}
+\]
+因此所有从属速度都能用 $x_2,\theta$ 及其导数表示。将这些关系代入
+\[
+T=\frac12m_1\dot x_1^2+\frac14m_1R_1^2\omega_1^2
+ +\frac12m_2(\dot x_2^2+\dot y_2^2)+\frac14m_2R_2^2\omega_2^2,
+\qquad V=m_2gA\cos\theta,
+\]
+得到只含 $x_2,\theta$ 的拉格朗日函数 $L=T-V$。其中 $x_2$ 为可遗坐标，故
+\[
+p_{x_2}=\frac{\partial L}{\partial\dot x_2}
+=\frac32(m_1+m_2)\dot x_2
+-\frac{A}{2}\bigl[m_2+(3m_1+m_2)\cos\theta\bigr]\dot\theta
+\]
+为常数。初始时两柱静止，所以 $p_{x_2}=0$，积分并用 $x_2(0)=0,\theta(0)=0$ 得
+\[
+\boxed{
+ x_2=A\frac{m_2\theta+(3m_1+m_2)\sin\theta}{3(m_1+m_2)}},
+\qquad
+\boxed{y_2=A\cos\theta}.
+\]
+这与教材例 2 用 Newton--Euler 方程所得关系一致。
+
+\textbf{例 3。} 取球壳球心横坐标 $X$ 和棒与水平面的夹角 $\theta$ 为广义坐标，记 $c=\cos\alpha,s=\sin\alpha$。球壳无滑动给出 $\omega=\dot X/R$；棒质心坐标为
+\[
+x=X+Rc\sin\theta,\qquad y=-Rc\cos\theta,
+\]
+而棒对其中点的转动惯量为 $mR^2s^2/3$。于是
+\[
+L=\frac{5M+3m}{6}\dot X^2
+ +mRc\cos\theta\,\dot X\dot\theta
+ +\frac{mR^2}{6}(3c^2+s^2)\dot\theta^2
+ +mgRc\cos\theta .
+\]
+$X$ 也是可遗坐标。由初始静止条件，
+\[
+\frac{\partial L}{\partial\dot X}=0
+\quad\Longrightarrow\quad
+\dot X=-\frac{3mRc\cos\theta}{5M+3m}\dot\theta,
+\]
+故
+\[
+X=-\frac{3mRc}{5M+3m}(\sin\theta-\sin\theta_0).
+\]
+再用能量守恒，消去 $X$ 后得到
+\[
+\boxed{
+6g(5M+3m)(\cos\theta-\cos\theta_0)c
+=R\Bigl[(5M+3m)(3c^2+s^2)-9mc^2\cos^2\theta\Bigr]\dot\theta^2 }.
+\]
+这正是教材例 3 的结果。
+
+若 $\theta_0$ 很小，则在 $\theta=0$ 附近线性化，得到
+\[
+\ddot\theta+\omega^2\theta=0,
+\qquad
+\boxed{
+\omega^2=
+\frac{3g(5M+3m)\cos\alpha}
+{(5M+3m)R(\sin^2\alpha+3\cos^2\alpha)-9mR\cos^2\alpha}}.
+\]
+由 $\theta(0)=\theta_0,\dot\theta(0)=0$，
+\[
+\boxed{\theta=\theta_0\cos\omega t},
+\qquad
+\boxed{X=-\frac{3mR\cos\alpha}{5M+3m}\theta_0(\cos\omega t-1)}.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.21}轮船飞轮绕水平轴转动，轮船沿曲率半径为 $R$ 的航线运动，求两轴承上的动反作用力。\end{exercise}\begin{solution}
+设飞轮对转轴的转动惯量为 $I$，自转角速度为 $\omega$，轮船速度为 $v$。飞轮角动量沿水平转轴，大小为
+\[
+L=I\omega.
+\]
+轮船沿半径 $R$ 的航线转弯时，船体绕竖直方向的角速度为
+\[
+\Omega=\frac{v}{R}.
+\]
+因此角动量矢量虽大小不变，却以角速度 $\Omega$ 改变方向。所需力矩为
+\[
+\vect M=\vect\Omega\times\vect L,
+\qquad |M|=I\omega\frac{v}{R}.
+\]
+两轴承相距 $l$，它们的附加反作用力大小相等、方向相反，形成力偶 $Fl=M$，所以每个轴承上的动反作用力大小为
+\[
+\boxed{F=\frac{I\omega v}{Rl}}.
+\]
+两力的方向由 $\vect\Omega\times\vect L$ 的方向决定；若飞轮自转或轮船转弯方向反向，两轴承附加反力也随之互换方向。
+\end{solution}
+\begin{exercise}\label{ex:6.22}证明对称刚体无外力矩定点运动中角动量和角速度的进动关系。\end{exercise}\begin{solution}
+令对称刚体的主转动惯量为 $I_1=I_2$、$I_3$，以 $x_3$ 为对称轴。无外力矩时 Euler 方程为
+\[
+I_1\dot\omega_1+(I_3-I_1)\omega_2\omega_3=0,
+\quad
+I_1\dot\omega_2+(I_1-I_3)\omega_3\omega_1=0,
+\quad
+\dot\omega_3=0.
+\]
+故
+\[
+\omega_1=A\cos(\nu t+a),\qquad
+\omega_2=A\sin(\nu t+a),
+\qquad
+|\nu|=\Omega=\frac{|I_3-I_1|}{I_1}|\omega_3|.
+\]
+
+(i) 角动量在本体主轴系中的分量为
+\[
+L_1=I_1\omega_1,\qquad L_2=I_1\omega_2,\qquad L_3=I_3\omega_3.
+\]
+因此 $L_3$ 不变，而 $(L_1,L_2)$ 与 $(\omega_1,\omega_2)$ 有完全相同的相位，故 $\vect L$ 在本体坐标系中也以角速度
+\[
+\boxed{\Omega=\frac{|I_3-I_1|}{I_1}|\omega_3|}
+\]
+绕对称轴进动。
+
+(ii) 再取空间坐标系的 $z$ 轴沿守恒的 $\vect L$。由于
+\[
+\cos\theta=\frac{L_3}{L}=\frac{I_3\omega_3}{L}
+\]
+为常数，故 $\dot\theta=0$。Euler 角运动学关系在 $\dot\theta=0$ 时给出
+\[
+\omega_\perp=\dot\varphi\sin\theta,\qquad
+\omega_3=\dot\psi+\dot\varphi\cos\theta.
+\]
+另一方面 $L\sin\theta=I_1\omega_\perp$，所以
+\[
+\boxed{\dot\varphi=\frac{L}{I_1}
+      =\frac{I_3\omega_3}{I_1\cos\theta}},
+\]
+并且
+\[
+\dot\psi=\omega_3-\dot\varphi\cos\theta
+=\frac{I_1-I_3}{I_1}\omega_3,
+\qquad
+\boxed{|\dot\psi|=\Omega}.
+\]
+
+(iii) 在空间中，$\vect\omega$ 与刚体对称轴一起绕固定的 $\vect L$ 作规则进动，故其进动角速度就是
+\[
+\boxed{\dot\varphi=\frac{I_3\omega_3}{I_1\cos\theta}}.
+\]
+若 $\alpha$ 是 $\vect\omega$ 与 $\vect L$ 的夹角，$\beta$ 是 $\vect\omega$ 与对称轴的夹角，则
+\[
+|\vect\omega\times\vect L|
+=|I_3-I_1|\,|\omega_\perp\omega_3|.
+\]
+利用 $\sin\beta=\omega_\perp/\omega$ 及 $\cos\theta=I_3\omega_3/L$，即得
+\[
+\boxed{
+\sin\alpha=\frac{|I_3-I_1|}{I_3}\sin\beta\cos\theta }.
+\]
+\end{solution}
+\begin{exercise}\label{ex:6.23}对称刚体 $I_1=I_2=2I_3$，求给定夹角下的进动角速度。\end{exercise}\begin{solution}
+无外力矩时取空间 $z$ 轴沿守恒角动量 $\vect L$。由上一题的规则进动关系
+\[
+\dot\varphi=\frac{I_3\omega_3}{I_1\cos\theta},
+\qquad
+\omega_3=\dot\psi+\dot\varphi\cos\theta.
+\]
+题给 $I_1=2I_3$，且对称轴与 $\vect L$ 的夹角为 $\theta=60^\circ$，所以
+\[
+\dot\varphi
+=\frac{I_3\omega_3}{2I_3(1/2)}=\omega_3.
+\]
+再代入第二式，
+\[
+\omega_3=\dot\psi+\frac12\dot\varphi
+=\dot\psi+\frac12\omega_3,
+\]
+从而
+\[
+\boxed{\dot\varphi=2\dot\psi}.
+\]
+这里 $\dot\psi$ 为绕刚体对称轴的自转角速度，$\dot\varphi$ 为对称轴绕角动量方向的进动角速度。
+\end{solution}
+\begin{exercise}\label{ex:6.24}由欧拉动力学方程推导角动量守恒式和动能守恒式。\end{exercise}\begin{solution}
+无外力矩时，在本体惯量主轴系中 Euler 方程为
+\[
+\begin{aligned}
+I_1\dot\omega_1+(I_3-I_2)\omega_2\omega_3&=0,\\
+I_2\dot\omega_2+(I_1-I_3)\omega_3\omega_1&=0,\\
+I_3\dot\omega_3+(I_2-I_1)\omega_1\omega_2&=0.
+\end{aligned}
+\]
+将三式分别乘以 $I_1\omega_1,I_2\omega_2,I_3\omega_3$ 后相加。混合项的系数为
+\[
+I_1(I_3-I_2)+I_2(I_1-I_3)+I_3(I_2-I_1)=0,
+\]
+故
+\[
+\frac12\frac{d}{dt}
+\left(I_1^2\omega_1^2+I_2^2\omega_2^2+I_3^2\omega_3^2\right)=0.
+\]
+括号内就是 $L^2$，于是
+\[
+\boxed{L^2=I_1^2\omega_1^2+I_2^2\omega_2^2+I_3^2\omega_3^2=\text{常数}}.
+\]
+
+再将三式分别乘以 $\omega_1,\omega_2,\omega_3$ 后相加。此时混合项系数
+\[
+(I_3-I_2)+(I_1-I_3)+(I_2-I_1)=0,
+\]
+因而
+\[
+\frac{d}{dt}\left[\frac12
+(I_1\omega_1^2+I_2\omega_2^2+I_3\omega_3^2)\right]=0.
+\]
+所以刚体转动动能守恒：
+\[
+\boxed{T=\frac12
+(I_1\omega_1^2+I_2\omega_2^2+I_3\omega_3^2)=\text{常数}}.
+\]
+前一式等价于无外力矩时空间角动量矢量守恒，后一式则是相应的机械能守恒。
+\end{solution}
+\begin{exercise}\label{ex:6.25}研究对称重刚体对称轴竖直向上的定点运动并判定稳定性。\end{exercise}\begin{solution}
+设支点到质心的距离为 $h$，$I_1=I_2$，$I_3$ 为对称轴转动惯量。讨论“睡眠陀螺”解：对称轴竖直向上，$\theta=0$，且刚体以角速度 $\omega_3$ 绕对称轴自转。
+
+对称重刚体的能量积分可写成一维有效势形式
+\[
+\frac12I_1\dot\theta^2+V_{\rm eff}(\theta)=E,
+\]
+其中
+\[
+V_{\rm eff}(\theta)
+=\frac{(L_z-L_3\cos\theta)^2}{2I_1\sin^2\theta}
+ +mgh\cos\theta+\frac{L_3^2}{2I_3}.
+\]
+在竖直向上的解上 $L_z=L_3=I_3\omega_3$。令 $\theta$ 为小量，则
+\[
+1-\cos\theta=\frac{\theta^2}{2}+O(\theta^4),
+\qquad
+\sin^2\theta=\theta^2+O(\theta^4),
+\]
+从而
+\[
+V_{\rm eff}(\theta)
+=V_{\rm eff}(0)
++\left(\frac{L_3^2}{8I_1}-\frac{mgh}{2}\right)\theta^2
++O(\theta^4).
+\]
+因此 $\theta=0$ 为局部极小值的条件是
+\[
+L_3^2>4I_1mgh.
+\]
+代入 $L_3=I_3\omega_3$，得到稳定条件
+\[
+\boxed{\frac{4I_1mgh}{I_3^2\omega_3^2}<1}.
+\]
+若
+\[
+\boxed{\frac{4I_1mgh}{I_3^2\omega_3^2}>1},
+\]
+则二次项为负，任意微小倾斜都会增长，竖直向上的转动不稳定；等号对应线性稳定性的临界情形。可见足够快的自转能够稳定本来处在重力势能极大的倒立姿态。
+\end{solution}
+\begin{exercise}\label{ex:6.26}利用欧拉方程证明回转仪可指示南北方向。\end{exercise}\begin{solution}
+设装置所在纬度为 $\lambda$，地球自转角速度为 $\Omega$。环的约束使刚体对称轴只能在水平轴面内转动。令 $\varphi$ 为对称轴与当地子午线的夹角，$\dot\psi$ 为刚体绕自身对称轴的快速自转角速度，并取 $I_1=I_2$、$I_3$ 为主转动惯量。
+
+在随地球转动的参考系中，角动量的主项为
+\[
+\vect L\simeq I_3\dot\psi\,\vect e_3+I_1\dot\varphi\,\vect e_z,
+\]
+其中 $\vect e_3$ 沿刚体对称轴，$\vect e_z$ 竖直。由
+\[
+\left(\frac{d\vect L}{dt}\right)_{\!\rm inertial}
+=\left(\frac{d\vect L}{dt}\right)_{\!\rm earth}
+ +\vect\Omega\times\vect L
+\]
+并取竖直分量，可得到与 Euler 方程相同的约束轴方程。由于环轴无摩擦，外力矩在竖直轴方向的分量为零；地球角速度的水平北向分量为 $\Omega\cos\lambda$，于是
+\[
+I_1\ddot\varphi
++I_3\dot\psi\,\Omega\cos\lambda\sin\varphi=0.
+\]
+因此
+\[
+\boxed{I_1\ddot\varphi
++I_3\dot\psi\,\Omega\cos\lambda\sin\varphi=0}.
+\]
+当 $|\dot\psi|\gg\Omega$ 且在稳定的子午线方向附近 $|\varphi|\ll1$ 时，
+\[
+\ddot\varphi+\omega_g^2\varphi=0,
+\qquad
+\omega_g^2=\frac{|I_3\dot\psi\,\Omega\cos\lambda|}{I_1}.
+\]
+稳定的子午线方向由自转方向决定。于是对称轴在该子午线方向两侧作小幅往复摆动，其平衡直线就是南北线；反转自转方向只会交换哪个有向方位稳定，不改变所指示的南北直线。
+\end{solution}
+\begin{exercise}\label{ex:6.27}对称重刚体稳定旋转时施加冲量，求最大章动角近似值。\end{exercise}\begin{solution}
+为避免与转动惯量符号混淆，先把题中冲量 $I$ 临时记作 $J$。冲量作用点距支点为 $d$，且冲量垂直于原来的竖直对称轴，所以它给予刚体的横向角冲量大小为
+\[
+\Delta L_\perp=Jd.
+\]
+冲量前刚体作稳定的快速自转，角动量近似沿对称轴，大小
+\[
+L_3=I_3\omega_3.
+\]
+冲量历时极短，重力冲量矩可以忽略，因此冲量刚结束时总角动量相对原竖直方向偏转一个角 $\beta$，满足
+\[
+\tan\beta=\frac{Jd}{I_3\omega_3}.
+\]
+此后在一次快速章动周期内，重力矩造成的角动量方向变化是高阶小量，可把 $\vect L$ 近似看作固定。对称轴则以近似不变的夹角 $\beta$ 绕 $\vect L$ 转动。刚受冲量时对称轴仍在原竖直方向；几何上它绕 $\vect L$ 转到圆锥的另一侧时，与原竖直方向的夹角达到最大值 $2\beta$。故
+\[
+\theta_{\max}\simeq2\beta
+=2\arctan\frac{Jd}{I_3\omega_3}.
+\]
+恢复题目把冲量记作 $I$ 的符号，
+\[
+\boxed{\theta_{\max}\simeq
+2\arctan\!\left(\frac{Id}{I_3\omega_3}\right)}.
+\]
+当 $Id\ll I_3\omega_3$ 时还可进一步写成 $\theta_{\max}\simeq2Id/(I_3\omega_3)$。
+\end{solution}
+\begin{exercise}\label{ex:6.28}由式 (6.5.1) 导出指定的刚体运动方程。\end{exercise}\begin{solution}
+式 (6.5.1) 对对称重刚体给出的前两条 Euler 方程可写为
+\[
+\begin{aligned}
+I_1\dot\omega_1+(I_3-I_1)\omega_2\omega_3
+ &=mgh\sin\theta\cos\psi,\\
+I_1\dot\omega_2+(I_1-I_3)\omega_3\omega_1
+ &=-mgh\sin\theta\sin\psi.
+\end{aligned}
+\]
+采用教材的 Euler 角约定，
+\[
+\omega_1=\dot\theta\cos\psi
+ +\dot\varphi\sin\theta\sin\psi,
+\qquad
+\omega_2=-\dot\theta\sin\psi
+ +\dot\varphi\sin\theta\cos\psi,
+\]
+以及
+\[
+\omega_3=\dot\psi+\dot\varphi\cos\theta.
+\]
+把第一条 Euler 方程乘 $\cos\psi$，第二条乘 $-\sin\psi$ 后相加。右端立即化为 $mgh\sin\theta$；左端利用
+\[
+\dot\omega_1\cos\psi-
+\dot\omega_2\sin\psi
+=\ddot\theta+\dot\varphi\dot\psi\sin\theta,
+\]
+和
+\[
+\omega_2\cos\psi+\omega_1\sin\psi
+=\dot\varphi\sin\theta,
+\]
+得到
+\[
+I_1\ddot\theta
++I_1\dot\varphi\dot\psi\sin\theta
++(I_3-I_1)\omega_3\dot\varphi\sin\theta
+=mgh\sin\theta.
+\]
+最后用 $\dot\psi=\omega_3-\dot\varphi\cos\theta$ 消去 $\dot\psi$，整理即得
+\[
+\boxed{
+I_1\ddot\theta
+=mgh\sin\theta
+-\dot\varphi\left(
+I_3\omega_3\sin\theta
+-I_1\dot\varphi\sin\theta\cos\theta
+\right)}.
+\]
+这就是题目所要求由式 (6.5.1) 导出的运动方程。
+\end{solution}
