@@ -61,12 +61,169 @@ F_\varphi&=m(r\ddot\varphi+2\dot r\dot\varphi+2r\dot\theta\dot\varphi\cot\theta)
 按拉格朗日方式求解习题 1.17、1.20、1.21。
 \end{exercise}
 \begin{solution}
+本题要求用拉格朗日方程重做习题 1.17、1.20、1.21。下面分别选取最少的一组广义坐标。
+
+\textbf{(1) 习题 1.17。}
+设棱柱质量为 $M$，两个物体质量分别为 $m_1,m_2$；左右斜面与水平面的夹角分别为 $\alpha,\beta$。取棱柱向右的位移为 $X$，再取 $q$ 为 $m_1$ 沿左斜面向上、同时 $m_2$ 沿右斜面向下的位移。绳长约束已经由同一个 $q$ 自动满足。于是
+\[
+\begin{aligned}
+T={}&\frac12(M+m_1+m_2)\dot X^2+\frac12(m_1+m_2)\dot q^2\\
+&+(m_1\cos\alpha+m_2\cos\beta)\dot X\dot q,\\
+V={}&gq(m_1\sin\alpha-m_2\sin\beta).
+\end{aligned}
+\]
+记
+\[
+A=M+m_1+m_2,\qquad B=m_1+m_2,\qquad
+C=m_1\cos\alpha+m_2\cos\beta,
+\]
+则 $L=T-V$ 给出
+\[
+A\ddot X+C\ddot q=0,\qquad
+C\ddot X+B\ddot q+g(m_1\sin\alpha-m_2\sin\beta)=0.
+\]
+因此
+\[
+\boxed{
+\ddot X=\frac{(m_1\sin\alpha-m_2\sin\beta)
+(m_1\cos\alpha+m_2\cos\beta)g}
+{(m_1+m_2)(M+m_1+m_2)-(m_1\cos\alpha+m_2\cos\beta)^2}}
+\]
+以及
+\[
+\boxed{
+\ddot q=\frac{(m_2\sin\beta-m_1\sin\alpha)(M+m_1+m_2)g}
+{(m_1+m_2)(M+m_1+m_2)-(m_1\cos\alpha+m_2\cos\beta)^2}}.
+\]
+若初态静止，$X,q$ 都按上述常加速度作二次时间变化；若计算所得符号为负，实际运动方向与所选正方向相反。
+
+\textbf{(2) 习题 1.20。}
+取竖直向下为正，$x_1,x_2$ 分别为两质点到固定端的坐标；两弹簧的自然长与劲度系数分别为 $(l_1,k_1)$、$(l_2,k_2)$。有
+\[
+T=\frac12m_1\dot x_1^2+\frac12m_2\dot x_2^2,
+\]
+\[
+V=\frac12k_1(x_1-l_1)^2+\frac12k_2(x_2-x_1-l_2)^2-m_1gx_1-m_2gx_2.
+\]
+拉格朗日方程为
+\[
+\begin{cases}
+m_1\ddot x_1+k_1(x_1-l_1)-k_2(x_2-x_1-l_2)-m_1g=0,\\
+m_2\ddot x_2+k_2(x_2-x_1-l_2)-m_2g=0.
+\end{cases}
+\]
+平衡位置是
+\[
+x_{1e}=l_1+\frac{(m_1+m_2)g}{k_1},\qquad
+x_{2e}=l_1+l_2+\frac{(m_1+m_2)g}{k_1}+\frac{m_2g}{k_2}.
+\]
+令 $\xi_i=x_i-x_{ie}$，则
+\[
+\begin{pmatrix}m_1&0\\0&m_2\end{pmatrix}\ddot{\boldsymbol\xi}
++\begin{pmatrix}k_1+k_2&-k_2\\-k_2&k_2\end{pmatrix}\boldsymbol\xi=0.
+\]
+特征方程为
+\[
+m_1m_2\omega^4-\bigl[m_2(k_1+k_2)+m_1k_2\bigr]\omega^2+k_1k_2=0.
+\]
+若记 $D=m_2(k_1+k_2)+m_1k_2$，则两个圆频率可写成
+\[
+\boxed{
+\omega_{1,2}^2=\frac{D\mp\sqrt{D^2-4m_1m_2k_1k_2}}{2m_1m_2}}
+\]
+（$\omega_1<\omega_2$）。相应模态满足
+\[
+\frac{B_j}{A_j}=\frac{k_2}{k_2-m_2\omega_j^2},
+\]
+故一般运动为
+\[
+\xi_1=\sum_{j=1}^2A_j\cos(\omega_jt+\phi_j),\qquad
+\xi_2=\sum_{j=1}^2B_j\cos(\omega_jt+\phi_j),
+\]
+常数由初始条件确定。这与习题 1.20 给出的两个简正振动叠加完全一致。
+
+\textbf{(3) 习题 1.21。}
+取质点坐标 $x$ 竖直向上，并令 $x=0$ 对应弹簧无伸缩时的位置。绳长约束使弹簧形变量的绝对值也是 $|x|$，于是
+\[
+L=\frac12m\dot x^2-\frac12kx^2-mgx.
+\]
+从而
+\[
+m\ddot x+kx+mg=0.
+\]
+所以
+\[
+\boxed{x=C_1\cos\left(\sqrt{\frac{k}{m}}t+C_2\right)-\frac{mg}{k}},
+\]
+其中 $C_1,C_2$ 由初始条件确定。
 \end{solution}
 
 \begin{exercise}\label{ex:3.2}
 半径为 $R$ 的光滑钢丝圆圈以角速度 $\omega_0$ 绕竖直直径转动。质点 $M$ 穿在圆圈上，求运动方程及平衡位置附近的小振动频率。
 \end{exercise}
 \begin{solution}
+按原书题图，令 $\theta$ 为质点所在半径与最低点方向 $OC$ 的夹角，故 $\theta=0$ 在最低点 $C$。圆圈绕竖直直径以恒定角速度 $\omega_0$ 转动，质点质量记为 $m$。质点到转轴的距离为 $R\sin\theta$，因此
+\[
+T=\frac12mR^2\left(\dot\theta^2+\omega_0^2\sin^2\theta\right),
+\qquad
+V=-mgR\cos\theta.
+\]
+拉格朗日方程给出
+\[
+\boxed{R\ddot\theta=R\omega_0^2\sin\theta\cos\theta-g\sin\theta}.
+\]
+
+原书题面还包括从 $C$ 到 $B$ 的时间、平衡位置以及临界角速度，下面一并求出。
+
+若质点从 $C$ 出发且初速恰能到达最高点 $A$，则在 $A$ 有 $\theta=\pi,\dot\theta=0$。由能量积分
+\[
+\frac12R^2\dot\theta^2-\frac12R^2\omega_0^2\sin^2\theta-gR\cos\theta=gR,
+\]
+故初始切向速度为 $R\dot\theta(0)=2\sqrt{gR}$，并且
+\[
+\dot\theta^2=\omega_0^2\sin^2\theta+\frac{2g}{R}(1+\cos\theta).
+\]
+令 $u=\tan(\theta/2)$，从 $C$ 到 $B$ 时 $u:0\to1$，于是
+\[
+\dot u^2=\left(\omega_0^2+\frac gR\right)u^2+\frac gR.
+\]
+积分得
+\[
+\boxed{
+t_{C\to B}=\sqrt{\frac{R}{\omega_0^2R+g}}
+\ln\left[
+\sqrt{\frac{\omega_0^2R+2g}{g}}+
+\sqrt{\frac{\omega_0^2R+g}{g}}
+\right]}.
+\]
+
+平衡条件为
+\[
+\sin\theta\left(\omega_0^2\cos\theta-\frac gR\right)=0.
+\]
+最高点总是不稳定。若
+\[
+\omega_0<\sqrt{\frac gR},
+\]
+最低点稳定，令 $\theta$ 为小量可得
+\[
+\ddot\theta+\left(\frac gR-\omega_0^2\right)\theta=0,
+\qquad
+\boxed{\Omega=\sqrt{\frac{g-\omega_0^2R}{R}}}.
+\]
+若 $\omega_0>\sqrt{g/R}$，最低点失稳，而圆圈两侧出现对称稳定平衡位置
+\[
+\boxed{\cos\theta_e=\frac{g}{\omega_0^2R}},
+\]
+即从最低点向上偏转 $\arccos[g/(\omega_0^2R)]$。令 $\theta=\theta_e+\eta$ 并线性化，得到
+\[
+\boxed{\Omega=\sqrt{\omega_0^2-\frac{g^2}{\omega_0^2R^2}}}.
+\]
+因此临界值为
+\[
+\boxed{\omega_c=\sqrt{\frac gR}}.
+\]
+在 $\omega_0<\omega_c$ 时，除最低点外离心惯性力的切向分量不足以抵消重力切向分量；超过临界值后，两者可在离开最低点的位置相抵。恰在临界值时最低点是退化稳定平衡，线性小振动频率为零。
 \end{solution}
 
 \begin{exercise}\label{ex:3.3}
@@ -88,18 +245,143 @@ F_\varphi&=m(r\ddot\varphi+2\dot r\dot\varphi+2r\dot\theta\dot\varphi\cot\theta)
 \end{figure}
 \end{exercise}
 \begin{solution}
+按原书题面，初始时恰有一半链长在桌面上、另一半垂下，并由静止释放。设链的线密度为 $\lambda$，总长为 $l$，令 $x$ 为垂下部分的长度。理想柔链不可伸长，所以整条链各处速率的大小都是 $\dot x$。于是
+\[
+T=\frac12\lambda l\dot x^2.
+\]
+以桌面高度为重力势能零点，垂下部分质量为 $\lambda x$，其质心位于桌面下方 $x/2$，所以
+\[
+V=-\frac12\lambda gx^2.
+\]
+拉格朗日函数
+\[
+L=\frac12\lambda l\dot x^2+\frac12\lambda gx^2
+\]
+给出
+\[
+\boxed{\ddot x=\frac glx}.
+\]
+初始条件为 $x(0)=l/2,\ \dot x(0)=0$，故
+\[
+x(t)=\frac l2\cosh\left(\sqrt{\frac gl}\,t\right).
+\]
+链刚好全部离开桌面时 $x=l$，此时
+\[
+\cosh\left(\sqrt{\frac gl}\,t_*\right)=2,
+\qquad
+\sinh\left(\sqrt{\frac gl}\,t_*\right)=\sqrt3.
+\]
+因此
+\[
+\boxed{v_*=\dot x(t_*)=\frac{\sqrt{3gl}}{2}}.
+\]
+也可直接由能量守恒得到同一结果。
 \end{solution}
 
 \begin{exercise}\label{ex:3.4}
 用手扶持均质杆 $AB$ 使其立于光滑水平面上，放手任其倾倒，求解运动。已知杆长为 $2l$。
 \end{exercise}
 \begin{solution}
+按原书题图，设杆与水平面的夹角为 $\theta$，放手时 $\theta=\alpha$ 且 $\dot\theta=0$。杆长为 $2l$，质心记为 $O$，故只要端点 $A$ 仍与光滑水平面接触，就有
+\[
+y_O=l\sin\theta.
+\]
+水平方向无外力，所以 $x_O$ 是循环坐标。均质杆对质心的转动惯量为
+\[
+I_O=\frac{1}{12}m(2l)^2=\frac13ml^2.
+\]
+于是
+\[
+T=\frac12m\dot x_O^2+
+\frac{ml^2}{6}(1+3\cos^2\theta)\dot\theta^2,
+\qquad
+V=mgl\sin\theta.
+\]
+由 $x_O$ 的拉格朗日方程，若初态静止，则
+\[
+\boxed{\dot x_O=0}.
+\]
+能量守恒给出
+\[
+\frac{ml^2}{6}(1+3\cos^2\theta)\dot\theta^2+mgl\sin\theta
+=mgl\sin\alpha.
+\]
+所以倾倒过程中的角速度大小为
+\[
+\boxed{
+|\dot\theta|=\sqrt{\frac{6g(\sin\alpha-\sin\theta)}
+{l(1+3\cos^2\theta)}}}.
+\]
+若取 $\theta$ 从水平面向上为正，则杆向右倾倒时应取负号。质心的竖直速度为
+\[
+\boxed{\dot y_O=l\dot\theta\cos\theta}.
+\]
+因此运动也可写成时间积分
+\[
+t=\sqrt{\frac{l}{6g}}
+\int_{\theta}^{\alpha}
+\sqrt{\frac{1+3\cos^2u}{\sin\alpha-\sin u}}\,\mathrm du,
+\]
+这与 $x_O=\text{常数}$ 一起完全确定杆的运动。
 \end{solution}
 
 \begin{exercise}\label{ex:3.5}
 空心圆环可绕竖直直径转动，环上有质点从静止点 $A$ 出发，在微小扰动下滑动。求质点滑到 $B,C$ 点时的速度及其在平衡位置附近的振动频率。
 \end{exercise}
 \begin{solution}
+按原书题面，空心圆环绕其竖直直径 $AC$ 自由转动，转动惯量为 $I$、半径为 $R$，初始角速度为 $\omega_0$；质量为 $m$ 的质点最初位于轴上的最高点 $A$，受微扰后沿光滑环内壁下滑。令 $\theta$ 从 $A$ 向下量，令 $\phi$ 为圆环绕 $AC$ 的转角。则
+\[
+T=\frac12mR^2\dot\theta^2+
+\frac12\left(I+mR^2\sin^2\theta\right)\dot\phi^2,
+\qquad
+V=mgR\cos\theta.
+\]
+$\phi$ 是循环坐标，故绕竖直轴的角动量守恒：
+\[
+\left(I+mR^2\sin^2\theta\right)\dot\phi=I\omega_0.
+\]
+从而
+\[
+\boxed{\dot\phi=\frac{I\omega_0}{I+mR^2\sin^2\theta}}.
+\]
+总能量也守恒：
+\[
+\frac12mR^2\dot\theta^2+
+\frac{I^2\omega_0^2}{2(I+mR^2\sin^2\theta)}+mgR\cos\theta
+=\frac12I\omega_0^2+mgR.
+\]
+因此质点相对于圆环的速率 $u=R|\dot\theta|$ 满足
+\[
+\boxed{
+u^2=2gR(1-\cos\theta)+
+\frac{I\omega_0^2R^2\sin^2\theta}{I+mR^2\sin^2\theta}}.
+\]
+在 $B$ 点 $\theta=\pi/2$，所以
+\[
+\boxed{\dot\phi_B=\frac{I\omega_0}{I+mR^2}},
+\qquad
+\boxed{u_B=\sqrt{2Rg+\frac{I\omega_0^2R^2}{I+mR^2}}}.
+\]
+若还要质点的绝对速率，则因该处相对速度与环带来的速度互相垂直，
+\[
+v_B^2=u_B^2+R^2\dot\phi_B^2.
+\]
+在最低点 $C$，$\theta=\pi$，质点又回到转轴上，因此
+\[
+\boxed{\dot\phi_C=\omega_0},\qquad
+\boxed{u_C=v_C=2\sqrt{Rg}}.
+\]
+
+原书 3.5 到此即结束。若按本仓现有题面额外考察 $C$ 点附近的小振动，消去循环坐标 $\phi$ 后把有效势能在 $\theta=\pi$ 附近展开，可得
+\[
+\ddot\eta+\left(\frac gR-\omega_0^2\right)\eta=0,
+\qquad \eta=\theta-\pi.
+\]
+故 $C$ 点在 $\omega_0<\sqrt{g/R}$ 时稳定，小振动圆频率为
+\[
+\boxed{\Omega_C=\sqrt{\frac gR-\omega_0^2}};
+\]
+超过这一临界值时 $C$ 点失稳。
 \end{solution}
 
 \begin{exercise}\label{ex:3.6}
@@ -120,30 +402,175 @@ F_\varphi&=m(r\ddot\varphi+2\dot r\dot\varphi+2r\dot\theta\dot\varphi\cot\theta)
 \end{figure}
 \end{exercise}
 \begin{solution}
+令柱体质量为 $m$，柱心到槽心的距离
+\[
+a=R-r,
+\]
+并以柱心连线偏离最低位置的角度 $\theta$ 为广义坐标。再以 $\psi$ 表示柱体自转角。无滑动条件给出（符号取决于 $\psi$ 的正向）
+\[
+r\dot\psi=-a\dot\theta.
+\]
+均质实心柱绕自身轴的转动惯量为 $I_C=mr^2/2$，所以消去 $\psi$ 后
+\[
+\begin{aligned}
+T&=\frac12ma^2\dot\theta^2+
+\frac12\frac{mr^2}{2}\left(\frac a r\right)^2\dot\theta^2
+=\frac34ma^2\dot\theta^2,\\
+V&=-mga\cos\theta.
+\end{aligned}
+\]
+因此
+\[
+L=\frac34ma^2\dot\theta^2+mga\cos\theta,
+\]
+拉格朗日方程为
+\[
+\boxed{\frac32ma^2\ddot\theta+mga\sin\theta=0},
+\]
+或
+\[
+\boxed{\ddot\theta+\frac{2g}{3(R-r)}\sin\theta=0}.
+\]
+小幅运动时 $\sin\theta\simeq\theta$，故
+\[
+\Omega=\sqrt{\frac{2g}{3(R-r)}},
+\]
+周期为
+\[
+\boxed{T=2\pi\sqrt{\frac{3(R-r)}{2g}}
+=\pi\sqrt{\frac{6(R-r)}{g}}}.
+\]
 \end{solution}
 
 \begin{exercise}\label{ex:3.7}
 试推导球坐标系中的质点运动方程。
 \end{exercise}
 \begin{solution}
+采用通常的球坐标 $(r,\theta,\varphi)$，其中 $\theta$ 为极角、$\varphi$ 为方位角。质点的动能是
+\[
+T=\frac12m\left(\dot r^2+r^2\dot\theta^2+r^2\sin^2\theta\,\dot\varphi^2\right).
+\]
+若 $F_r,F_\theta,F_\varphi$ 表示力在三个单位基矢
+$\vect e_r,\vect e_\theta,\vect e_\varphi$ 上的物理分量，则相应广义力为
+\[
+Q_r=F_r,\qquad Q_\theta=rF_\theta,\qquad
+Q_\varphi=r\sin\theta\,F_\varphi.
+\]
+对三个广义坐标分别使用拉格朗日方程，得到
+\[
+\boxed{
+\begin{aligned}
+F_r={}&m\left(\ddot r-r\dot\theta^2-r\dot\varphi^2\sin^2\theta\right),\\
+F_\theta={}&m\left(r\ddot\theta+2\dot r\dot\theta-r\dot\varphi^2\sin\theta\cos\theta\right),\\
+F_\varphi={}&m\left(r\sin\theta\,\ddot\varphi
++2\dot r\sin\theta\,\dot\varphi
++2r\cos\theta\,\dot\theta\dot\varphi\right).
+\end{aligned}}
+\]
+这正是球坐标中加速度三个物理分量乘以质量所得的运动方程。特别要注意，$F_\varphi$ 的物理分量中不能漏掉整体的 $\sin\theta$ 因子。
 \end{solution}
 
 \begin{exercise}\label{ex:3.8}
 均质圆环可绕通过圆心且垂直环面的水平轴自转；均质杆 $AB$ 长 $l$、质量 $m$，两端在环上自由滑动。求系统运动情况。
 \end{exercise}
 \begin{solution}
+原书印刷页 445 的题意是：圆环绕\emph{通过环上一点 $O$} 且垂直于环面的水平轴转动，而不是绕圆心转动。以下按原书题意求解。设环质量为 $M$、半径为 $R$，杆质量为 $m$、长度为 $l$。令通过 $O$ 的圆环直径与竖直方向夹角为 $\theta$；令环心到杆质心的连线与竖直方向夹角为 $\varphi$。由于杆是圆内固定长度的弦，杆质心到环心的距离恒为
+\[
+h=\sqrt{R^2-\frac{l^2}{4}}.
+\]
+圆环绕环上一点 $O$ 的转动惯量由平行轴定理为 $2MR^2$。杆质心的位置可写成两个定长矢量之和，因此系统动能为
+\[
+T=\frac12(2M+m)R^2\dot\theta^2
++mRh\dot\theta\dot\varphi\cos(\theta-\varphi)
++\frac12m\left(h^2+\frac{l^2}{12}\right)\dot\varphi^2.
+\]
+取竖直向下为正方向，则势能可写为
+\[
+V=-(M+m)gR\cos\theta-mgh\cos\varphi.
+\]
+将 $L=T-V$ 分别代入 $\theta,\varphi$ 的拉格朗日方程，得到
+\[
+\boxed{
+\begin{aligned}
+&(2M+m)R^2\ddot\theta
++mRh\ddot\varphi\cos(\theta-\varphi)
++mRh\dot\varphi^2\sin(\theta-\varphi)
++(M+m)gR\sin\theta=0,\\
+&m\left(h^2+\frac{l^2}{12}\right)\ddot\varphi
++mRh\ddot\theta\cos(\theta-\varphi)
+-mRh\dot\theta^2\sin(\theta-\varphi)
++mgh\sin\varphi=0.
+\end{aligned}}
+\]
+给定 $\theta,\varphi$ 及其初速度后，这两个耦合非线性方程确定系统运动；由于 $L$ 不显含时间，相应总机械能守恒，可作为积分与数值计算的校验。
 \end{solution}
 
 \begin{exercise}\label{ex:3.9}
 均质杆和弹簧组成的系统在竖直方向运动，求质点和杆的运动方程。
 \end{exercise}
 \begin{solution}
+按原书题面，弹簧自然长度为 $l$、劲度系数为 $k$，上端固定；下端悬挂一根长度为 $L$、质量为 $M$ 的均质杆，杆可在某一竖直平面内摆动。取 $x$ 轴竖直向下，原点在弹簧上端；令 $x$ 为弹簧下端（亦即杆的悬点）的坐标，$\theta$ 为杆与竖直向下方向的夹角。
+
+杆质心坐标可取为
+\[
+X_G=\frac L2\sin\theta,\qquad
+Y_G=x+\frac L2\cos\theta.
+\]
+于是质心平动与绕质心转动合起来给出
+\[
+T=\frac12M\dot x^2-
+\frac12ML\dot x\dot\theta\sin\theta+
+\frac16ML^2\dot\theta^2,
+\]
+其中已用到 $I_G=ML^2/12$。势能为
+\[
+V=\frac12k(x-l)^2-Mg\left(x+\frac L2\cos\theta\right).
+\]
+由 $L=T-V$ 对 $x,\theta$ 分别列拉格朗日方程，整理得
+\[
+\boxed{
+\begin{cases}
+2L\ddot\theta-3\ddot x\sin\theta+3g\sin\theta=0,\\
+2\ddot x-L\ddot\theta\sin\theta-L\dot\theta^2\cos\theta
++\dfrac{2k}{M}(x-l)-2g=0.
+\end{cases}}
+\]
+这就是原书答案页 464 所列的耦合运动方程。作为量纲与平衡检查，令 $\theta=0$ 且各时间导数为零，可得静态伸长 $x-l=Mg/k$。
 \end{solution}
 
 \begin{exercise}\label{ex:3.10}
 圆环以角速度 $\omega$ 绕通过环上一点且垂直环面的竖直轴转动，质点穿在环上，求运动方程。
 \end{exercise}
 \begin{solution}
+按原书题意，圆环位于水平面内，以恒定角速度 $\omega_0$ 绕通过环上一点 $O$、且垂直于环面的竖直轴转动。设环心为 $C$，质点为 $P$，令
+\[
+\phi=\omega_0t,
+\]
+并令 $\theta$ 为半径 $CP$ 相对于 $OC$ 的有向夹角。用平面单位矢量 $\vect e(\alpha)$ 表示方位角为 $\alpha$ 的方向，则质点的位置为
+\[
+\vect r=R\vect e(\phi)+R\vect e(\phi+\theta).
+\]
+因此
+\[
+T=\frac12mR^2\left[
+\omega_0^2+(\omega_0+\dot\theta)^2
++2\omega_0(\omega_0+\dot\theta)\cos\theta
+\right].
+\]
+圆环水平，重力在约束切向上不作功，故可取 $V$ 为常数。对 $\theta$ 使用拉格朗日方程，含 $\dot\theta\sin\theta$ 的项恰好相消，得到
+\[
+\boxed{\ddot\theta+\omega_0^2\sin\theta=0}.
+\]
+这与数学摆方程同形。其第一积分为
+\[
+\boxed{\frac12\dot\theta^2-\omega_0^2\cos\theta=C},
+\]
+故给定 $\theta(0)=\theta_0,\dot\theta(0)=v_0$ 后可写成
+\[
+t=\int_{\theta_0}^{\theta}
+\frac{\mathrm du}{\sqrt{v_0^2+2\omega_0^2(\cos u-\cos\theta_0)}}.
+\]
+在稳定平衡 $\theta=0$ 附近，$\ddot\theta+\omega_0^2\theta=0$，小振动圆频率就是 $\omega_0$。若沿用本仓题面记号 $\omega$，只需把上述 $\omega_0$ 全部换成 $\omega$。
 \end{solution}
 
 \begin{exercise}\label{ex:3.11}
