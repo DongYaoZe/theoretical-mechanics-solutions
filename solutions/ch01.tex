@@ -246,6 +246,20 @@ h=R(1+\cos\alpha)+\frac R2\cos\alpha,\qquad \alpha=45^\circ.
 \begin{exercise}\label{ex:1.11}
 均质球，用竖直平面剖分为两半，再用绳沿着半腰捆起来放在光滑桌面上。求绳中张力（均质半球的质心距离其底面 $3R/8$）。
 
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.75,>=Stealth]
+  \draw[thick,fill=gray!12] (-1.35,0) arc (180:360:1.35 and 0.72) -- cycle;
+  \draw[thick,fill=gray!22] (-1.35,0) arc (180:0:1.35 and 0.72) -- cycle;
+  \draw[thick] (-1.35,0) arc (180:360:1.35 and 0.72);
+  \draw[red!70!black,very thick] (-1.1,0.12) arc (180:360:1.1 and 0.58);
+  \node at (0,-0.95) {光滑桌面};
+  \node[red!70!black] at (0,0.7) {绳};
+  \draw[<->] (-1.35,-0.3)--(1.35,-0.3) node[midway,below] {$2R$};
+\end{tikzpicture}
+\caption{习题 1.11 的两半球与腰部绳圈示意图}
+\end{figure}
+
 \end{exercise}
 \begin{solution}
 \end{solution}
@@ -282,6 +296,24 @@ $AB$ 和 $CD$ 是两根相同的棒，质量各为 $m$，长度各为 $l$。在 
 
 \begin{exercise}\label{ex:1.14}
 轻三脚架放在光滑水平面上，着地点恰为等边三角形的顶点。三脚的长度同为 $l$，与竖直线成同一角度 $\theta$。三角架承载重量 $W$。为免三脚向外滑动，用绳环绕三脚的着地点成为等边三角形的绳圈，求绳中张力。
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=0.72,>=Stealth]
+  \coordinate (A) at (-1.35,0);
+  \coordinate (B) at (1.35,0);
+  \coordinate (C) at (0,1.55);
+  \coordinate (O) at (0,2.65);
+  \draw[thick] (A)--(B)--(C)--cycle;
+  \draw[thick] (O)--(A) (O)--(B) (O)--(C);
+  \draw[red!70!black,very thick] (A)--(B)--(C)--cycle;
+  \draw[->] (O)--(0,1.8) node[left] {$W$};
+  \draw (0.15,2.35) arc (-70:-30:0.32);
+  \node at (0.45,2.22) {$\theta$};
+  \node[red!70!black] at (0,-0.2) {绳圈};
+\end{tikzpicture}
+\caption{习题 1.14 的三脚架与地面绳圈示意图}
+\end{figure}
 
 \end{exercise}
 \begin{solution}
