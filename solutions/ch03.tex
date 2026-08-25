@@ -150,60 +150,454 @@ F_\varphi&=m(r\ddot\varphi+2\dot r\dot\varphi+2r\dot\theta\dot\varphi\cot\theta)
 细杆 $AB$ 绕 $O$ 点以角速度 $\omega_0$ 在竖直平面内转动，求质点运动情况，已知初始条件 $q(0)=0,\dot q(0)=0$。
 \end{exercise}
 \begin{solution}
+按原书图 3.11，令从 $O$ 到杆的垂足的距离为常数 $a$，以该垂足为杆上坐标原点，$q$ 沿杆取向下的一侧为正。记
+\[
+\theta=\omega_0t,
+\qquad
+\vect e_n=(\cos\theta,\sin\theta),
+\qquad
+\vect e_t=(\sin\theta,-\cos\theta),
+\]
+其中 $\vect e_n$ 垂直于杆，$\vect e_t$ 沿杆。质点的位置为
+\[
+\vect r=a\vect e_n+q\vect e_t.
+\]
+由 $\dot{\vect e}_n=-\omega_0\vect e_t$、$\dot{\vect e}_t=\omega_0\vect e_n$，有
+\[
+\dot{\vect r}=(\dot q-a\omega_0)\vect e_t+\omega_0q\vect e_n,
+\]
+所以
+\[
+T=\frac m2\bigl[(\dot q-a\omega_0)^2+\omega_0^2q^2\bigr].
+\]
+取竖直向上为 $y$ 正向，则 $y=a\sin\theta-q\cos\theta$，从而
+\[
+V=mg(a\sin\theta-q\cos\theta).
+\]
+把 $L=T-V$ 代入拉格朗日方程，常数距离 $a$ 恰好消去，得到
+\[
+\boxed{\ddot q-\omega_0^2q=g\cos\omega_0t}.
+\]
+其通解为
+\[
+q=C_1\cosh\omega_0t+C_2\sinh\omega_0t-
+\frac{g}{2\omega_0^2}\cos\omega_0t.
+\]
+由 $q(0)=\dot q(0)=0$ 得
+\[
+C_1=\frac{g}{2\omega_0^2},\qquad C_2=0.
+\]
+故质点沿杆的运动为
+\[
+\boxed{q(t)=\frac{g}{2\omega_0^2}
+\bigl(\cosh\omega_0t-\cos\omega_0t\bigr)}.
+\]
+$t\to0$ 时 $q\sim gt^2/2$，与初始时重力沿杆方向产生加速度 $g$ 相符。
 \end{solution}
 
 \begin{exercise}\label{ex:3.12}
 均质圆环水平地悬挂，三根悬线在平衡时竖直，悬点在环上的三个等分点，求小幅摆动频率。
 \end{exercise}
 \begin{solution}
+设圆环半径、质量分别为 $R,M$，每根悬线长为 $l$。所求为圆环绕竖直轴的小幅扭转振动。令圆环相对平衡位置转过小角 $\varphi$。任一悬线下端在水平面内相对上端的位移为
+\[
+d=2R\sin\frac{\varphi}{2}=R\varphi+O(\varphi^3).
+\]
+由于悬线长度不变，圆环整体上升
+\[
+\Delta h=l-\sqrt{l^2-d^2}
+=\frac{d^2}{2l}+O(d^4)
+=\frac{R^2\varphi^2}{2l}+O(\varphi^4).
+\]
+三根悬线给出的几何条件相同，因此圆环仍保持水平。保留二阶小量，重力势能为
+\[
+V=Mg\Delta h=\frac{MgR^2}{2l}\varphi^2.
+\]
+薄圆环关于竖直对称轴的转动惯量为 $I=MR^2$，故
+\[
+T=\frac12MR^2\dot\varphi^2.
+\]
+拉格朗日方程给出
+\[
+MR^2\ddot\varphi+\frac{MgR^2}{l}\varphi=0,
+\]
+即
+\[
+\boxed{\ddot\varphi+\frac gl\varphi=0},
+\qquad
+\boxed{\omega=\sqrt{\frac gl}}.
+\]
+可见频率与圆环的质量和半径均无关。
 \end{solution}
 
 \begin{exercise}\label{ex:3.13}
 质点放在光滑斜面上，斜面底面为粗糙平面；圆柱具有光滑细轴，轴上悬挂单摆，求系统拉格朗日方程。
 \end{exercise}
 \begin{solution}
+按原书图 3.13 的完整装置，楔子质量为 $M$，置于光滑水平面；半径为 $R$、质量为 $m_1$ 的均质圆柱在倾角为 $\theta$ 的粗糙斜面上无滑动滚下。先不加摆球。取楔子向右位移为 $x$，圆柱沿斜面向下的位移为 $s$。圆柱质心速度满足
+\[
+v_1^2=\dot x^2+\dot s^2-2\dot x\dot s\cos\theta,
+\]
+而无滑动条件给出圆柱自转角速度 $\dot\psi=\dot s/R$。因
+$I_C=m_1R^2/2$，系统拉格朗日函数可写为
+\[
+L_0=\frac12(M+m_1)\dot x^2+\frac34m_1\dot s^2
+-m_1\dot x\dot s\cos\theta+m_1gs\sin\theta.
+\]
+于是
+\[
+(M+m_1)\ddot x-m_1\ddot s\cos\theta=0,
+\]
+\[
+\frac32m_1\ddot s-m_1\ddot x\cos\theta-m_1g\sin\theta=0.
+\]
+联立可得楔子与圆柱沿斜面向下的加速度
+\[
+\boxed{
+\ddot x=\frac{2m_1g\sin\theta\cos\theta}
+{3(M+m_1)-2m_1\cos^2\theta}},
+\]
+\[
+\boxed{
+\ddot s=\frac{2(M+m_1)g\sin\theta}
+{3(M+m_1)-2m_1\cos^2\theta}}.
+\]
+
+再在圆柱的光滑细轴上悬挂长为 $l$、摆球质量为 $m_2$ 的单摆。令 $\varphi$ 为悬线相对竖直向下方向的夹角，以逆时针为正。摆球速度平方为
+\[
+\begin{aligned}
+v_2^2={}&\dot x^2+\dot s^2+l^2\dot\varphi^2
+-2\dot x\dot s\cos\theta
++2l\dot x\dot\varphi\cos\varphi\\
+&-2l\dot s\dot\varphi\cos(\theta-\varphi).
+\end{aligned}
+\]
+去掉无关常数后，三自由度系统的拉格朗日函数为
+\[
+\begin{aligned}
+L={}&\frac12(M+m_1+m_2)\dot x^2
++\frac12\left(\frac32m_1+m_2\right)\dot s^2
++\frac12m_2l^2\dot\varphi^2\\
+&-(m_1+m_2)\dot x\dot s\cos\theta
++m_2l\dot x\dot\varphi\cos\varphi
+-m_2l\dot s\dot\varphi\cos(\theta-\varphi)\\
+&+(m_1+m_2)gs\sin\theta+m_2gl\cos\varphi.
+\end{aligned}
+\]
+分别对 $x,s,\varphi$ 使用拉格朗日方程，得到
+\[
+\boxed{
+\frac{\mathrm d}{\mathrm dt}
+\left[(M+m_1+m_2)\dot x-(m_1+m_2)\dot s\cos\theta
++m_2l\dot\varphi\cos\varphi\right]=0},
+\]
+\[
+\boxed{
+\frac{\mathrm d}{\mathrm dt}
+\left[\left(\frac32m_1+m_2\right)\dot s
+-(m_1+m_2)\dot x\cos\theta
+-m_2l\dot\varphi\cos(\theta-\varphi)\right]
+-(m_1+m_2)g\sin\theta=0},
+\]
+以及在约去公因子 $m_2l$ 后
+\[
+\boxed{l\ddot\varphi-\ddot s\cos(\theta-\varphi)
++\ddot x\cos\varphi+g\sin\varphi=0}.
+\]
+第一式也表明水平方向没有外力，系统总水平动量守恒。
 \end{solution}
 
 \begin{exercise}\label{ex:3.14}
 质量为 $m$ 的质点连接于不可伸缩轻杆一端，另一端可绕固定点向任意方向自由运动，求解摆球运动。
 \end{exercise}
 \begin{solution}
+这是球摆。设轻杆长为 $l$，以竖直向下方向为极轴，令 $\theta$ 为杆与竖直向下方向的夹角，$\varphi$ 为绕竖直轴的方位角。质点的动能和势能为
+\[
+T=\frac12ml^2\left(\dot\theta^2+\sin^2\theta\,\dot\varphi^2\right),
+\qquad
+V=-mgl\cos\theta,
+\]
+故
+\[
+L=T-V=\frac12ml^2\left(\dot\theta^2+\sin^2\theta\,\dot\varphi^2\right)
++mgl\cos\theta.
+\]
+拉格朗日方程为
+\[
+\boxed{\ddot\theta-\sin\theta\cos\theta\,\dot\varphi^2
++\frac gl\sin\theta=0},
+\]
+\[
+\boxed{\frac{\mathrm d}{\mathrm dt}
+\left(ml^2\sin^2\theta\,\dot\varphi\right)=0}.
+\]
+因此竖直方向角动量
+\[
+J=ml^2\sin^2\theta\,\dot\varphi
+\]
+为常数。系统又不显含时间，故机械能
+\[
+E=\frac12ml^2\dot\theta^2+
+\frac{J^2}{2ml^2\sin^2\theta}-mgl\cos\theta
+\]
+也为常数。于是 $\theta$ 的运动化为一维有效势问题
+\[
+\frac12ml^2\dot\theta^2+U_{\rm eff}(\theta)=E,
+\qquad
+U_{\rm eff}(\theta)=
+\frac{J^2}{2ml^2\sin^2\theta}-mgl\cos\theta.
+\]
+从而
+\[
+t-t_0=\pm\int_{\theta_0}^{\theta}
+\frac{\mathrm d\vartheta}
+{\sqrt{\dfrac{2}{ml^2}\left[E-U_{\rm eff}(\vartheta)\right]}},
+\]
+而方位角由
+\[
+\varphi-\varphi_0
+=\pm\int_{\theta_0}^{\theta}
+\frac{J\,\mathrm d\vartheta}
+{ml^2\sin^2\vartheta\,
+\sqrt{\dfrac{2}{ml^2}\left[E-U_{\rm eff}(\vartheta)\right]}}
+\]
+求得。这两个积分给出了球摆的一般运动；$\theta$ 在有效势的两个转向点之间章动，同时 $\varphi$ 进动。特别地，若 $J=0$，运动退化为一个竖直平面内的普通单摆。
 \end{solution}
 
 \begin{exercise}\label{ex:3.15}
 试证明对于冲击作用，拉格朗日方程可相应改为冲量形式。
 \end{exercise}
 \begin{solution}
+在冲击发生前后的极短时间区间 $[t_-,t_+]$ 内，第 $\alpha$ 个广义坐标满足
+\[
+\frac{\mathrm d}{\mathrm dt}
+\frac{\partial L}{\partial\dot q_\alpha}
+-\frac{\partial L}{\partial q_\alpha}=Q_\alpha,
+\]
+其中 $Q_\alpha$ 是广义力。对该式积分：
+\[
+\left(\frac{\partial L}{\partial\dot q_\alpha}\right)_+
+-\left(\frac{\partial L}{\partial\dot q_\alpha}\right)_-
+-\int_{t_-}^{t_+}\frac{\partial L}{\partial q_\alpha}\,\mathrm dt
+=\int_{t_-}^{t_+}Q_\alpha\,\mathrm dt.
+\]
+冲击历时趋于零时，坐标 $q_\alpha$ 本身连续，而速度可以发生有限跃变。只要 $\partial L/\partial q_\alpha$ 在冲击过程中保持有限，其中间的时间积分便趋于零。定义广义冲量
+\[
+S_\alpha=\int_{t_-}^{t_+}Q_\alpha\,\mathrm dt,
+\]
+便得到
+\[
+\boxed{
+\left(\frac{\partial L}{\partial\dot q_\alpha}\right)_+
+-\left(\frac{\partial L}{\partial\dot q_\alpha}\right)_-
+=S_\alpha,
+\qquad \alpha=1,2,\ldots,s.}
+\]
+这就是拉格朗日方程的冲量形式。它说明冲击造成的广义动量跃变恰等于相应的广义冲量。
 \end{solution}
 
 \begin{exercise}\label{ex:3.16}
 由拉格朗日函数出发，写出相应的拉格朗日方程。
 \end{exercise}
 \begin{solution}
+原书所指式 (3.4.8) 是带电粒子在电磁场中的拉格朗日函数，可写成
+\[
+L=\frac12m\vect v^{\,2}+e\vect A(\vect r,t)\cdot\vect v-e\phi(\vect r,t).
+\]
+对直角坐标 $x_i$，有
+\[
+\frac{\partial L}{\partial v_i}=mv_i+eA_i,
+\]
+故
+\[
+\frac{\mathrm d}{\mathrm dt}
+\frac{\partial L}{\partial v_i}
+=m\dot v_i+e\frac{\partial A_i}{\partial t}
++ev_j\frac{\partial A_i}{\partial x_j}.
+\]
+另一方面
+\[
+\frac{\partial L}{\partial x_i}
+=ev_j\frac{\partial A_j}{\partial x_i}
+-e\frac{\partial\phi}{\partial x_i}.
+\]
+代入拉格朗日方程并整理，得到
+\[
+m\dot v_i=e\left[-\frac{\partial\phi}{\partial x_i}
+-\frac{\partial A_i}{\partial t}
++v_j\left(\frac{\partial A_j}{\partial x_i}
+-\frac{\partial A_i}{\partial x_j}\right)\right].
+\]
+利用
+\[
+\vect E=-\nabla\phi-\frac{\partial\vect A}{\partial t},
+\qquad
+\vect B=\nabla\times\vect A,
+\]
+上式正是
+\[
+\boxed{\frac{\mathrm d}{\mathrm dt}(m\vect v)
+=e(\vect E+\vect v\times\vect B)}.
+\]
+即由该拉格朗日函数直接得到洛伦兹力方程。
 \end{solution}
 
 \begin{exercise}\label{ex:3.17}
 由给定的拉格朗日函数出发，写出相应的拉格朗日方程。
 \end{exercise}
 \begin{solution}
+原书式 (3.4.12) 对应相对论质点的拉格朗日函数。若外力由势能 $U(\vect r,t)$ 给出，可写为
+\[
+L=-m_0c^2\sqrt{1-\frac{v^2}{c^2}}-U(\vect r,t).
+\]
+于是广义动量为
+\[
+\frac{\partial L}{\partial\vect v}
+=\frac{m_0\vect v}{\sqrt{1-v^2/c^2}},
+\]
+而
+\[
+\frac{\partial L}{\partial\vect r}
+=-\nabla U\equiv\vect F.
+\]
+因此拉格朗日方程给出
+\[
+\boxed{
+\frac{\mathrm d}{\mathrm dt}
+\left(\frac{m_0\vect v}{\sqrt{1-v^2/c^2}}\right)=\vect F.}
+\]
+在 $v\ll c$ 的极限下，括号中的动量趋于 $m_0\vect v$，相应地恢复牛顿第二定律。
 \end{solution}
 
 \begin{exercise}\label{ex:3.18}
 研究轻子动力学系统的几何效应，求其拉格朗日函数并写出运动方程。
 \end{exercise}
 \begin{solution}
+按原书题面，质量为 $M$、磁矩为 $\vect\mu$ 的磁体与质量为 $m$、电荷为 $e$ 的带电粒子相互作用。记粒子的位置、速度为 $\vect r,\vect v$，磁体的位置、速度为 $\vect R,\vect V$，并令
+\[
+\vect q=\vect r-\vect R,
+\qquad
+\vect u=\vect v-\vect V.
+\]
+磁体在粒子处产生的矢势为
+\[
+\vect A(\vect q)=\frac{\mu_0}{4\pi}
+\frac{\vect\mu\times\vect q}{q^3},
+\qquad
+\vect B(\vect q)=\nabla\times\vect A(\vect q).
+\]
+题给拉格朗日函数为
+\[
+L=\frac12m v^2+\frac12M V^2+e\vect A(\vect q)\cdot\vect u.
+\]
+对粒子坐标 $r_i$，
+\[
+\frac{\partial L}{\partial v_i}=mv_i+eA_i,
+\qquad
+\frac{\partial L}{\partial r_i}=eu_j\frac{\partial A_j}{\partial q_i}.
+\]
+又因 $\dot{\vect q}=\vect u$，
+\[
+\frac{\mathrm d}{\mathrm dt}
+\frac{\partial L}{\partial v_i}
+=m\dot v_i+eu_j\frac{\partial A_i}{\partial q_j}.
+\]
+利用恒等式
+\[
+(\vect u\times\vect B)_i
+=u_j\left(\frac{\partial A_j}{\partial q_i}
+-\frac{\partial A_i}{\partial q_j}\right),
+\]
+得到
+\[
+\boxed{m\dot{\vect v}-e(\vect v-\vect V)\times\vect B=0}.
+\]
+同理，对磁体坐标 $R_i$，由于 $\partial/\partial R_i=-\partial/\partial q_i$ 且
+$\partial L/\partial V_i=MV_i-eA_i$，可得
+\[
+\boxed{M\dot{\vect V}+e(\vect v-\vect V)\times\vect B=0}.
+\]
+两式相加即
+\[
+\frac{\mathrm d}{\mathrm dt}(m\vect v+M\vect V)=0,
+\]
+说明内部磁相互作用给两物体的力大小相等、方向相反，总动量守恒。
 \end{solution}
 
 \begin{exercise}\label{ex:3.19}
 质点无初速地从光滑静止的大球顶端滑下，问滑到何处质点会脱离球面？
 \end{exercise}
 \begin{solution}
+设球半径为 $R$，$\theta$ 为质点所在半径与竖直向上方向的夹角。质点从球顶由静止开始下滑，机械能守恒：
+\[
+\frac12mv^2=mgR(1-\cos\theta),
+\]
+即
+\[
+v^2=2gR(1-\cos\theta).
+\]
+沿指向球心的法向列运动方程。重力在该方向的分量为 $mg\cos\theta$，球面对质点的支持力 $N$ 指向球外，因此
+\[
+mg\cos\theta-N=\frac{mv^2}{R}.
+\]
+脱离球面恰在约束力降为零时发生，即 $N=0$。于是
+\[
+g\cos\theta=\frac{v^2}{R}=2g(1-\cos\theta),
+\]
+故
+\[
+3\cos\theta=2.
+\]
+因此脱离点满足
+\[
+\boxed{\cos\theta=\frac23},
+\qquad
+\boxed{\theta=\arccos\frac23}.
+\]
+此时支持力由正值连续降到零，条件与脱离的物理含义一致。
 \end{solution}
 
 \begin{exercise}\label{ex:3.20}
 光滑钢丝弯成抛物线，轴竖直、顶点在下，质点沿抛物线滑下，试证质点对钢丝的压力比等于该点的曲率。
 \end{exercise}
 \begin{solution}
+原书题意是证明压力与所在点的曲率成正比。取竖直向上为 $y$ 轴，把抛物线写成
+\[
+y=\frac{x^2}{2a},\qquad a>0.
+\]
+其曲率为
+\[
+\kappa=\frac{y''}{\left[1+(y')^2\right]^{3/2}}
+=\frac1a\left(1+\frac{x^2}{a^2}\right)^{-3/2}.
+\]
+取指向抛物线凹侧的单位法向量
+\[
+\vect n=\frac{(-x/a,\,1)}{\sqrt{1+x^2/a^2}}.
+\]
+设钢丝对质点的有向法向力为 $N\vect n$。质点的法向加速度为 $v^2\kappa\vect n$，而重力在 $\vect n$ 方向的分量为
+$-mg/\sqrt{1+x^2/a^2}$，故法向运动方程为
+\[
+N-\frac{mg}{\sqrt{1+x^2/a^2}}=mv^2\kappa.
+\]
+注意到
+\[
+\frac{1}{\sqrt{1+x^2/a^2}}
+=\left(a+\frac{x^2}{a}\right)\kappa
+=(a+2y)\kappa,
+\]
+所以
+\[
+N=m\bigl[v^2+g(a+2y)\bigr]\kappa.
+\]
+另一方面，钢丝光滑，机械能守恒。若质点在 $y=y_0$ 处速度为 $v_0$，则
+\[
+v^2+2gy=v_0^2+2gy_0=\text{常数}.
+\]
+因此
+\[
+\boxed{N=m\bigl(v_0^2+2gy_0+ga\bigr)\kappa}.
+\]
+括号中的量在整个运动过程中不变，故质点对钢丝的压力大小与该点曲率 $\kappa$ 成正比。若只讨论压力大小，取上式绝对值即可。
 \end{solution}
 
 \begin{exercise}\label{ex:3.21}
@@ -214,4 +608,74 @@ L=\frac12m(\dot{\vect r}_1^2+\dot{\vect r}_2^2)-V(|\vect r_1-\vect r_2|)。
 试对坐标变换分别计算 $\delta L$，并求相应守恒量。
 \end{exercise}
 \begin{solution}
+记
+\[
+\vect p_i=\frac{\partial L}{\partial\dot{\vect r}_i}
+=m\dot{\vect r}_i.
+\]
+逐一考察原书给出的三个无穷小变换。
+
+\textbf{(i) 时间平移。}
+原书写成轨道上的无穷小变换
+\[
+\delta\vect r_i=\varepsilon\dot{\vect r}_i.
+\]
+于是
+\[
+\delta L=\varepsilon\frac{\mathrm dL}{\mathrm dt}.
+\]
+这是一个全导数。Noether 守恒量为
+\[
+\sum_i\vect p_i\cdot\dot{\vect r}_i-L
+=\frac12m(\dot{\vect r}_1^2+\dot{\vect r}_2^2)
++V(|\vect r_1-\vect r_2|).
+\]
+故
+\[
+\boxed{H=T+V=\text{常数}}.
+\]
+
+\textbf{(ii) 空间平移。}
+令
+\[
+\delta\vect r_i=\varepsilon\vect n,
+\]
+其中 $\vect n$ 为任意固定单位矢量。两质点的相对坐标不变，速度也不变，故
+\[
+\delta L=0.
+\]
+相应 Noether 量为
+\[
+\sum_i\vect p_i\cdot\vect n
+=m(\dot{\vect r}_1+\dot{\vect r}_2)\cdot\vect n.
+\]
+因为 $\vect n$ 任意，得到
+\[
+\boxed{\vect P=m(\dot{\vect r}_1+\dot{\vect r}_2)=\text{常矢量}}.
+\]
+
+\textbf{(iii) 空间转动。}
+绕固定单位矢量 $\vect n$ 作无穷小转动时
+\[
+\delta\vect r_i=\varepsilon\,\vect n\times\vect r_i,
+\qquad
+\delta\dot{\vect r}_i=\varepsilon\,\vect n\times\dot{\vect r}_i.
+\]
+标量速度平方以及距离 $|\vect r_1-\vect r_2|$ 在转动下均不变，所以仍有
+\[
+\delta L=0.
+\]
+Noether 量为
+\[
+\sum_i\vect p_i\cdot(\vect n\times\vect r_i)
+=\vect n\cdot\sum_i(\vect r_i\times\vect p_i).
+\]
+由于转轴 $\vect n$ 任意，故
+\[
+\boxed{\vect J
+=\vect r_1\times m\dot{\vect r}_1
++\vect r_2\times m\dot{\vect r}_2
+=\text{常矢量}}.
+\]
+因此时间平移、空间平移和空间转动分别对应能量、总动量和总角动量守恒。
 \end{solution}
