@@ -434,14 +434,41 @@ r_0=\frac{kl_0}{k-m\omega^2},\qquad x=r-r_0,
 \qquad
 \Omega^2=\frac{k}{m}-\omega^2.
 \]
-非共振时稳态解为
+在稳定范围 $\Omega^2>0$ 内，非共振时的总运动应当包含由初始条件决定的自由振动，而不只是稳态特解：
 \[
-\boxed{x=\frac{g}{k/m-2\omega^2}\cos\omega t},
+\boxed{
+ x(t)=C_1\cos\Omega t+C_2\sin\Omega t
+ +\frac{g}{k/m-2\omega^2}\cos\omega t
+ },
 \]
-若分振幅取正，则当 $2\omega^2<k/m$ 时与驱动同相，当 $2\omega^2>k/m$ 时反相。共振条件为 $\omega=\Omega$，即
+从而
+\[
+\boxed{r(t)=r_0+x(t)},
+\qquad
+r_0=\frac{kl_0}{k-m\omega^2}.
+\]
+其中 $C_1,C_2$ 由初始位置和初始速度确定。若只讨论受迫振动的特解，则其振幅为
+\[
+A=\frac{g}{|k/m-2\omega^2|},
+\]
+当 $2\omega^2<k/m$ 时与驱动同相，当 $2\omega^2>k/m$ 时反相。
+
+共振条件是驱动频率等于自由振动频率，即 $\omega=\Omega$，故
 \[
 \boxed{\omega=\sqrt{\frac{k}{2m}}}.
 \]
+此时 $r_0=2l_0$，方程化为
+\[
+\ddot x+\omega^2x=g\cos\omega t,
+\]
+其总解为
+\[
+\boxed{
+ x(t)=C_1\cos\omega t+C_2\sin\omega t
+ +\frac{g}{2\omega}t\sin\omega t
+ },
+\]
+最后一项随时间线性增长，正是无阻尼共振。
 \end{solution}
 
 \begin{exercise}[15.19]\label{ex:u:15.19}
